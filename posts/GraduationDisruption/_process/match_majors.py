@@ -1,9 +1,12 @@
 """Build a reviewed candidate crosswalk, not an official NY Fed classification."""
 import csv
+import argparse
 from pathlib import Path
 from collections import Counter
 
-DATA = Path(__file__).resolve().parents[1] / "data"
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--data-dir", type=Path, default=Path(__file__).resolve().parents[1] / "data")
+DATA = parser.parse_args().data_dir
 with (DATA / "College-labor-data.csv").open(encoding="utf-8-sig", newline="") as f:
     fed = list(csv.DictReader(f))
 with (DATA / "ai_exposure_by_field_of_degree.csv").open(newline="") as f:
@@ -83,6 +86,27 @@ with (DATA / "fed_exposure_major_crosswalk.csv").open("w", newline="") as f:
     writer = csv.DictWriter(f, fieldnames=list(rows[0]))
     writer.writeheader()
     writer.writerows(rows)
+
+# Keep the conservative join reproducible alongside the reviewed crosswalk.
+fed_by_name = {r["Major"]: r for r in fed}
+matched = []
+for mapping in rows:
+    if mapping["MatchType"] not in {"same_label", "equivalent_label"}:
+        continue
+    f = fed_by_name[mapping["FedMajor"]]
+    matched.append({
+        "FedMajor": f["Major"], "MatchType": mapping["MatchType"],
+        **{key: value for key, value in f.items() if key != "Major"},
+        **exposure[mapping["ExposureFieldCode"]],
+    })
+assert len(matched) == 43
+assert len({r["FedMajor"] for r in matched}) == len(matched)
+assert len({r["FieldOfDegreeCode"] for r in matched}) == len(matched)
+assert next(r for r in matched if r["FedMajor"] == "Mathematics")["FieldOfDegreeCode"] == "3700"
+with (DATA / "fed_exposure_matched_majors.csv").open("w", newline="", encoding="utf-8") as f:
+    writer = csv.DictWriter(f, fieldnames=list(matched[0]))
+    writer.writeheader()
+    writer.writerows(matched)
 uses = Counter(r["ExposureFieldCode"] for r in rows if r["ExposureFieldCode"])
 print(f"Reviewed {len(fed)-1} majors plus Overall; {len(rows)} crosswalk rows.")
 print("Shared candidate codes:", {c: n for c, n in uses.items() if n > 1})

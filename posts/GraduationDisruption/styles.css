@@ -1,0 +1,23 @@
+/* Plot's legend adds a figure wrapper, so Quarto's direct-SVG theme
+   adjustments do not reach those charts. Theme both forms explicitly. */
+.observablehq figure[class^="plot-"],
+.observablehq svg[class^="plot-"] {
+  background: transparent !important;
+  color: var(--bs-body-color);
+}
+
+/* Plot's default tip has a white fill. Use live theme variables so existing
+   tips and newly rendered charts both follow Quarto's theme switch. */
+.observablehq g[aria-label="tip"] path {
+  fill: var(--bs-body-bg);
+  stroke: var(--bs-border-color, var(--bs-body-color));
+}
+
+.observablehq g[aria-label="tip"] text {
+  fill: var(--bs-body-color);
+  stroke: none;
+}
+
+body.quarto-dark .observablehq {
+  color-scheme: dark;
+}
