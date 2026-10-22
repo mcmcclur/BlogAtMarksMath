@@ -1,0 +1,274 @@
+---
+title: Graduation Disruption
+date: 2026-10-22
+order: 20261022
+description: "A look at career opportunities in the light of AI"
+image: social_image.png
+bluesky-comments:
+  profile: did:plc:da35a6l2asjpf5y4fmyc662t
+fig-cap-location: top
+css: styles.css
+---
+
+How have recent graduates fared as AI has become more widely available? The data below come from Table A3 of [*Graduating into Disruption: Labor Market Outcomes for AI-Exposed College Majors*](https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-56.pdf).
+
+Here the horizontal axis shows exposure and the height counts majors. Each rectangle is one major, colored by its employment or earnings coefficient. Red indicates a change below the overall average; blue indicates a change above it. Hover for the major's name and values. Each major counts once, regardless of its number of graduates.
+
+```{ojs}
+degree_data = FileAttachment("./data/ai_exposure_by_field_of_degree.csv").csv({typed: true})
+
+exposure_measures = new Map([
+  ["GPT-4 Beta", "GPT4Beta"],
+  ["Core task exposure", "CoreTaskExposure"],
+  ["Observed task usage", "ObservedTaskUsage"],
+  ["Share in top exposure quintile", "ShareTopExposureQuintile"]
+])
+
+viewof exposure_hist_measure = Inputs.radio(exposure_measures, {
+  label: "AI exposure",
+  value: "GPT4Beta"
+})
+
+viewof exposure_hist_outcome = Inputs.radio(new Map([
+  ["Employment coefficient", "EmploymentCoefficient2024"],
+  ["Earnings (log coefficient)", "LogEarningsCoefficient2024"]
+]), {
+  label: "Color by",
+  value: "EmploymentCoefficient2024"
+})
+
+make_major_search = (listId) => {
+  const form = document.createElement("form");
+  const label = document.createElement("label");
+  label.textContent = "Find a major ";
+  const input = document.createElement("input");
+  input.type = "search";
+  input.setAttribute("aria-label", "Find a major");
+  input.placeholder = "Start typing a degree field…";
+  input.setAttribute("list", listId);
+  input.style.cssText = "width: min(100%, 30rem); padding: 0.4rem; color: inherit; background: transparent; border: 1px solid #888; border-radius: 4px;";
+  const suggestions = document.createElement("datalist");
+  suggestions.id = listId;
+  for (const d of [...degree_data].sort((a, b) => a.FieldOfDegree.localeCompare(b.FieldOfDegree))) {
+    const option = document.createElement("option");
+    option.value = d.FieldOfDegree;
+    suggestions.append(option);
+  }
+  const clear = document.createElement("button");
+  clear.type = "button";
+  clear.textContent = "Clear";
+  clear.style.marginLeft = "0.5rem";
+  clear.addEventListener("click", () => {
+    input.value = "";
+    form.value = "";
+    form.dispatchEvent(new Event("input", {bubbles: true}));
+    input.focus();
+  });
+  input.addEventListener("input", () => { form.value = input.value; });
+  form.addEventListener("submit", event => event.preventDefault());
+  label.append(input);
+  form.append(label, suggestions, clear);
+  form.value = "";
+  return form;
+}
+
+viewof major_search = make_major_search("degree-field-suggestions")
+
+selected_major = degree_data.find(d => d.FieldOfDegree.toLowerCase() === major_search.trim().toLowerCase())
+
+major_search_status = html`<p role="status" aria-live="polite">${selected_major
+  ? `Highlighted in the chart: ${selected_major.FieldOfDegree}. Clear the search to restore all colors.`
+  : major_search.trim()
+    ? "Choose a matching degree field from the suggestions to highlight it in the chart."
+    : "Search for a major to highlight it in the chart. All majors remain in the histogram."}</p>`
+
+major_search_status
+
+exposure_hist_label = [...exposure_measures].find(([, key]) => key === exposure_hist_measure)[0]
+
+exposure_hist_is_share = exposure_hist_measure === "ShareTopExposureQuintile"
+
+exposure_hist_is_employment = exposure_hist_outcome === "EmploymentCoefficient2024"
+
+exposure_hist_fields = {
+  const binWidth = exposure_hist_is_share ? 0.05 : 0.25;
+  const counts = new Map();
+  return [...degree_data]
+    .sort((a, b) => a[exposure_hist_outcome] - b[exposure_hist_outcome] || a.FieldOfDegreeCode - b.FieldOfDegreeCode)
+    .map(d => {
+      // Round away floating-point noise at exact bin boundaries.
+      const bin = Math.floor(Number((d[exposure_hist_measure] / binWidth).toFixed(10)));
+      const base = counts.get(bin) ?? 0;
+      counts.set(bin, base + 1);
+      const exposure = exposure_hist_is_share
+        ? `${(100 * d[exposure_hist_measure]).toFixed(1)}%`
+        : `${d[exposure_hist_measure].toFixed(2)} SD`;
+      const coefficient = 100 * d[exposure_hist_outcome];
+      const units = exposure_hist_is_employment ? "percentage points" : "log points × 100";
+      const se = 100 * d[exposure_hist_is_employment ? "EmploymentStandardError2024" : "LogEarningsStandardError2024"];
+      return {
+        FieldOfDegreeCode: d.FieldOfDegreeCode,
+        x1: bin * binWidth,
+        x2: (bin + 1) * binWidth,
+        y1: base,
+        y2: base + 1,
+        coefficient,
+        details: `${d.FieldOfDegree}\nDegree code: ${d.FieldOfDegreeCode}\n${exposure_hist_label}: ${exposure}\n${exposure_hist_is_employment ? "Employment" : "Log earnings"}: ${coefficient.toFixed(1)} ${units}\nStandard error: ${se.toFixed(1)} ${units}\n2018–2022 graduates: ${d.N2018to2022.toLocaleString("en-US")}`
+      };
+    });
+}
+
+Plot.plot({
+  width,
+  height: 460,
+  marginLeft: 52,
+  marginBottom: 55,
+  x: {
+    label: exposure_hist_is_share ? exposure_hist_label : `${exposure_hist_label} (standard deviations)`,
+    tickFormat: exposure_hist_is_share ? ".0%" : ".2~f",
+    ticks: width < 500 ? 5 : 10
+  },
+  y: {label: "Number of majors", grid: true, tickFormat: "d"},
+  color: {
+    type: "diverging",
+    scheme: "rdbu",
+    domain: [-d3.max(exposure_hist_fields, d => Math.abs(d.coefficient)), d3.max(exposure_hist_fields, d => Math.abs(d.coefficient))],
+    pivot: 0,
+    label: exposure_hist_is_employment
+      ? "Employment coefficient (percentage points)"
+      : "Earnings coefficient (log points × 100)",
+    legend: true,
+    tickFormat: ".1f"
+  },
+  marks: [
+    Plot.rect(exposure_hist_fields, {
+      x1: "x1", x2: "x2", y1: "y1", y2: "y2",
+      fill: "coefficient",
+      fillOpacity: d => !selected_major || d.FieldOfDegreeCode === selected_major.FieldOfDegreeCode ? 1 : 0.2,
+      inset: 0.6,
+      title: "details",
+      tip: true
+    }),
+    Plot.rect(exposure_hist_fields.filter(d => d.FieldOfDegreeCode === selected_major?.FieldOfDegreeCode), {
+      x1: "x1", x2: "x2", y1: "y1", y2: "y2",
+      fill: "none", stroke: "currentColor", strokeWidth: 2,
+      inset: 0.6, pointerEvents: "none"
+    }),
+    Plot.ruleY([0])
+  ]
+})
+```
+
+Bins are 0.25 standard deviations wide for the standardized exposure scores and 5 percentage points wide for the top-quintile share. The color scale is centered at zero and stays fixed when switching exposure measures for the same outcome.
+
+## Exposure and employment outcomes
+
+Each dot represents one major. Choose an exposure measure for the horizontal axis and an employment or earnings coefficient for the vertical axis. Hover for details or search to highlight a major. These controls operate independently of the histogram above.
+
+```{ojs}
+viewof scatter_exposure = Inputs.radio(exposure_measures, {
+  label: "AI exposure",
+  value: "GPT4Beta"
+})
+
+viewof scatter_outcome = Inputs.radio(new Map([
+  ["Employment coefficient", "EmploymentCoefficient2024"],
+  ["Earnings (log coefficient)", "LogEarningsCoefficient2024"]
+]), {
+  label: "Outcome",
+  value: "EmploymentCoefficient2024"
+})
+
+viewof scatter_search = make_major_search("scatter-degree-field-suggestions")
+
+scatter_selected = degree_data.find(d => d.FieldOfDegree.toLowerCase() === scatter_search.trim().toLowerCase())
+
+html`<p role="status" aria-live="polite">${scatter_selected
+  ? `Highlighted: ${scatter_selected.FieldOfDegree}. Clear the search to restore all dots.`
+  : scatter_search.trim()
+    ? "Choose a matching degree field from the suggestions to highlight its dot."
+    : "Search for a major to highlight its dot. All majors remain in the scatter plot."}</p>`
+
+scatter_exposure_label = [...exposure_measures].find(([, key]) => key === scatter_exposure)[0]
+
+scatter_is_share = scatter_exposure === "ShareTopExposureQuintile"
+
+scatter_is_employment = scatter_outcome === "EmploymentCoefficient2024"
+
+scatter_fields = degree_data.map(d => {
+  const exposure = scatter_is_share
+    ? `${(100 * d[scatter_exposure]).toFixed(1)}%`
+    : `${d[scatter_exposure].toFixed(2)} SD`;
+  const units = scatter_is_employment ? "percentage points" : "log points × 100";
+  const se = 100 * d[scatter_is_employment ? "EmploymentStandardError2024" : "LogEarningsStandardError2024"];
+  return {
+    ...d,
+    coefficient: 100 * d[scatter_outcome],
+    details: `${d.FieldOfDegree}\nDegree code: ${d.FieldOfDegreeCode}\n${scatter_exposure_label}: ${exposure}\n${scatter_is_employment ? "Employment" : "Log earnings"}: ${(100 * d[scatter_outcome]).toFixed(1)} ${units}\nStandard error: ${se.toFixed(1)} ${units}\n2018–2022 graduates: ${d.N2018to2022.toLocaleString("en-US")}`
+  };
+})
+
+scatter_correlation = {
+  const meanX = d3.mean(scatter_fields, d => d[scatter_exposure]);
+  const meanY = d3.mean(scatter_fields, d => d.coefficient);
+  const cross = d3.sum(scatter_fields, d => (d[scatter_exposure] - meanX) * (d.coefficient - meanY));
+  const xx = d3.sum(scatter_fields, d => (d[scatter_exposure] - meanX) ** 2);
+  const yy = d3.sum(scatter_fields, d => (d.coefficient - meanY) ** 2);
+  return xx > 0 && yy > 0 ? cross / Math.sqrt(xx * yy) : NaN;
+}
+
+html`<p><strong>Pearson’s r: ${Number.isFinite(scatter_correlation) ? scatter_correlation.toFixed(3) : "undefined"}</strong> · ${scatter_fields.length} majors, equally weighted. The line is a least-squares fit; shading shows its 95% confidence band. Search highlights a major without changing the fit or correlation.</p>`
+
+Plot.plot({
+  width,
+  height: 480,
+  marginLeft: 65,
+  marginBottom: 55,
+  x: {
+    label: scatter_is_share ? scatter_exposure_label : `${scatter_exposure_label} (standard deviations)`,
+    tickFormat: scatter_is_share ? ".0%" : ".2~f",
+    ticks: width < 500 ? 5 : 10,
+    grid: true
+  },
+  y: {
+    label: scatter_is_employment
+      ? "Employment coefficient (percentage points)"
+      : "Earnings coefficient (log points × 100)",
+    grid: true
+  },
+  marks: [
+    Plot.ruleY([0], {strokeDasharray: "4,4", strokeOpacity: 0.6}),
+    Plot.linearRegressionY(scatter_fields, {
+      x: scatter_exposure,
+      y: "coefficient",
+      stroke: "currentColor",
+      strokeWidth: 2,
+      fill: "currentColor",
+      fillOpacity: 0.12,
+      ci: 0.95
+    }),
+    Plot.dot(scatter_fields, {
+      x: scatter_exposure,
+      y: "coefficient",
+      r: 4.5,
+      fill: "steelblue",
+      fillOpacity: d => !scatter_selected || d.FieldOfDegreeCode === scatter_selected.FieldOfDegreeCode ? 0.85 : 0.15,
+      title: "details",
+      tip: true
+    }),
+    Plot.dot(scatter_fields.filter(d => d.FieldOfDegreeCode === scatter_selected?.FieldOfDegreeCode), {
+      x: scatter_exposure,
+      y: "coefficient",
+      r: 7,
+      fill: "none",
+      stroke: "currentColor",
+      strokeWidth: 2,
+      pointerEvents: "none"
+    })
+  ]
+})
+```
+
+The outcome coefficients compare 2024 with 2022 after the paper's statistical adjustments and are centered relative to the overall average change. Employment is measured one quarter after graduation; full-quarter earnings from the dominant job are measured two quarters after graduation. Negative coefficients mean a change below the overall average. Earnings are shown as 100 times the log coefficient, approximately a percentage difference for small values. Exposure measures describe exposure, rather than harm by definition.
+
+[Download the data](data/ai_exposure_by_field_of_degree.csv) · [Column definitions and source notes](data/README.md)

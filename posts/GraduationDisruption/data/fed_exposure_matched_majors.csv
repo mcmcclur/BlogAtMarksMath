@@ -1,0 +1,44 @@
+FedMajor,MatchType,Unemployment Rate,Underemployment Rate,Median Wage Early Career,Median Wage Mid-Career,Share with Graduate Degree,FieldOfDegreeCode,FieldOfDegree,N2018to2022,GPT4Beta,CoreTaskExposure,ObservedTaskUsage,ShareTopExposureQuintile,EmploymentCoefficient2024,EmploymentStandardError2024,LogEarningsCoefficient2024,LogEarningsStandardError2024
+Architecture,same_label,6.8,25.7,"60,000","91,000",40.8,1401,Architecture,14000,0.19,-0.15,-1.20,0.100,-0.006,0.002,-0.015,0.005
+Communications,same_label,3.9,53.0,"52,000","88,000",24.7,1901,Communications,64000,0.39,0.41,0.87,0.257,-0.003,0.001,-0.044,0.002
+Journalism,same_label,2.3,43.3,"49,000","87,000",26.3,1902,Journalism,21500,1.02,0.97,0.99,0.357,-0.011,0.002,-0.066,0.005
+Mass Media,same_label,5.2,52.1,"50,000","80,000",19.3,1903,Mass Media,31000,0.54,0.17,0.62,0.274,-0.018,0.002,-0.069,0.003
+Advertising and Public Relations,same_label,5.7,38.1,"60,000","92,000",22.8,1904,Advertising and Public Relations,23000,0.72,0.89,1.48,0.262,-0.032,0.002,-0.062,0.005
+Computer Science,same_label,7.0,19.1,"87,000","120,000",32.7,2102,Computer Science,43500,3.40,2.90,1.65,0.662,-0.061,0.001,-0.190,0.003
+General Education,same_label,2.6,28.1,"45,000","56,000",51.7,2300,General Education,6200,-1.16,-1.07,-0.69,0.076,0.024,0.003,-0.012,0.007
+Early Childhood Education,same_label,6.6,22.3,"45,000","52,000",43.8,2307,Early Childhood Education,17500,-1.51,-1.38,-1.13,0.057,0.015,0.002,0.051,0.005
+Elementary Education,same_label,1.2,16.2,"45,000","55,000",50.6,2304,Elementary Education,52000,-1.40,-1.31,-0.85,0.044,0.019,0.001,0.020,0.002
+Secondary Education,equivalent_label,2.1,21.7,"45,300","62,000",52.7,2309,Secondary Teacher Education,5000,-1.13,-0.95,-0.54,0.063,0.047,0.002,0.049,0.007
+Special Education,equivalent_label,0.7,16.0,"46,000","56,000",61.1,2310,Special Needs Education,16000,-1.41,-1.13,-1.25,0.043,0.020,0.002,0.081,0.004
+General Engineering,same_label,4.5,31.1,"75,000","105,000",37.1,2400,General Engineering,2600,0.40,0.40,-0.77,0.175,0.050,0.006,0.051,0.017
+Aerospace Engineering,same_label,2.2,14.7,"85,000","130,000",45.5,2401,Aerospace Engineering,7400,1.08,0.59,-1.02,0.174,-0.032,0.003,-0.091,0.007
+Chemical Engineering,same_label,4.7,17.9,"85,000","135,000",48.1,2405,Chemical Engineering,18500,0.61,0.91,-1.14,0.120,0.000,0.002,0.039,0.005
+Civil Engineering,same_label,2.3,15.6,"75,000","115,000",37.1,2406,Civil Engineering,25500,0.16,-0.05,-1.81,0.059,0.033,0.001,0.077,0.003
+Computer Engineering,same_label,7.8,15.8,"90,000","131,000",39.4,2407,Computer Engineering,18500,3.17,2.56,1.18,0.598,-0.068,0.002,-0.120,0.004
+Electrical Engineering,same_label,3.2,21.1,"82,000","123,000",47.7,2408,Electrical Engineering,27000,1.48,1.10,-0.39,0.267,-0.011,0.001,0.016,0.003
+Industrial Engineering,equivalent_label,4.2,31.7,"83,000","100,000",40.6,2412,Industrial and Manufacturing Engineering,13500,0.80,1.15,-0.40,0.195,-0.019,0.002,0.021,0.005
+Mechanical Engineering,same_label,4.4,20.1,"80,000","120,000",39.1,2414,Mechanical Engineering,59000,0.53,0.59,-1.21,0.110,-0.009,0.001,0.039,0.003
+Family and Consumer Sciences,same_label,4.3,45.6,"48,000","65,000",35.7,2901,Family and Consumer Sciences,41000,-0.79,-0.74,-0.54,0.139,0.018,0.001,0.041,0.004
+Liberal Arts,same_label,3.8,54.6,"45,000","75,000",30.9,3401,Liberal Arts,78500,-0.67,-0.58,-0.36,0.163,-0.005,0.001,-0.010,0.004
+Biology,same_label,4.3,51.1,"45,000","83,000",64.0,3600,Biology,129000,-0.48,-0.51,-0.42,0.164,0.004,0.001,0.001,0.002
+Biochemistry,equivalent_label,2.7,42.0,"52,000","100,000",71.9,3601,Biochemical Sciences,13000,-0.17,-0.20,-0.48,0.136,0.018,0.001,-0.044,0.004
+Mathematics,same_label,5.8,26.2,"70,000","100,000",51.3,3700,Mathematics,22500,1.09,0.98,0.71,0.327,-0.015,0.001,-0.051,0.003
+Nutrition Sciences,same_label,4.5,48.3,"50,000","70,000",50.6,4002,Nutrition Sciences,5300,-0.55,-0.89,-0.62,0.111,0.009,0.003,0.048,0.005
+Chemistry,same_label,4.3,42.8,"50,000","86,000",67.5,5003,Chemistry,20500,-0.20,-0.12,-0.49,0.122,-0.014,0.001,0.030,0.003
+Earth Sciences,equivalent_label,3.8,31.4,"50,000","75,000",45.6,5004,Geology and Earth Science,8300,-0.09,-0.10,-0.77,0.133,-0.040,0.001,0.010,0.004
+Physics,same_label,6.6,29.1,"67,000","105,000",67.3,5007,Physics,7700,0.85,0.66,0.03,0.249,-0.027,0.001,-0.104,0.004
+Anthropology,equivalent_label,7.9,55.3,"45,000","65,000",48.2,5502,Anthropology and Archeology,9800,-0.08,-0.06,0.07,0.200,-0.017,0.001,-0.034,0.003
+Geography,same_label,1.6,43.0,"50,000","88,000",34.7,5504,Geography,6200,0.53,0.47,-0.02,0.280,0.009,0.001,0.117,0.003
+Political Science,equivalent_label,4.5,48.7,"52,000","100,000",52.7,5506,Political Science and Government,44000,0.36,0.59,0.57,0.253,-0.003,0.001,-0.011,0.002
+Sociology,same_label,4.6,52.0,"49,900","79,000",39.1,5507,Sociology,34000,-0.22,-0.17,-0.06,0.200,0.014,0.001,0.033,0.002
+Art History,equivalent_label,6.7,45.3,"45,000","91,000",47.8,6006,Art History and Criticism,1800,0.15,0.19,0.49,0.235,0.047,0.002,-0.007,0.006
+Commercial Art & Graphic Design,equivalent_label,5.7,37.1,"50,000","80,000",13.0,6004,Commercial Art and Graphic Design,21500,0.14,-0.67,0.44,0.136,-0.004,0.002,-0.070,0.005
+Medical Technicians,equivalent_label,6.2,47.0,"62,000","80,000",24.7,6105,Medical Technologies Technicians,17000,-1.41,-1.41,-1.82,0.045,0.030,0.002,0.068,0.006
+Nursing,same_label,2.1,12.8,"70,000","87,000",30.3,6107,Nursing,222000,-1.37,-1.50,-1.74,0.030,0.028,0.002,0.039,0.005
+Pharmacy,equivalent_label,5.6,30.5,"40,000","85,000",67.4,6108,"Pharmacy, Pharmaceutical Sciences, and Admin.",3400,-0.44,-0.70,-1.01,0.087,0.050,0.006,0.064,0.009
+Treatment Therapy,equivalent_label,2.6,39.1,"50,000","70,000",53.4,6109,Treatment Therapy Professions,11500,-1.38,-1.29,-1.33,0.078,-0.001,0.003,0.014,0.007
+General Business,same_label,4.3,50.4,"60,000","90,000",25.3,6200,General Business,45000,0.29,0.34,0.68,0.255,-0.009,0.003,0.014,0.007
+Accounting,same_label,2.6,21.2,"68,000","97,000",33.7,6201,Accounting,82500,0.98,1.26,1.77,0.162,-0.001,0.001,0.031,0.002
+Marketing,same_label,4.4,49.3,"60,000","100,000",19.7,6206,Marketing,83000,0.59,0.58,1.51,0.258,-0.003,0.001,-0.045,0.003
+International Affairs,equivalent_label,6.1,45.2,"64,000","90,000",46.3,5505,International Relations,4600,0.53,0.83,0.64,0.268,0.020,0.003,0.008,0.006
+History,same_label,4.3,50.1,"47,500","80,000",51.4,6402,History,31500,-0.24,-0.18,-0.03,0.202,0.004,0.001,0.001,0.002
