@@ -69,6 +69,7 @@ export function make_exposure_hist(data, {
   outcome: exposure_hist_outcome = "EmploymentCoefficient2024",
   search = "", width = 778, height = 460, legend = true,
   yAxis = undefined, xLabel = undefined, title = undefined,
+  marginBottom = 55,
   animate = false
 } = {}) {
   const selected_major = find_major(data, search);
@@ -110,7 +111,7 @@ export function make_exposure_hist(data, {
     height,
     title,
     marginLeft: 52,
-    marginBottom: 55,
+    marginBottom,
     x: {
       label: xLabel === undefined
         ? (exposure_hist_is_share ? exposure_hist_label : `${exposure_hist_label} (standard deviations)`)

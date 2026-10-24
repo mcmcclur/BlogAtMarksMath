@@ -1,7 +1,7 @@
 ---
 title: Graduation Disruption
-date: 2026-10-22
-order: 20261022
+date: 2026-10-24
+order: 20261024
 description: "A data based look at changes in career opportunities in the light of AI"
 image: social_image.png
 bluesky-comments:
@@ -18,19 +18,21 @@ import {make_exposure_hist} from "./components/exposure_hist.js";
 
 make_exposure_hist(degree_data, {
   width, height: width / 3, legend: false, animate: true,
-  yAxis: null, xLabel: null,
+  yAxis: null, xLabel: null, marginBottom: 28,
   title: html`<div class="splash-plot-title">Histogram of Majors by GPT-4 Beta<br>Shaded by Employment Δ</div>`
 })
 ```
 :::
 
-Just last month, the US Census published [Graduating into Disruption](https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-56.html){target=_blank} [@orr2026], which explores labor market outcomes for AI-exposed college majors. A number of papers have already explored the impact of AI on *professions*. As far as I know, though, this is the first longitudinal study of the impact of AI on early employment outcomes by university *major*.
+Just last month, the US Census published [Graduating into Disruption](https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-56.html){target=_blank} [@orr2026], which explores labor market outcomes for AI-exposed college majors. A number of papers have previously explored the impact of AI on *professions*. As far as I know, though, this is the first longitudinal study of the impact of AI on early employment outcomes by university *major*.
 
-As [my own university](https://www.unca.edu){target=_blank} considers its curriculum, I thought I'd promote this paper with my own interactive look at its main data set. While this post mostly just highlights the work of the Census, I also consider to what extent AI exposure has affected raw employment outcomes - as opposed to just *changes in those outcomes.
+As [my own university](https://www.unca.edu){target=_blank} considers its curriculum, I thought I'd promote this paper with my own interactive look at its main data set. While this post mostly just highlights the work of the Census, I also consider to what extent AI exposure has affected raw employment outcomes - as opposed to just *changes* in those outcomes. 
+
+One notable observation is that, while computer related majors have seen negative impact, they still earn strong wages after graduation compared to most other majors.
 
 ## AI exposure data
 
-The term *AI exposure* generally means to what extent can a *task* be performed more efficiently using AI. That idea can be easily extending to occupations but considering what types of tasks an occupation performs. It can be further extended to college majors by considering the types of occupations those majors generally go into.
+The term *AI exposure* generally means to what extent can a *task* be performed more efficiently using AI. That idea can be easily extending to occupations by considering what types of tasks an occupation performs. It can be further extended to college majors by considering the types of occupations those majors generally go into.
 
 There are several ways quantify AI exposure. The key measures used by *Graduating into Disruption*, as described by the paper itself, are
 
@@ -97,7 +99,7 @@ Not all fields with negative employment outcomes have been unduly impacted by AI
 
 *Graduating into Disruption* focuses only on *change* in employment and earnings; it does not explore current values. Thus, it's possible that a degree like computer science might still offer high wages relative to other majors, even if they've come down some. Unfortunately, the authors don't offer any data on that so I thought I'd try to find some of my own.
 
-The scatter plot below is based on data from the Federal Reserve [@nyfed2026], in addition to the data from Graduating into Disruption. The Fed provides data on early career median earnings by major. The Fed data and the Census data do not match perfectly  but there is significant overlap between job labels. Thus, we're able to plot median pay vs AI exposure for 2024, as shown below.
+The scatter plot below is based on data from the Federal Reserve [@nyfed2026], in addition to the data from Graduating into Disruption. The Fed provides data on early career median earnings by major. The Fed data and the Census data do not match perfectly  but there is significant overlap between labels. Thus, we're able to plot median pay vs AI exposure for 2024, as shown below.
  
 
 ```{ojs}

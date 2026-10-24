@@ -22,6 +22,25 @@ body.quarto-dark .observablehq {
   color-scheme: dark;
 }
 
+.splash {
+  margin: 1.5rem 1rem;
+  padding: 0.75rem;
+  border: 1px solid var(--bs-secondary-color);
+  border-radius: 0.5rem;
+  background-color: #fafbfc;
+}
+
+body.quarto-dark .splash {
+  background-color: #292d32;
+  border-color: #555b62;
+}
+
+.splash .cell,
+.splash .cell-output-display,
+.splash .observablehq figure {
+  margin-bottom: 0;
+}
+
 /* Keep the splash plot title understated. */
 .splash .observablehq figure[class^="plot-"] > h2,
 .splash-plot-title {
