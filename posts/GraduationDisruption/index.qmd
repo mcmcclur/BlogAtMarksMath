@@ -2,56 +2,66 @@
 title: Graduation Disruption
 date: 2026-10-22
 order: 20261022
-description: "A look at career opportunities in the light of AI"
+description: "A data based look at changes in career opportunities in the light of AI"
 image: social_image.png
 bluesky-comments:
   profile: did:plc:da35a6l2asjpf5y4fmyc662t
 fig-cap-location: top
 css: styles.css
-resources:
-  - data/*.csv
+bibliography: references.bib
+link-citations: true
 ---
 
-How have recent graduates fared as AI has become more widely available? The data below come from Table A3 of [*Graduating into Disruption: Labor Market Outcomes for AI-Exposed College Majors*](https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-56.pdf).
-
-Here the horizontal axis shows exposure and the height counts majors. Each rectangle is one major, colored by its employment or earnings coefficient. Red indicates a change below the overall average; blue indicates a change above it. Hover for the major's name and values. Each major counts once, regardless of its number of graduates.
-
+::: {.splash}
 ```{ojs}
-import {exposure_measures, make_major_search, make_search_status, make_exposure_hist} from "./components/exposure_hist.js";
-
-degree_data = FileAttachment("./data/ai_exposure_by_field_of_degree.csv").csv({typed: true})
-
-viewof exposure_hist_measure = Inputs.radio(exposure_measures, {
-  label: "AI exposure",
-  value: "GPT4Beta"
-})
-
-viewof exposure_hist_outcome = Inputs.radio(new Map([
-  ["Employment coefficient", "EmploymentCoefficient2024"],
-  ["Earnings (log coefficient)", "LogEarningsCoefficient2024"]
-]), {
-  label: "Color by",
-  value: "EmploymentCoefficient2024"
-})
-
-viewof major_search = make_major_search(degree_data, "degree-field-suggestions")
-
-make_search_status(degree_data, major_search)
+import {make_exposure_hist} from "./components/exposure_hist.js";
 
 make_exposure_hist(degree_data, {
-  exposure: exposure_hist_measure, outcome: exposure_hist_outcome,
-  search: major_search, width
+  width, height: width / 3, legend: false, animate: true,
+  yAxis: null, xLabel: null,
+  title: html`<div class="splash-plot-title">Histogram of Majors by GPT-4 Beta<br>Shaded by Employment Δ</div>`
 })
 ```
+:::
 
-Bins are 0.25 standard deviations wide for the standardized exposure scores and 5 percentage points wide for the top-quintile share. The color scale is centered at zero and stays fixed when switching exposure measures for the same outcome.
+Just last month, the US Census published [Graduating into Disruption](https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-56.html){target=_blank} [@orr2026], which explores labor market outcomes for AI-exposed college majors. A number of papers have already explored the impact of AI on *professions*. As far as I know, though, this is the first longitudinal study of the impact of AI on early employment outcomes by university *major*.
 
-## Exposure and employment outcomes
+As [my own university](https://www.unca.edu){target=_blank} considers its curriculum, I thought I'd promote this paper with my own interactive look at its main data set. While this post mostly just highlights the work of the Census, I also consider to what extent AI exposure has affected raw employment outcomes - as opposed to just *changes in those outcomes.
 
-Each dot represents one major. Choose an exposure measure for the horizontal axis and an employment or earnings coefficient for the vertical axis. Hover for details or search to highlight a major. These controls operate independently of the histogram above.
+## AI exposure data
+
+The term *AI exposure* generally means to what extent can a *task* be performed more efficiently using AI. That idea can be easily extending to occupations but considering what types of tasks an occupation performs. It can be further extended to college majors by considering the types of occupations those majors generally go into.
+
+There are several ways quantify AI exposure. The key measures used by *Graduating into Disruption*, as described by the paper itself, are
+
+- GPT-4 Beta [@eloundou2024]: accounts for whether the length of time it takes to complete a task can be cut in half by AI.
+- Core task exposure [@eisfeldt2023]: is also task focused but concentrates on tasks considered in the "core" of the occupation,
+- Observed task usage [@handa2025]: uses Anthropic data to measure how much Claude.ai is actually used for various tasks, and
+- Share in top exposure quintile [@orr2026]: measures the proportion of graduates within a major who work in in the top 20% of AI exposed occupations.
+
+The visualizations below allow you to select which AI exposure measure you'd like to see. All AI exposures are reported as number of standard deviations from the mean. For example a GPT-4 Beta score of 1.57 for Applied Mathematics means that group's score is 1.57 standard deviations past the mean for all majors.
+
+A key question, of course, is how these AI exposure values affect employment. We can compare against one of two employment measures:
+
+- Employment: percentage of graduates who've found work and
+- Log earnings: logarithm of the average annual earnings of graduates.
+
+
+## Exposure and outcome changes
+
+The key point behind the paper is to study how AI exposure has impacted employment outcomes using the measures described above. The figure below is effectively an interactive version of figures 10 and 11 from the paper. Each point corresponds to a major; its position and shading can be interpreted as follows:
+
+- the horizontal position is AI exposure value as described in the previous section,
+- the vertical position the percentage change in the outcome from 2022 to 2024, and
+- the shading is determined by the number of graduates in the major over the years 2018 -2024.
+
+This version allows you to explore more variations, though, through the radio selectors. In addition, you can hover over a dot to get more information or search for a major to find it.
 
 ```{ojs}
 import {make_exposure_scatter} from "./components/exposure_scatter.js";
+import {exposure_measures, make_major_search} from "./components/exposure_hist.js";
+
+degree_data = FileAttachment("./data/ai_exposure_by_field_of_degree.csv").csv({typed: true})
 
 viewof scatter_exposure = Inputs.radio(exposure_measures, {
   label: "AI exposure",
@@ -59,16 +69,16 @@ viewof scatter_exposure = Inputs.radio(exposure_measures, {
 })
 
 viewof scatter_outcome = Inputs.radio(new Map([
-  ["Employment coefficient", "EmploymentCoefficient2024"],
-  ["Earnings (log coefficient)", "LogEarningsCoefficient2024"]
+  ["Employment Δ", "EmploymentCoefficient2024"],
+  ["Log earnings Δ", "LogEarningsCoefficient2024"]
 ]), {
   label: "Outcome",
   value: "EmploymentCoefficient2024"
 })
 
-viewof scatter_search = make_major_search(degree_data, "scatter-degree-field-suggestions")
+viewof scatter_search = make_major_search(degree_data, "scatter-degree-field-suggestions", {showLabel: false})
 
-make_search_status(degree_data, scatter_search, "scatter plot")
+html`<div style="height: 20px"></div>`
 
 make_exposure_scatter(degree_data, {
   exposure: scatter_exposure, outcome: scatter_outcome,
@@ -76,45 +86,45 @@ make_exposure_scatter(degree_data, {
 })
 ```
 
-The outcome coefficients compare 2024 with 2022 after the paper's statistical adjustments and are centered relative to the overall average change. Employment is measured one quarter after graduation; full-quarter earnings from the dominant job are measured two quarters after graduation. Negative coefficients mean a change below the overall average. Earnings are shown as 100 times the log coefficient, approximately a percentage difference for small values. Exposure measures describe exposure, rather than harm by definition.
+Note that, in every choice of selector configuration, increased AI exposure generally implies a negative effect on employment outcomes. You can hover over the dots in the lower right to find which majors have been impacted the most. Not surprisingly, many subfields of computer science and engineering have a lot of AI exposure.
 
-## Outcomes and trends
+Every field that's more than one standard deviation past the GPT-4 Beta mean, though, has had negative employment changes.
 
-Each dot is one of the 43 matched majors. The horizontal axis shows the Fed's outcome level; the vertical axis shows the Census paper's adjusted change from 2022 to 2024, relative to the overall average change. Color indicates GPT-4 Beta exposure. Hover to identify a major and see its values.
+Not all fields with negative employment outcomes have been unduly impacted by AI - Intercultural and International Studies, for example. Perhaps, there is something else impacting that field?
 
-```{ojs}
-import {make_outcome_trend} from "./components/outcome_trend.js";
-
-matched_major_data = FileAttachment("./data/fed_exposure_matched_majors.csv").csv({typed: true})
-
-viewof outcome_trend_comparison = Inputs.radio(new Map([
-  ["Employment rate vs employment coefficient", "employment"],
-  ["Median wage early career vs log earnings coefficient", "earnings"]
-]), {
-  label: "Compare",
-  value: "employment"
-})
-
-make_outcome_trend(matched_major_data, {comparison: outcome_trend_comparison, width})
-```
-
-In both views, farther right means a better current outcome, and higher means a more favorable adjusted change. Employment rate is calculated as 100 minus the Fed’s unemployment rate: it is the employed share of labor-force participants, excluding people outside the labor force. The sources cover different populations and measures, so the Fed levels are context for the Census trends, rather than their starting or ending values. Mathematics uses only the exact Mathematics exposure field, excluding Applied Mathematics and Statistics.
 
 ## Earnings and AI exposure
 
-Each dot represents one of the 43 matched majors. The horizontal axis shows the Fed's median early-career annual wage; choose an exposure measure for the vertical axis. Hover to identify a major and see its earnings and exposure.
+*Graduating into Disruption* focuses only on *change* in employment and earnings; it does not explore current values. Thus, it's possible that a degree like computer science might still offer high wages relative to other majors, even if they've come down some. Unfortunately, the authors don't offer any data on that so I thought I'd try to find some of my own.
+
+The scatter plot below is based on data from the Federal Reserve [@nyfed2026], in addition to the data from Graduating into Disruption. The Fed provides data on early career median earnings by major. The Fed data and the Census data do not match perfectly  but there is significant overlap between job labels. Thus, we're able to plot median pay vs AI exposure for 2024, as shown below.
+ 
 
 ```{ojs}
 import {make_earnings_exposure} from "./components/earnings_exposure.js";
+import {exposure_measures as earnings_exposure_choices} from "./components/exposure_hist.js";
 
-viewof earnings_exposure_measure = Inputs.radio(exposure_measures, {
+matched_major_data = FileAttachment("./data/fed_exposure_matched_majors.csv").csv({typed: true})
+
+viewof earnings_exposure_measure = Inputs.radio(earnings_exposure_choices, {
   label: "AI exposure",
   value: "GPT4Beta"
 })
 
-make_earnings_exposure(matched_major_data, {exposure: earnings_exposure_measure, width})
+viewof earnings_major_search = make_major_search(matched_major_data, "earnings-major-suggestions", {
+  showLabel: false, nameKey: "FedMajor"
+})
+
+html`<div style="height: 20px"></div>`
+
+make_earnings_exposure(matched_major_data, {
+  exposure: earnings_exposure_measure, search: earnings_major_search, width
+})
 ```
 
-Higher values indicate greater AI exposure, rather than a worse outcome by definition. The first three measures are standardized; the top-quintile measure is a share. These comparisons use the same matched majors as the outcomes-and-trends plot.
+One thing we see quite clearly for this group of professions is that increased AI exposure generally comes with higher pay.
 
-[Download the matched data](data/fed_exposure_matched_majors.csv) · [Download the full exposure data](data/ai_exposure_by_field_of_degree.csv) · [Column definitions and source notes](data/README.md)
+## References
+
+::: {#refs}
+:::

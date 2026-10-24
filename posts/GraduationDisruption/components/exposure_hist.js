@@ -1,3 +1,4 @@
+import {major_tooltip} from "./tooltip.js";
 import * as Plot from "https://cdn.jsdelivr.net/npm/@observablehq/plot@0.6.17/+esm";
 import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7/+esm";
 
@@ -8,21 +9,21 @@ export const exposure_measures = new Map([
   ["Share in top exposure quintile", "ShareTopExposureQuintile"]
 ]);
 
-export function make_major_search(data, listId) {
+export function make_major_search(data, listId, {showLabel = true, nameKey = "FieldOfDegree"} = {}) {
   const form = document.createElement("form");
   const label = document.createElement("label");
-  label.textContent = "Find a major ";
+  label.textContent = showLabel ? "Find a major " : "";
   const input = document.createElement("input");
   input.type = "search";
   input.setAttribute("aria-label", "Find a major");
-  input.placeholder = "Start typing a degree field…";
+  input.placeholder = "Find a major…";
   input.setAttribute("list", listId);
   input.style.cssText = "width: min(100%, 30rem); padding: 0.4rem; color: inherit; background: transparent; border: 1px solid #888; border-radius: 4px;";
   const suggestions = document.createElement("datalist");
   suggestions.id = listId;
-  for (const d of [...data].sort((a, b) => a.FieldOfDegree.localeCompare(b.FieldOfDegree))) {
+  for (const d of [...data].sort((a, b) => a[nameKey].localeCompare(b[nameKey]))) {
     const option = document.createElement("option");
-    option.value = d.FieldOfDegree;
+    option.value = d[nameKey];
     suggestions.append(option);
   }
   const clear = document.createElement("button");
@@ -66,7 +67,9 @@ export function make_search_status(data, query, kind = "histogram") {
 export function make_exposure_hist(data, {
   exposure: exposure_hist_measure = "GPT4Beta",
   outcome: exposure_hist_outcome = "EmploymentCoefficient2024",
-  search = "", width = 778
+  search = "", width = 778, height = 460, legend = true,
+  yAxis = undefined, xLabel = undefined, title = undefined,
+  animate = false
 } = {}) {
   const selected_major = find_major(data, search);
   const exposure_hist_label = [...exposure_measures].find(([, key]) => key === exposure_hist_measure)[0]
@@ -90,7 +93,6 @@ export function make_exposure_hist(data, {
           : `${d[exposure_hist_measure].toFixed(2)} SD`;
         const coefficient = 100 * d[exposure_hist_outcome];
         const units = exposure_hist_is_employment ? "percentage points" : "log points × 100";
-        const se = 100 * d[exposure_hist_is_employment ? "EmploymentStandardError2024" : "LogEarningsStandardError2024"];
         return {
           FieldOfDegreeCode: d.FieldOfDegreeCode,
           x1: bin * binWidth,
@@ -98,22 +100,25 @@ export function make_exposure_hist(data, {
           y1: base,
           y2: base + 1,
           coefficient,
-          details: `${d.FieldOfDegree}\nDegree code: ${d.FieldOfDegreeCode}\n${exposure_hist_label}: ${exposure}\n${exposure_hist_is_employment ? "Employment" : "Log earnings"}: ${coefficient.toFixed(1)} ${units}\nStandard error: ${se.toFixed(1)} ${units}\n2018–2022 graduates: ${d.N2018to2022.toLocaleString("en-US")}`
+          details: `${d.FieldOfDegree}\n${exposure_hist_label}: ${exposure}\n${exposure_hist_is_employment ? "Employment" : "Log earnings"}: ${coefficient.toFixed(1)} ${units}\n2018–2022 graduates: ${d.N2018to2022.toLocaleString("en-US")}`
         };
       });
   })();
 
   const chart = Plot.plot({
     width,
-    height: 460,
+    height,
+    title,
     marginLeft: 52,
     marginBottom: 55,
     x: {
-      label: exposure_hist_is_share ? exposure_hist_label : `${exposure_hist_label} (standard deviations)`,
+      label: xLabel === undefined
+        ? (exposure_hist_is_share ? exposure_hist_label : `${exposure_hist_label} (standard deviations)`)
+        : xLabel,
       tickFormat: exposure_hist_is_share ? ".0%" : ".2~f",
       ticks: width < 500 ? 5 : 10
     },
-    y: {label: "Number of majors", grid: true, tickFormat: "d"},
+    y: {axis: yAxis, label: "Number of majors", grid: true, tickFormat: "d"},
     color: {
       type: "diverging",
       scheme: "rdbu",
@@ -122,7 +127,7 @@ export function make_exposure_hist(data, {
       label: exposure_hist_is_employment
         ? "Employment coefficient (percentage points)"
         : "Earnings coefficient (log points × 100)",
-      legend: true,
+      legend,
       tickFormat: ".1f"
     },
     marks: [
@@ -132,7 +137,7 @@ export function make_exposure_hist(data, {
         fillOpacity: d => !selected_major || d.FieldOfDegreeCode === selected_major.FieldOfDegreeCode ? 1 : 0.2,
         inset: 0.6,
         title: "details",
-        tip: {fontSize: 12, lineHeight: 1.3, textPadding: 10}
+        tip: major_tooltip(exposure_hist_label)
       }),
       Plot.rect(exposure_hist_fields.filter(d => d.FieldOfDegreeCode === selected_major?.FieldOfDegreeCode), {
         x1: "x1", x2: "x2", y1: "y1", y2: "y2",
@@ -142,5 +147,17 @@ export function make_exposure_hist(data, {
       Plot.ruleY([0])
     ]
   })
+  if (animate) {
+    // Fill each column bottom to top, moving from left to right.
+    const rectangles = [...chart.querySelectorAll('g[aria-label="rect"] rect')]
+      .sort((a, b) => +a.getAttribute("x") - +b.getAttribute("x")
+        || +b.getAttribute("y") - +a.getAttribute("y"));
+    d3.selectAll(rectangles)
+      .attr("opacity", 0)
+      .transition()
+      .delay((d, i) => i * 18)
+      .duration(150)
+      .attr("opacity", 1);
+  }
   return chart;
 }

@@ -21,3 +21,16 @@
 body.quarto-dark .observablehq {
   color-scheme: dark;
 }
+
+/* Keep the splash plot title understated. */
+.splash .observablehq figure[class^="plot-"] > h2,
+.splash-plot-title {
+  font-size: 0.9rem;
+  font-style: italic;
+  font-weight: normal;
+}
+
+/* Long bibliography URLs must not widen the article or its responsive plots. */
+#refs a {
+  overflow-wrap: anywhere;
+}

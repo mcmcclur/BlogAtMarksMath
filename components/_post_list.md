@@ -2,7 +2,7 @@
 
 - [Graduation Disruption](/posts/GraduationDisruption/){.lead}  
   [Thursday, October 22, 2026]{.small .text-muted}  
-  A look at career opportunities in the light of AI  
+  A data based look at changes in career opportunities in the light of AI  
 - [Proof, Progress, and Königsberg](/posts/ProofProgressAndKonigsberg/){.lead}  
   [Monday, October 12, 2026]{.small .text-muted}  
   This post presents a discussion of how the mathematical community develops understanding using Euler's solution of the seven bridges of Königsberg as a guide. We also contrast that with the effect of Open AI's recent research dump.  

@@ -12,14 +12,17 @@ export function pearson_correlation(data, x, y) {
   return xx > 0 && yy > 0 ? cross / Math.sqrt(xx * yy) : NaN;
 }
 
-export function with_correlation(chart, correlation, count, {matched = false, regression = false, search = false} = {}) {
+export function with_correlation(chart, correlation, count, {matched = false, regression = false, search = false, compact = false, below = false} = {}) {
     const container = document.createElement("div");
     const summary = document.createElement("p");
     const value = document.createElement("strong");
-    value.textContent = `Pearson’s r: ${Number.isFinite(correlation) ? correlation.toFixed(3) : "undefined"}`;
-    summary.append(value, ` · ${count} ${matched ? "matched " : ""}majors, equally weighted.`);
-    if (regression) summary.append(" The line is a least-squares fit; shading shows its 95% confidence band.");
-    if (search) summary.append(" Search highlights a major without changing the fit or correlation.");
-    container.append(summary, chart);
+    value.textContent = `${compact ? "Correlation" : "Pearson’s r"}: ${Number.isFinite(correlation) ? correlation.toFixed(3) : "undefined"}`;
+    summary.append(value);
+    if (!compact) {
+      summary.append(` · ${count} ${matched ? "matched " : ""}majors, equally weighted.`);
+      if (regression) summary.append(" The line is a least-squares fit; shading shows its 95% confidence band.");
+      if (search) summary.append(" Search highlights a major without changing the fit or correlation.");
+    }
+    container.append(...(below ? [chart, summary] : [summary, chart]));
     return container;
 }
