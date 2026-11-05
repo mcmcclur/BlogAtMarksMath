@@ -1,0 +1,3051 @@
+{
+  "source": "https://www.poliwave.com/us/live/midterms-2026/house",
+  "retrieved_at": "2026-11-04T22:58:16.280Z",
+  "rows": [
+    {
+      "district": "Alabama 1",
+      "district_id": "AL-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/alabama-01",
+      "called": true,
+      "result": "Republican Party  +18.1 Poliwave call Jerry Carl "
+    },
+    {
+      "district": "Alabama 2",
+      "district_id": "AL-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/alabama-02",
+      "called": true,
+      "result": "Democratic Party  +7.5 Poliwave call Shomari C. FiguresIncumbent "
+    },
+    {
+      "district": "Alabama 3",
+      "district_id": "AL-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/alabama-03",
+      "called": true,
+      "result": "Republican Party  +27.9 Poliwave call Mike RogersIncumbent "
+    },
+    {
+      "district": "Alabama 4",
+      "district_id": "AL-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/alabama-04",
+      "called": true,
+      "result": "Republican Party  +49.7 Poliwave call Robert B. AderholtIncumbent "
+    },
+    {
+      "district": "Alabama 5",
+      "district_id": "AL-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/alabama-05",
+      "called": true,
+      "result": "Republican Party  +6.5 Poliwave call Dale W. StrongIncumbent "
+    },
+    {
+      "district": "Alabama 6",
+      "district_id": "AL-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/alabama-06",
+      "called": true,
+      "result": "Republican Party  +14.9 Poliwave call Gary PalmerIncumbent "
+    },
+    {
+      "district": "Alabama 7",
+      "district_id": "AL-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/alabama-07",
+      "called": true,
+      "result": "Democratic Party  +38.8 Poliwave call Terri SewellIncumbent "
+    },
+    {
+      "district": "Alaska at-large",
+      "district_id": "AK-AL",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/alaska-at-large",
+      "called": false,
+      "result": "Republican Party  +9.2  Nick BegichIncumbent "
+    },
+    {
+      "district": "Arizona 1",
+      "district_id": "AZ-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/arizona-01",
+      "called": false,
+      "result": "Democratic Party  +7.2  Amish Shah Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Arizona 2",
+      "district_id": "AZ-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/arizona-02",
+      "called": false,
+      "result": "Republican Party  +0.3  Eli CraneIncumbent "
+    },
+    {
+      "district": "Arizona 3",
+      "district_id": "AZ-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/arizona-03",
+      "called": true,
+      "result": "Democratic Party  +81.3 Poliwave call Yassamin AnsariIncumbent "
+    },
+    {
+      "district": "Arizona 4",
+      "district_id": "AZ-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/arizona-04",
+      "called": true,
+      "result": "Democratic Party  +26.9 Poliwave call Greg StantonIncumbent "
+    },
+    {
+      "district": "Arizona 5",
+      "district_id": "AZ-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/arizona-05",
+      "called": false,
+      "result": "Republican Party  +2.2  Mark Lamb "
+    },
+    {
+      "district": "Arizona 6",
+      "district_id": "AZ-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/arizona-06",
+      "called": false,
+      "result": "Democratic Party  +7.8  JoAnna Mendoza Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Arizona 7",
+      "district_id": "AZ-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/arizona-07",
+      "called": true,
+      "result": "Democratic Party  +42.9 Poliwave call Adelita GrijalvaIncumbent "
+    },
+    {
+      "district": "Arizona 8",
+      "district_id": "AZ-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/arizona-08",
+      "called": false,
+      "result": "Republican Party  +2.2  Abraham \"Abe\" HamadehIncumbent "
+    },
+    {
+      "district": "Arizona 9",
+      "district_id": "AZ-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/arizona-09",
+      "called": true,
+      "result": "Republican Party  +15.6 Poliwave call Paul GosarIncumbent "
+    },
+    {
+      "district": "Arkansas 1",
+      "district_id": "AR-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/arkansas-01",
+      "called": true,
+      "result": "Republican Party  +34.5 Poliwave call REP Rick Crawford "
+    },
+    {
+      "district": "Arkansas 2",
+      "district_id": "AR-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/arkansas-02",
+      "called": false,
+      "result": "Republican Party  +1.8  REP French Hill "
+    },
+    {
+      "district": "Arkansas 3",
+      "district_id": "AR-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/arkansas-03",
+      "called": true,
+      "result": "Republican Party  +13.4 Poliwave call REP Steve Womack "
+    },
+    {
+      "district": "Arkansas 4",
+      "district_id": "AR-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/arkansas-04",
+      "called": true,
+      "result": "Republican Party  +31.0 Poliwave call REP Bruce Westerman "
+    },
+    {
+      "district": "California 1",
+      "district_id": "CA-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-01",
+      "called": true,
+      "result": "Democratic Party  +14.1 Poliwave call Mike McGuire "
+    },
+    {
+      "district": "California 2",
+      "district_id": "CA-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-02",
+      "called": true,
+      "result": "Democratic Party  +33.1 Poliwave call Jared HuffmanIncumbent "
+    },
+    {
+      "district": "California 3",
+      "district_id": "CA-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-03",
+      "called": true,
+      "result": "Democratic Party  +14.1 Poliwave call Ami BeraIncumbent "
+    },
+    {
+      "district": "California 4",
+      "district_id": "CA-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-04",
+      "called": false,
+      "result": "Democratic Party  +3.6  Eric Jones "
+    },
+    {
+      "district": "California 5",
+      "district_id": "CA-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-05",
+      "called": true,
+      "result": "Republican Party  +12.4 Poliwave call Tom McClintockIncumbent "
+    },
+    {
+      "district": "California 6",
+      "district_id": "CA-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-06",
+      "called": true,
+      "result": "Democratic Party  +15.0 Poliwave call Richard Pan "
+    },
+    {
+      "district": "California 7",
+      "district_id": "CA-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-07",
+      "called": true,
+      "result": "Democratic Party  +14.8 Poliwave call Doris MatsuiIncumbent "
+    },
+    {
+      "district": "California 8",
+      "district_id": "CA-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-08",
+      "called": true,
+      "result": "Democratic Party  +44.7 Poliwave call John GaramendiIncumbent "
+    },
+    {
+      "district": "California 9",
+      "district_id": "CA-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-09",
+      "called": true,
+      "result": "Democratic Party  +31.6 Poliwave call Josh HarderIncumbent "
+    },
+    {
+      "district": "California 10",
+      "district_id": "CA-10",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-10",
+      "called": true,
+      "result": "Democratic Party  +38.1 Poliwave call Mark DeSaulnierIncumbent "
+    },
+    {
+      "district": "California 11",
+      "district_id": "CA-11",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-11",
+      "called": true,
+      "result": "Democratic Party  +10.8 Poliwave call Scott Wiener "
+    },
+    {
+      "district": "California 12",
+      "district_id": "CA-12",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-12",
+      "called": true,
+      "result": "Democratic Party  +59.5 Poliwave call Lateefah SimonIncumbent "
+    },
+    {
+      "district": "California 13",
+      "district_id": "CA-13",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-13",
+      "called": true,
+      "result": "Democratic Party  +22.6 Poliwave call Adam GrayIncumbent "
+    },
+    {
+      "district": "California 14",
+      "district_id": "CA-14",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-14",
+      "called": true,
+      "result": "Democratic Party  +13.1 Poliwave call Aisha WahabIncumbent "
+    },
+    {
+      "district": "California 15",
+      "district_id": "CA-15",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-15",
+      "called": true,
+      "result": "Democratic Party  +54.8 Poliwave call Kevin MullinIncumbent "
+    },
+    {
+      "district": "California 16",
+      "district_id": "CA-16",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-16",
+      "called": true,
+      "result": "Democratic Party  +51.8 Poliwave call Sam LiccardoIncumbent "
+    },
+    {
+      "district": "California 17",
+      "district_id": "CA-17",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-17",
+      "called": true,
+      "result": "Democratic Party  +41.0 Poliwave call Ro KhannaIncumbent "
+    },
+    {
+      "district": "California 18",
+      "district_id": "CA-18",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-18",
+      "called": true,
+      "result": "Democratic Party  +43.3 Poliwave call Zoe LofgrenIncumbent "
+    },
+    {
+      "district": "California 19",
+      "district_id": "CA-19",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-19",
+      "called": true,
+      "result": "Democratic Party  +44.0 Poliwave call Jimmy PanettaIncumbent "
+    },
+    {
+      "district": "California 20",
+      "district_id": "CA-20",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-20",
+      "called": true,
+      "result": "Republican Party  +25.2 Poliwave call Vince FongIncumbent "
+    },
+    {
+      "district": "California 21",
+      "district_id": "CA-21",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-21",
+      "called": true,
+      "result": "Democratic Party  +24.4 Poliwave call Jim CostaIncumbent "
+    },
+    {
+      "district": "California 22",
+      "district_id": "CA-22",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-22",
+      "called": true,
+      "result": "Democratic Party  +32.8 Poliwave call Randy Villegas "
+    },
+    {
+      "district": "California 23",
+      "district_id": "CA-23",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-23",
+      "called": true,
+      "result": "Republican Party  +2.7 Poliwave call Jay ObernolteIncumbent "
+    },
+    {
+      "district": "California 24",
+      "district_id": "CA-24",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-24",
+      "called": true,
+      "result": "Democratic Party  +31.7 Poliwave call Salud CarbajalIncumbent "
+    },
+    {
+      "district": "California 25",
+      "district_id": "CA-25",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-25",
+      "called": true,
+      "result": "Democratic Party  +28.8 Poliwave call Raul RuizIncumbent "
+    },
+    {
+      "district": "California 26",
+      "district_id": "CA-26",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-26",
+      "called": true,
+      "result": "Democratic Party  +23.2 Poliwave call Jacqui Irwin "
+    },
+    {
+      "district": "California 27",
+      "district_id": "CA-27",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-27",
+      "called": true,
+      "result": "Democratic Party  +23.4 Poliwave call George WhitesidesIncumbent "
+    },
+    {
+      "district": "California 28",
+      "district_id": "CA-28",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-28",
+      "called": true,
+      "result": "Democratic Party  +36.7 Poliwave call Judy ChuIncumbent "
+    },
+    {
+      "district": "California 29",
+      "district_id": "CA-29",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-29",
+      "called": true,
+      "result": "Democratic Party  +20.4 Poliwave call Luz Maria RivasIncumbent "
+    },
+    {
+      "district": "California 30",
+      "district_id": "CA-30",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-30",
+      "called": true,
+      "result": "Democratic Party  +50.9 Poliwave call Laura FriedmanIncumbent "
+    },
+    {
+      "district": "California 31",
+      "district_id": "CA-31",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-31",
+      "called": true,
+      "result": "Democratic Party  +27.7 Poliwave call Gil CisnerosIncumbent "
+    },
+    {
+      "district": "California 32",
+      "district_id": "CA-32",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-32",
+      "called": true,
+      "result": "Democratic Party  +31.6 Poliwave call Brad ShermanIncumbent "
+    },
+    {
+      "district": "California 33",
+      "district_id": "CA-33",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-33",
+      "called": true,
+      "result": "Democratic Party  +35.3 Poliwave call Pete AguilarIncumbent "
+    },
+    {
+      "district": "California 34",
+      "district_id": "CA-34",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-34",
+      "called": true,
+      "result": "Democratic Party  +17.3 Poliwave call Angela Gonzales-Torres "
+    },
+    {
+      "district": "California 35",
+      "district_id": "CA-35",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-35",
+      "called": true,
+      "result": "Democratic Party  +31.2 Poliwave call Norma J. TorresIncumbent "
+    },
+    {
+      "district": "California 36",
+      "district_id": "CA-36",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-36",
+      "called": true,
+      "result": "Democratic Party  +41.3 Poliwave call Ted W. LieuIncumbent "
+    },
+    {
+      "district": "California 37",
+      "district_id": "CA-37",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-37",
+      "called": true,
+      "result": "Democratic Party  +24.0 Poliwave call Sydney Kamlager-DoveIncumbent "
+    },
+    {
+      "district": "California 38",
+      "district_id": "CA-38",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-38",
+      "called": true,
+      "result": "Democratic Party  +30.0 Poliwave call Hilda Solis "
+    },
+    {
+      "district": "California 39",
+      "district_id": "CA-39",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-39",
+      "called": true,
+      "result": "Democratic Party  +30.7 Poliwave call Mark TakanoIncumbent "
+    },
+    {
+      "district": "California 40",
+      "district_id": "CA-40",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-40",
+      "called": true,
+      "result": "Republican Party  +9.1 Poliwave call Ken CalvertIncumbent "
+    },
+    {
+      "district": "California 41",
+      "district_id": "CA-41",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-41",
+      "called": true,
+      "result": "Democratic Party  +29.9 Poliwave call Linda SanchezIncumbent "
+    },
+    {
+      "district": "California 42",
+      "district_id": "CA-42",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-42",
+      "called": true,
+      "result": "Democratic Party  +19.3 Poliwave call Robert GarciaIncumbent "
+    },
+    {
+      "district": "California 43",
+      "district_id": "CA-43",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-43",
+      "called": true,
+      "result": "Democratic Party  +62.5 Poliwave call Maxine WatersIncumbent "
+    },
+    {
+      "district": "California 44",
+      "district_id": "CA-44",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-44",
+      "called": true,
+      "result": "Democratic Party  +59.6 Poliwave call Nanette Diaz BarraganIncumbent "
+    },
+    {
+      "district": "California 45",
+      "district_id": "CA-45",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-45",
+      "called": true,
+      "result": "Democratic Party  +17.5 Poliwave call Derek TranIncumbent "
+    },
+    {
+      "district": "California 46",
+      "district_id": "CA-46",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-46",
+      "called": true,
+      "result": "Democratic Party  +36.1 Poliwave call Lou CorreaIncumbent "
+    },
+    {
+      "district": "California 47",
+      "district_id": "CA-47",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-47",
+      "called": true,
+      "result": "Democratic Party  +13.5 Poliwave call Dave MinIncumbent "
+    },
+    {
+      "district": "California 48",
+      "district_id": "CA-48",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-48",
+      "called": true,
+      "result": "Democratic Party  +19.2 Poliwave call Marni von Wilpert "
+    },
+    {
+      "district": "California 49",
+      "district_id": "CA-49",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-49",
+      "called": true,
+      "result": "Democratic Party  +15.0 Poliwave call Mike LevinIncumbent "
+    },
+    {
+      "district": "California 50",
+      "district_id": "CA-50",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-50",
+      "called": true,
+      "result": "Democratic Party  +22.0 Poliwave call Scott PetersIncumbent "
+    },
+    {
+      "district": "California 51",
+      "district_id": "CA-51",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-51",
+      "called": true,
+      "result": "Democratic Party  +26.3 Poliwave call Sara JacobsIncumbent "
+    },
+    {
+      "district": "California 52",
+      "district_id": "CA-52",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/california-52",
+      "called": true,
+      "result": "Democratic Party  +37.9 Poliwave call Juan VargasIncumbent "
+    },
+    {
+      "district": "Colorado 1",
+      "district_id": "CO-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/colorado-01",
+      "called": true,
+      "result": "Democratic Party  +64.4 Poliwave call Melat Kiros "
+    },
+    {
+      "district": "Colorado 2",
+      "district_id": "CO-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/colorado-02",
+      "called": true,
+      "result": "Democratic Party  +51.5 Poliwave call Joe NeguseIncumbent "
+    },
+    {
+      "district": "Colorado 3",
+      "district_id": "CO-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/colorado-03",
+      "called": false,
+      "result": "Republican Party  +0.7  Jeff HurdIncumbent "
+    },
+    {
+      "district": "Colorado 4",
+      "district_id": "CO-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/colorado-04",
+      "called": false,
+      "result": "Democratic Party  +1.4  Eileen Laubacher Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Colorado 5",
+      "district_id": "CO-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/colorado-05",
+      "called": false,
+      "result": "Democratic Party  +5.1  Jessica Killin Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Colorado 6",
+      "district_id": "CO-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/colorado-06",
+      "called": true,
+      "result": "Democratic Party  +34.6 Poliwave call Jason CrowIncumbent "
+    },
+    {
+      "district": "Colorado 7",
+      "district_id": "CO-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/colorado-07",
+      "called": true,
+      "result": "Democratic Party  +24.4 Poliwave call Brittany PettersenIncumbent "
+    },
+    {
+      "district": "Colorado 8",
+      "district_id": "CO-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/colorado-08",
+      "called": true,
+      "result": "Democratic Party  +14.8 Poliwave call Manny Rutinel Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Connecticut 1",
+      "district_id": "CT-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/connecticut-01",
+      "called": true,
+      "result": "Democratic Party  +32.8 Poliwave call Luke Bronin "
+    },
+    {
+      "district": "Connecticut 2",
+      "district_id": "CT-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/connecticut-02",
+      "called": true,
+      "result": "Democratic Party  +24.9 Poliwave call Joe CourtneyIncumbent "
+    },
+    {
+      "district": "Connecticut 3",
+      "district_id": "CT-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/connecticut-03",
+      "called": true,
+      "result": "Democratic Party  +24.0 Poliwave call Rosa DeLauroIncumbent "
+    },
+    {
+      "district": "Connecticut 4",
+      "district_id": "CT-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/connecticut-04",
+      "called": true,
+      "result": "Democratic Party  +33.0 Poliwave call Jim HimesIncumbent "
+    },
+    {
+      "district": "Connecticut 5",
+      "district_id": "CT-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/connecticut-05",
+      "called": true,
+      "result": "Democratic Party  +15.7 Poliwave call Jahana HayesIncumbent "
+    },
+    {
+      "district": "Delaware at-large",
+      "district_id": "DE-AL",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/delaware-at-large",
+      "called": true,
+      "result": "Democratic Party  +28.7 Poliwave call SARAH MCBRIDEIncumbent "
+    },
+    {
+      "district": "Florida 1",
+      "district_id": "FL-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-01",
+      "called": true,
+      "result": "Republican Party  +27.0 Poliwave call Jimmy PatronisIncumbent "
+    },
+    {
+      "district": "Florida 2",
+      "district_id": "FL-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-02",
+      "called": true,
+      "result": "Republican Party  +4.3 Poliwave call Austin Rogers "
+    },
+    {
+      "district": "Florida 3",
+      "district_id": "FL-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-03",
+      "called": true,
+      "result": "Republican Party  +12.2 Poliwave call Kat CammackIncumbent "
+    },
+    {
+      "district": "Florida 4",
+      "district_id": "FL-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-04",
+      "called": true,
+      "result": "Republican Party  +2.1 Poliwave call Aaron BeanIncumbent "
+    },
+    {
+      "district": "Florida 5",
+      "district_id": "FL-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-05",
+      "called": true,
+      "result": "Republican Party  +12.8 Poliwave call John H. RutherfordIncumbent "
+    },
+    {
+      "district": "Florida 6",
+      "district_id": "FL-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-06",
+      "called": true,
+      "result": "Republican Party  +19.0 Poliwave call Randy FineIncumbent "
+    },
+    {
+      "district": "Florida 7",
+      "district_id": "FL-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-07",
+      "called": false,
+      "result": "Republican Party  +0.5  Ryan Elijah "
+    },
+    {
+      "district": "Florida 8",
+      "district_id": "FL-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-08",
+      "called": true,
+      "result": "Republican Party  +6.3 Poliwave call Mike HaridopolosIncumbent "
+    },
+    {
+      "district": "Florida 9",
+      "district_id": "FL-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-09",
+      "called": false,
+      "result": "Democratic Party  +0.5  Darren SotoIncumbent "
+    },
+    {
+      "district": "Florida 10",
+      "district_id": "FL-10",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-10",
+      "called": true,
+      "result": "Democratic Party   Poliwave call Maxwell Alejandro FrostIncumbent "
+    },
+    {
+      "district": "Florida 11",
+      "district_id": "FL-11",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-11",
+      "called": true,
+      "result": "Republican Party  +7.0 Poliwave call Joe Strada "
+    },
+    {
+      "district": "Florida 12",
+      "district_id": "FL-12",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-12",
+      "called": true,
+      "result": "Republican Party  +6.8 Poliwave call Gus Michael BilirakisIncumbent "
+    },
+    {
+      "district": "Florida 13",
+      "district_id": "FL-13",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-13",
+      "called": false,
+      "result": "Republican Party  +0.8  Anna LunaIncumbent "
+    },
+    {
+      "district": "Florida 14",
+      "district_id": "FL-14",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-14",
+      "called": true,
+      "result": "Democratic Party  +5.3 Poliwave call Kathy CastorIncumbent "
+    },
+    {
+      "district": "Florida 15",
+      "district_id": "FL-15",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-15",
+      "called": true,
+      "result": "Republican Party  +8.6 Poliwave call Laurel LeeIncumbent "
+    },
+    {
+      "district": "Florida 16",
+      "district_id": "FL-16",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-16",
+      "called": true,
+      "result": "Republican Party  +4.3 Poliwave call Sydney Gruters "
+    },
+    {
+      "district": "Florida 17",
+      "district_id": "FL-17",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-17",
+      "called": true,
+      "result": "Republican Party  +18.3 Poliwave call Greg SteubeIncumbent "
+    },
+    {
+      "district": "Florida 18",
+      "district_id": "FL-18",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-18",
+      "called": true,
+      "result": "Republican Party  +3.7 Poliwave call Scott FranklinIncumbent "
+    },
+    {
+      "district": "Florida 19",
+      "district_id": "FL-19",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-19",
+      "called": true,
+      "result": "Republican Party  +23.5 Poliwave call Jim Schwartzel "
+    },
+    {
+      "district": "Florida 20",
+      "district_id": "FL-20",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-20",
+      "called": true,
+      "result": "Democratic Party  +52.6 Poliwave call Debbie Wasserman SchultzIncumbent "
+    },
+    {
+      "district": "Florida 21",
+      "district_id": "FL-21",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-21",
+      "called": true,
+      "result": "Republican Party  +9.2 Poliwave call Brian MastIncumbent "
+    },
+    {
+      "district": "Florida 22",
+      "district_id": "FL-22",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-22",
+      "called": true,
+      "result": "Democratic Party  +3.8 Poliwave call Pia Dandiya "
+    },
+    {
+      "district": "Florida 23",
+      "district_id": "FL-23",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-23",
+      "called": true,
+      "result": "Democratic Party  +31.3 Poliwave call Lois FrankelIncumbent "
+    },
+    {
+      "district": "Florida 24",
+      "district_id": "FL-24",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-24",
+      "called": true,
+      "result": "Democratic Party  +61.2 Poliwave call Oliver G. Gilbert III "
+    },
+    {
+      "district": "Florida 25",
+      "district_id": "FL-25",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-25",
+      "called": true,
+      "result": "Democratic Party  +4.6 Poliwave call Jared MoskowitzIncumbent "
+    },
+    {
+      "district": "Florida 26",
+      "district_id": "FL-26",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-26",
+      "called": false,
+      "result": "Democratic Party  +0.5  Nicole Locklin "
+    },
+    {
+      "district": "Florida 27",
+      "district_id": "FL-27",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-27",
+      "called": false,
+      "result": "Republican Party  +0.5  Maria Elvira SalazarIncumbent "
+    },
+    {
+      "district": "Florida 28",
+      "district_id": "FL-28",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/florida-28",
+      "called": true,
+      "result": "Republican Party  +7.3 Poliwave call Carlos GimenezIncumbent "
+    },
+    {
+      "district": "Georgia 1",
+      "district_id": "GA-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/georgia-01",
+      "called": true,
+      "result": "Republican Party  +2.8 Poliwave call James \"Jim\" Kingston "
+    },
+    {
+      "district": "Georgia 2",
+      "district_id": "GA-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/georgia-02",
+      "called": true,
+      "result": "Democratic Party  +21.7 Poliwave call Sanford BishopIncumbent "
+    },
+    {
+      "district": "Georgia 3",
+      "district_id": "GA-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/georgia-03",
+      "called": true,
+      "result": "Republican Party  +17.2 Poliwave call Brian JackIncumbent "
+    },
+    {
+      "district": "Georgia 4",
+      "district_id": "GA-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/georgia-04",
+      "called": true,
+      "result": "Democratic Party  +65.3 Poliwave call Henry \"Hank\" Johnson Jr.Incumbent "
+    },
+    {
+      "district": "Georgia 5",
+      "district_id": "GA-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/georgia-05",
+      "called": true,
+      "result": "Democratic Party  +80.4 Poliwave call Nikema WilliamsIncumbent "
+    },
+    {
+      "district": "Georgia 6",
+      "district_id": "GA-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/georgia-06",
+      "called": true,
+      "result": "Democratic Party  +61.8 Poliwave call Lucy McBathIncumbent "
+    },
+    {
+      "district": "Georgia 7",
+      "district_id": "GA-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/georgia-07",
+      "called": true,
+      "result": "Republican Party  +12.4 Poliwave call Rich McCormickIncumbent "
+    },
+    {
+      "district": "Georgia 8",
+      "district_id": "GA-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/georgia-08",
+      "called": true,
+      "result": "Republican Party  +20.8 Poliwave call Austin ScottIncumbent "
+    },
+    {
+      "district": "Georgia 9",
+      "district_id": "GA-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/georgia-09",
+      "called": true,
+      "result": "Republican Party  +18.6 Poliwave call Andrew ClydeIncumbent "
+    },
+    {
+      "district": "Georgia 10",
+      "district_id": "GA-10",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/georgia-10",
+      "called": true,
+      "result": "Republican Party  +7.2 Poliwave call Houston Gaines "
+    },
+    {
+      "district": "Georgia 11",
+      "district_id": "GA-11",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/georgia-11",
+      "called": true,
+      "result": "Republican Party  +10.7 Poliwave call John Cowan "
+    },
+    {
+      "district": "Georgia 12",
+      "district_id": "GA-12",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/georgia-12",
+      "called": true,
+      "result": "Republican Party  +4.2 Poliwave call Rick W. AllenIncumbent "
+    },
+    {
+      "district": "Georgia 13",
+      "district_id": "GA-13",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/georgia-13",
+      "called": true,
+      "result": "Democratic Party  +59.7 Poliwave call Jasmine Clark "
+    },
+    {
+      "district": "Georgia 14",
+      "district_id": "GA-14",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/georgia-14",
+      "called": true,
+      "result": "Republican Party  +17.6 Poliwave call Clay FullerIncumbent "
+    },
+    {
+      "district": "Hawaii 1",
+      "district_id": "HI-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/hawaii-01",
+      "called": true,
+      "result": "Democratic Party  +50.8 Poliwave call CASE, Ed "
+    },
+    {
+      "district": "Hawaii 2",
+      "district_id": "HI-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/hawaii-02",
+      "called": true,
+      "result": "Democratic Party  +34.2 Poliwave call TOKUDA, Jill N. "
+    },
+    {
+      "district": "Idaho 1",
+      "district_id": "ID-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/idaho-01",
+      "called": true,
+      "result": "Republican Party  +35.5 Poliwave call Russ FulcherIncumbent "
+    },
+    {
+      "district": "Idaho 2",
+      "district_id": "ID-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/idaho-02",
+      "called": true,
+      "result": "Republican Party  +11.4 Poliwave call Mike SimpsonIncumbent "
+    },
+    {
+      "district": "Illinois 1",
+      "district_id": "IL-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-01",
+      "called": true,
+      "result": "Democratic Party  +40.6 Poliwave call Jonathan JacksonIncumbent "
+    },
+    {
+      "district": "Illinois 2",
+      "district_id": "IL-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-02",
+      "called": true,
+      "result": "Democratic Party  +45.5 Poliwave call Donna Miller "
+    },
+    {
+      "district": "Illinois 3",
+      "district_id": "IL-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-03",
+      "called": true,
+      "result": "Democratic Party  +51.7 Poliwave call Delia RamirezIncumbent "
+    },
+    {
+      "district": "Illinois 4",
+      "district_id": "IL-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-04",
+      "called": true,
+      "result": "Democratic Party  +54.7 Poliwave call Patty Garcia "
+    },
+    {
+      "district": "Illinois 5",
+      "district_id": "IL-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-05",
+      "called": true,
+      "result": "Democratic Party  +51.1 Poliwave call Mike QuigleyIncumbent "
+    },
+    {
+      "district": "Illinois 6",
+      "district_id": "IL-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-06",
+      "called": true,
+      "result": "Democratic Party  +25.0 Poliwave call Sean CastenIncumbent "
+    },
+    {
+      "district": "Illinois 7",
+      "district_id": "IL-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-07",
+      "called": true,
+      "result": "Democratic Party  +78.1 Poliwave call La Shawn K. Ford "
+    },
+    {
+      "district": "Illinois 8",
+      "district_id": "IL-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-08",
+      "called": true,
+      "result": "Democratic Party  +29.6 Poliwave call Melissa Bean "
+    },
+    {
+      "district": "Illinois 9",
+      "district_id": "IL-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-09",
+      "called": true,
+      "result": "Democratic Party  +51.7 Poliwave call Daniel Biss "
+    },
+    {
+      "district": "Illinois 10",
+      "district_id": "IL-10",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-10",
+      "called": true,
+      "result": "Democratic Party  +39.6 Poliwave call Brad SchneiderIncumbent "
+    },
+    {
+      "district": "Illinois 11",
+      "district_id": "IL-11",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-11",
+      "called": true,
+      "result": "Democratic Party  +30.7 Poliwave call Bill FosterIncumbent "
+    },
+    {
+      "district": "Illinois 12",
+      "district_id": "IL-12",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-12",
+      "called": true,
+      "result": "Republican Party  +39.3 Poliwave call Mike BostIncumbent "
+    },
+    {
+      "district": "Illinois 13",
+      "district_id": "IL-13",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-13",
+      "called": true,
+      "result": "Democratic Party  +25.3 Poliwave call Nikki BudzinskiIncumbent "
+    },
+    {
+      "district": "Illinois 14",
+      "district_id": "IL-14",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-14",
+      "called": true,
+      "result": "Democratic Party  +25.1 Poliwave call Lauren UnderwoodIncumbent "
+    },
+    {
+      "district": "Illinois 15",
+      "district_id": "IL-15",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-15",
+      "called": true,
+      "result": "Republican Party  +33.0 Poliwave call Mary MillerIncumbent "
+    },
+    {
+      "district": "Illinois 16",
+      "district_id": "IL-16",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-16",
+      "called": true,
+      "result": "Republican Party  +17.6 Poliwave call Darin LaHoodIncumbent "
+    },
+    {
+      "district": "Illinois 17",
+      "district_id": "IL-17",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/illinois-17",
+      "called": true,
+      "result": "Democratic Party  +20.2 Poliwave call Eric SorensenIncumbent "
+    },
+    {
+      "district": "Indiana 1",
+      "district_id": "IN-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/indiana-01",
+      "called": true,
+      "result": "Democratic Party  +26.0 Poliwave call Frank MrvanIncumbent "
+    },
+    {
+      "district": "Indiana 2",
+      "district_id": "IN-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/indiana-02",
+      "called": true,
+      "result": "Republican Party  +5.2 Poliwave call Rudy YakymIncumbent "
+    },
+    {
+      "district": "Indiana 3",
+      "district_id": "IN-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/indiana-03",
+      "called": true,
+      "result": "Republican Party  +9.8 Poliwave call Marlin StutzmanIncumbent "
+    },
+    {
+      "district": "Indiana 4",
+      "district_id": "IN-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/indiana-04",
+      "called": true,
+      "result": "Republican Party  +8.4 Poliwave call Jim BairdIncumbent "
+    },
+    {
+      "district": "Indiana 5",
+      "district_id": "IN-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/indiana-05",
+      "called": true,
+      "result": "Democratic Party  +3.3 Poliwave call J.D. Ford Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Indiana 6",
+      "district_id": "IN-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/indiana-06",
+      "called": true,
+      "result": "Republican Party  +10.2 Poliwave call Jefferson ShreveIncumbent "
+    },
+    {
+      "district": "Indiana 7",
+      "district_id": "IN-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/indiana-07",
+      "called": true,
+      "result": "Democratic Party  +56.8 Poliwave call Andr\u00e9 CarsonIncumbent "
+    },
+    {
+      "district": "Indiana 8",
+      "district_id": "IN-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/indiana-08",
+      "called": true,
+      "result": "Republican Party  +10.5 Poliwave call Mark MessmerIncumbent "
+    },
+    {
+      "district": "Indiana 9",
+      "district_id": "IN-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/indiana-09",
+      "called": true,
+      "result": "Republican Party  +10.5 Poliwave call Erin HouchinIncumbent "
+    },
+    {
+      "district": "Iowa 1",
+      "district_id": "IA-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/iowa-01",
+      "called": true,
+      "result": "Democratic Party  +9.2 Poliwave call Christina Bohannan Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Iowa 2",
+      "district_id": "IA-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/iowa-02",
+      "called": true,
+      "result": "Democratic Party  +4.0 Poliwave call Lindsay James Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Iowa 3",
+      "district_id": "IA-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/iowa-03",
+      "called": true,
+      "result": "Democratic Party  +7.3 Poliwave call Sarah Trone Garriott Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Iowa 4",
+      "district_id": "IA-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/iowa-04",
+      "called": true,
+      "result": "Republican Party  +18.1 Poliwave call Chris McGowan "
+    },
+    {
+      "district": "Kansas 1",
+      "district_id": "KS-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/kansas-01",
+      "called": true,
+      "result": "Republican Party  +21.9 Poliwave call Tracey MannIncumbent "
+    },
+    {
+      "district": "Kansas 2",
+      "district_id": "KS-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/kansas-02",
+      "called": true,
+      "result": "Republican Party  +6.6 Poliwave call Derek SchmidtIncumbent "
+    },
+    {
+      "district": "Kansas 3",
+      "district_id": "KS-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/kansas-03",
+      "called": true,
+      "result": "Democratic Party  +21.2 Poliwave call Sharice L. DavidsIncumbent "
+    },
+    {
+      "district": "Kansas 4",
+      "district_id": "KS-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/kansas-04",
+      "called": true,
+      "result": "Republican Party  +9.5 Poliwave call Ron EstesIncumbent "
+    },
+    {
+      "district": "Kentucky 1",
+      "district_id": "KY-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/kentucky-01",
+      "called": true,
+      "result": "Republican Party  +35.2 Poliwave call James ComerIncumbent "
+    },
+    {
+      "district": "Kentucky 2",
+      "district_id": "KY-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/kentucky-02",
+      "called": true,
+      "result": "Republican Party  +27.7 Poliwave call S. GuthrieIncumbent "
+    },
+    {
+      "district": "Kentucky 3",
+      "district_id": "KY-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/kentucky-03",
+      "called": true,
+      "result": "Democratic Party  +40.7 Poliwave call Morgan McGarveyIncumbent "
+    },
+    {
+      "district": "Kentucky 4",
+      "district_id": "KY-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/kentucky-04",
+      "called": true,
+      "result": "Republican Party  +13.4 Poliwave call Ed Gallrein "
+    },
+    {
+      "district": "Kentucky 5",
+      "district_id": "KY-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/kentucky-05",
+      "called": true,
+      "result": "Republican Party  +45.8 Poliwave call Hal RogersIncumbent "
+    },
+    {
+      "district": "Kentucky 6",
+      "district_id": "KY-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/kentucky-06",
+      "called": true,
+      "result": "Democratic Party  +9.4 Poliwave call Zach Dembo Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Louisiana 1",
+      "district_id": "LA-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/louisiana-01",
+      "called": true,
+      "result": "Republican Party  +26.8 Poliwave call Steve ScaliseIncumbent "
+    },
+    {
+      "district": "Louisiana 2",
+      "district_id": "LA-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/louisiana-02",
+      "called": true,
+      "result": "Democratic Party  +64.8 Poliwave call Troy A. Carter Sr.Incumbent "
+    },
+    {
+      "district": "Louisiana 3",
+      "district_id": "LA-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/louisiana-03",
+      "called": true,
+      "result": "Republican Party  +34.1 Poliwave call Clay HigginsIncumbent "
+    },
+    {
+      "district": "Louisiana 4",
+      "district_id": "LA-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/louisiana-04",
+      "called": true,
+      "result": "Republican Party  +35.5 Poliwave call Mike JohnsonIncumbent "
+    },
+    {
+      "district": "Louisiana 5",
+      "district_id": "LA-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/louisiana-05",
+      "called": false,
+      "result": "Democratic Party  +0.7  Patricia \"Pat\" Moore "
+    },
+    {
+      "district": "Louisiana 6",
+      "district_id": "LA-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/louisiana-06",
+      "called": false,
+      "result": "Democratic Party  +0.3  Chauna Banks "
+    },
+    {
+      "district": "Maine 1",
+      "district_id": "ME-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/maine-01",
+      "called": true,
+      "result": "Democratic Party  +32.4 Poliwave call Chellie PingreeIncumbent "
+    },
+    {
+      "district": "Maine 2",
+      "district_id": "ME-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/maine-02",
+      "called": false,
+      "result": "Republican Party  +0.6  Paul LePage Republican Party gain from Democratic Party"
+    },
+    {
+      "district": "Maryland 1",
+      "district_id": "MD-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/maryland-01",
+      "called": true,
+      "result": "Republican Party  +11.7 Poliwave call Andy HarrisIncumbent "
+    },
+    {
+      "district": "Maryland 2",
+      "district_id": "MD-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/maryland-02",
+      "called": true,
+      "result": "Democratic Party  +23.1 Poliwave call John \"Johnny O\" Olszewski, Jr.Incumbent "
+    },
+    {
+      "district": "Maryland 3",
+      "district_id": "MD-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/maryland-03",
+      "called": true,
+      "result": "Democratic Party  +30.8 Poliwave call Sarah ElfrethIncumbent "
+    },
+    {
+      "district": "Maryland 4",
+      "district_id": "MD-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/maryland-04",
+      "called": true,
+      "result": "Democratic Party  +82.6 Poliwave call Glenn F. IveyIncumbent "
+    },
+    {
+      "district": "Maryland 5",
+      "district_id": "MD-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/maryland-05",
+      "called": true,
+      "result": "Democratic Party  +37.6 Poliwave call Adrian Boafo "
+    },
+    {
+      "district": "Maryland 6",
+      "district_id": "MD-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/maryland-06",
+      "called": true,
+      "result": "Democratic Party  +15.4 Poliwave call April McClain DelaneyIncumbent "
+    },
+    {
+      "district": "Maryland 7",
+      "district_id": "MD-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/maryland-07",
+      "called": true,
+      "result": "Democratic Party  +66.6 Poliwave call Kweisi MfumeIncumbent "
+    },
+    {
+      "district": "Maryland 8",
+      "district_id": "MD-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/maryland-08",
+      "called": true,
+      "result": "Democratic Party  +66.9 Poliwave call Jamie RaskinIncumbent "
+    },
+    {
+      "district": "Massachusetts 1",
+      "district_id": "MA-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/massachusetts-01",
+      "called": true,
+      "result": "Democratic Party  +30.3 Poliwave call Richard NealIncumbent "
+    },
+    {
+      "district": "Massachusetts 2",
+      "district_id": "MA-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/massachusetts-02",
+      "called": true,
+      "result": "Democratic Party   Poliwave call James P. McGovernIncumbent "
+    },
+    {
+      "district": "Massachusetts 3",
+      "district_id": "MA-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/massachusetts-03",
+      "called": true,
+      "result": "Democratic Party  +35.1 Poliwave call Lori TrahanIncumbent "
+    },
+    {
+      "district": "Massachusetts 4",
+      "district_id": "MA-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/massachusetts-04",
+      "called": true,
+      "result": "Democratic Party  +28.6 Poliwave call Jake AuchinclossIncumbent "
+    },
+    {
+      "district": "Massachusetts 5",
+      "district_id": "MA-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/massachusetts-05",
+      "called": true,
+      "result": "Democratic Party   Poliwave call Katherine M. ClarkIncumbent "
+    },
+    {
+      "district": "Massachusetts 6",
+      "district_id": "MA-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/massachusetts-06",
+      "called": true,
+      "result": "Democratic Party  +26.8 Poliwave call Dan Koh "
+    },
+    {
+      "district": "Massachusetts 7",
+      "district_id": "MA-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/massachusetts-07",
+      "called": true,
+      "result": "Democratic Party   Poliwave call Ayanna S. PressleyIncumbent "
+    },
+    {
+      "district": "Massachusetts 8",
+      "district_id": "MA-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/massachusetts-08",
+      "called": true,
+      "result": "Democratic Party  +42.5 Poliwave call Stephen LynchIncumbent "
+    },
+    {
+      "district": "Massachusetts 9",
+      "district_id": "MA-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/massachusetts-09",
+      "called": true,
+      "result": "Democratic Party  +22.3 Poliwave call Bill KeatingIncumbent "
+    },
+    {
+      "district": "Michigan 1",
+      "district_id": "MI-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/michigan-01",
+      "called": true,
+      "result": "Republican Party  +9.6 Poliwave call Jack BergmanIncumbent "
+    },
+    {
+      "district": "Michigan 2",
+      "district_id": "MI-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/michigan-02",
+      "called": true,
+      "result": "Republican Party  +24.5 Poliwave call John MoolenaarIncumbent "
+    },
+    {
+      "district": "Michigan 3",
+      "district_id": "MI-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/michigan-03",
+      "called": true,
+      "result": "Democratic Party  +15.7 Poliwave call Hillary ScholtenIncumbent "
+    },
+    {
+      "district": "Michigan 4",
+      "district_id": "MI-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/michigan-04",
+      "called": false,
+      "result": "Democratic Party  +1.8  Sean McCann Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Michigan 5",
+      "district_id": "MI-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/michigan-05",
+      "called": true,
+      "result": "Republican Party  +20.5 Poliwave call Tim WalbergIncumbent "
+    },
+    {
+      "district": "Michigan 6",
+      "district_id": "MI-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/michigan-06",
+      "called": true,
+      "result": "Democratic Party  +37.0 Poliwave call Debbie DingellIncumbent "
+    },
+    {
+      "district": "Michigan 7",
+      "district_id": "MI-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/michigan-07",
+      "called": false,
+      "result": "Democratic Party  +3.3  William Lawrence Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Michigan 8",
+      "district_id": "MI-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/michigan-08",
+      "called": true,
+      "result": "Democratic Party  +13.6 Poliwave call Kristen McDonald RivetIncumbent "
+    },
+    {
+      "district": "Michigan 9",
+      "district_id": "MI-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/michigan-09",
+      "called": true,
+      "result": "Republican Party  +27.9 Poliwave call Lisa McClainIncumbent "
+    },
+    {
+      "district": "Michigan 10",
+      "district_id": "MI-10",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/michigan-10",
+      "called": true,
+      "result": "Democratic Party  +7.2 Poliwave call Christina Bertrand Hines Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Michigan 11",
+      "district_id": "MI-11",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/michigan-11",
+      "called": true,
+      "result": "Democratic Party  +24.0 Poliwave call Jeremy Moss "
+    },
+    {
+      "district": "Michigan 12",
+      "district_id": "MI-12",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/michigan-12",
+      "called": true,
+      "result": "Democratic Party  +54.8 Poliwave call Rashida TlaibIncumbent "
+    },
+    {
+      "district": "Michigan 13",
+      "district_id": "MI-13",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/michigan-13",
+      "called": true,
+      "result": "Democratic Party  +56.5 Poliwave call Donavan McKinney "
+    },
+    {
+      "district": "Minnesota 1",
+      "district_id": "MN-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/minnesota-01",
+      "called": false,
+      "result": "Democratic Party  +0.1  Jake Johnson Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Minnesota 2",
+      "district_id": "MN-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/minnesota-02",
+      "called": true,
+      "result": "Democratic Party  +14.3 Poliwave call Matt Little "
+    },
+    {
+      "district": "Minnesota 3",
+      "district_id": "MN-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/minnesota-03",
+      "called": true,
+      "result": "Democratic Party  +28.2 Poliwave call Kelly MorrisonIncumbent "
+    },
+    {
+      "district": "Minnesota 4",
+      "district_id": "MN-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/minnesota-04",
+      "called": true,
+      "result": "Democratic Party  +46.3 Poliwave call Betty McCollumIncumbent "
+    },
+    {
+      "district": "Minnesota 5",
+      "district_id": "MN-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/minnesota-05",
+      "called": true,
+      "result": "Democratic Party  +60.3 Poliwave call Ilhan OmarIncumbent "
+    },
+    {
+      "district": "Minnesota 6",
+      "district_id": "MN-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/minnesota-06",
+      "called": true,
+      "result": "Republican Party  +11.6 Poliwave call Tom EmmerIncumbent "
+    },
+    {
+      "district": "Minnesota 7",
+      "district_id": "MN-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/minnesota-07",
+      "called": true,
+      "result": "Republican Party  +29.9 Poliwave call Michelle FischbachIncumbent "
+    },
+    {
+      "district": "Minnesota 8",
+      "district_id": "MN-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/minnesota-08",
+      "called": true,
+      "result": "Republican Party  +6.2 Poliwave call Pete StauberIncumbent "
+    },
+    {
+      "district": "Mississippi 1",
+      "district_id": "MS-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/mississippi-01",
+      "called": true,
+      "result": "Republican Party  +18.8 Poliwave call Trent KellyIncumbent "
+    },
+    {
+      "district": "Mississippi 2",
+      "district_id": "MS-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/mississippi-02",
+      "called": true,
+      "result": "Democratic Party  +37.5 Poliwave call Bennie G. ThompsonIncumbent "
+    },
+    {
+      "district": "Mississippi 3",
+      "district_id": "MS-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/mississippi-03",
+      "called": true,
+      "result": "Republican Party  +16.8 Poliwave call Michael GuestIncumbent "
+    },
+    {
+      "district": "Mississippi 4",
+      "district_id": "MS-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/mississippi-04",
+      "called": true,
+      "result": "Republican Party  +25.3 Poliwave call Mike EzellIncumbent "
+    },
+    {
+      "district": "Missouri 1",
+      "district_id": "MO-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/missouri-01",
+      "called": true,
+      "result": "Democratic Party  +67.5 Poliwave call Wesley BellIncumbent "
+    },
+    {
+      "district": "Missouri 2",
+      "district_id": "MO-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/missouri-02",
+      "called": true,
+      "result": "Democratic Party  +4.9 Poliwave call Fred Wellman Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Missouri 3",
+      "district_id": "MO-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/missouri-03",
+      "called": true,
+      "result": "Republican Party  +8.5 Poliwave call Bob OnderIncumbent "
+    },
+    {
+      "district": "Missouri 4",
+      "district_id": "MO-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/missouri-04",
+      "called": true,
+      "result": "Republican Party  +25.4 Poliwave call Mark AlfordIncumbent "
+    },
+    {
+      "district": "Missouri 5",
+      "district_id": "MO-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/missouri-05",
+      "called": true,
+      "result": "Democratic Party  +41.4 Poliwave call Emanuel Cleaver IIIncumbent "
+    },
+    {
+      "district": "Missouri 6",
+      "district_id": "MO-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/missouri-06",
+      "called": true,
+      "result": "Republican Party  +19.7 Poliwave call Chris Stigall "
+    },
+    {
+      "district": "Missouri 7",
+      "district_id": "MO-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/missouri-07",
+      "called": true,
+      "result": "Republican Party  +26.8 Poliwave call Eric W. BurlisonIncumbent "
+    },
+    {
+      "district": "Missouri 8",
+      "district_id": "MO-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/missouri-08",
+      "called": true,
+      "result": "Republican Party  +38.6 Poliwave call Jason T. SmithIncumbent "
+    },
+    {
+      "district": "Montana 1",
+      "district_id": "MT-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/montana-01",
+      "called": false,
+      "result": "Democratic Party  +2.8  SAM FORSTAG Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Montana 2",
+      "district_id": "MT-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/montana-02",
+      "called": true,
+      "result": "Republican Party  +26.0 Poliwave call Troy DowningIncumbent "
+    },
+    {
+      "district": "Nebraska 1",
+      "district_id": "NE-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/nebraska-01",
+      "called": false,
+      "result": "Republican Party  +4.1  Mike FloodIncumbent "
+    },
+    {
+      "district": "Nebraska 2",
+      "district_id": "NE-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/nebraska-02",
+      "called": true,
+      "result": "Democratic Party  +15.4 Poliwave call Denise Powell Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Nebraska 3",
+      "district_id": "NE-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/nebraska-03",
+      "called": true,
+      "result": "Republican Party  +51.0 Poliwave call Adrian SmithIncumbent "
+    },
+    {
+      "district": "Nevada 1",
+      "district_id": "NV-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/nevada-01",
+      "called": true,
+      "result": "Democratic Party  +21.0 Poliwave call Titus, Dina "
+    },
+    {
+      "district": "Nevada 2",
+      "district_id": "NV-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/nevada-02",
+      "called": false,
+      "result": "Democratic Party  +5.9  Benitez-Thompson, Teresa F. F. Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Nevada 3",
+      "district_id": "NV-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/nevada-03",
+      "called": true,
+      "result": "Democratic Party  +20.5 Poliwave call Lee, Suzanne "
+    },
+    {
+      "district": "Nevada 4",
+      "district_id": "NV-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/nevada-04",
+      "called": true,
+      "result": "Democratic Party  +22.8 Poliwave call Horsford, Steven "
+    },
+    {
+      "district": "New Hampshire 1",
+      "district_id": "NH-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-hampshire-01",
+      "called": true,
+      "result": "Democratic Party  +14.0 Poliwave call Stefany Shaheen "
+    },
+    {
+      "district": "New Hampshire 2",
+      "district_id": "NH-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-hampshire-02",
+      "called": true,
+      "result": "Democratic Party  +19.3 Poliwave call Maggie GoodlanderIncumbent "
+    },
+    {
+      "district": "New Jersey 1",
+      "district_id": "NJ-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-jersey-01",
+      "called": true,
+      "result": "Democratic Party  +40.3 Poliwave call Donald NorcrossIncumbent "
+    },
+    {
+      "district": "New Jersey 2",
+      "district_id": "NJ-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-jersey-02",
+      "called": false,
+      "result": "Democratic Party  +2.6  Zack Mullock Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "New Jersey 3",
+      "district_id": "NJ-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-jersey-03",
+      "called": true,
+      "result": "Democratic Party  +26.9 Poliwave call Herb ConawayIncumbent "
+    },
+    {
+      "district": "New Jersey 4",
+      "district_id": "NJ-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-jersey-04",
+      "called": true,
+      "result": "Republican Party  +18.2 Poliwave call Christopher H. SmithIncumbent "
+    },
+    {
+      "district": "New Jersey 5",
+      "district_id": "NJ-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-jersey-05",
+      "called": true,
+      "result": "Democratic Party  +27.7 Poliwave call Josh GottheimerIncumbent "
+    },
+    {
+      "district": "New Jersey 6",
+      "district_id": "NJ-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-jersey-06",
+      "called": true,
+      "result": "Democratic Party  +38.0 Poliwave call Frank Pallone Jr.Incumbent "
+    },
+    {
+      "district": "New Jersey 7",
+      "district_id": "NJ-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-jersey-07",
+      "called": true,
+      "result": "Democratic Party  +15.7 Poliwave call Rebecca Bennett Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "New Jersey 8",
+      "district_id": "NJ-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-jersey-08",
+      "called": true,
+      "result": "Democratic Party  +84.3 Poliwave call Rob MenendezIncumbent "
+    },
+    {
+      "district": "New Jersey 9",
+      "district_id": "NJ-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-jersey-09",
+      "called": true,
+      "result": "Democratic Party  +34.9 Poliwave call Nelida PouIncumbent "
+    },
+    {
+      "district": "New Jersey 10",
+      "district_id": "NJ-10",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-jersey-10",
+      "called": true,
+      "result": "Democratic Party  +68.8 Poliwave call LaMonica McIverIncumbent "
+    },
+    {
+      "district": "New Jersey 11",
+      "district_id": "NJ-11",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-jersey-11",
+      "called": true,
+      "result": "Democratic Party  +21.2 Poliwave call Analilia MejiaIncumbent "
+    },
+    {
+      "district": "New Jersey 12",
+      "district_id": "NJ-12",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-jersey-12",
+      "called": true,
+      "result": "Democratic Party  +41.8 Poliwave call Adam Hamawy "
+    },
+    {
+      "district": "New Mexico 1",
+      "district_id": "NM-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-mexico-01",
+      "called": true,
+      "result": "Democratic Party  +27.1 Poliwave call MELANIE ANN STANSBURYIncumbent "
+    },
+    {
+      "district": "New Mexico 2",
+      "district_id": "NM-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-mexico-02",
+      "called": true,
+      "result": "Democratic Party  +17.4 Poliwave call GABRIEL VASQUEZIncumbent "
+    },
+    {
+      "district": "New Mexico 3",
+      "district_id": "NM-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-mexico-03",
+      "called": true,
+      "result": "Democratic Party  +23.0 Poliwave call TERESA LEGER FERNANDEZIncumbent "
+    },
+    {
+      "district": "New York 1",
+      "district_id": "NY-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-01",
+      "called": true,
+      "result": "Republican Party  +2.2 Poliwave call Nicholas J. LaLotaIncumbent "
+    },
+    {
+      "district": "New York 2",
+      "district_id": "NY-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-02",
+      "called": true,
+      "result": "Republican Party  +2.3 Poliwave call Andrew R. GarbarinoIncumbent "
+    },
+    {
+      "district": "New York 3",
+      "district_id": "NY-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-03",
+      "called": false,
+      "result": "Democratic Party  +9.8  Thomas SuozziIncumbent "
+    },
+    {
+      "district": "New York 4",
+      "district_id": "NY-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-04",
+      "called": true,
+      "result": "Democratic Party  +13.4 Poliwave call Laura GillenIncumbent "
+    },
+    {
+      "district": "New York 5",
+      "district_id": "NY-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-05",
+      "called": true,
+      "result": "Democratic Party  +61.2 Poliwave call Gregory MeeksIncumbent "
+    },
+    {
+      "district": "New York 6",
+      "district_id": "NY-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-06",
+      "called": true,
+      "result": "Democratic Party  +38.0 Poliwave call Grace MengIncumbent "
+    },
+    {
+      "district": "New York 7",
+      "district_id": "NY-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-07",
+      "called": true,
+      "result": "Democratic Party  +68.3 Poliwave call Claire Valdez "
+    },
+    {
+      "district": "New York 8",
+      "district_id": "NY-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-08",
+      "called": true,
+      "result": "Democratic Party  +59.3 Poliwave call Hakeem JeffriesIncumbent "
+    },
+    {
+      "district": "New York 9",
+      "district_id": "NY-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-09",
+      "called": true,
+      "result": "Democratic Party  +65.1 Poliwave call Yvette ClarkeIncumbent "
+    },
+    {
+      "district": "New York 10",
+      "district_id": "NY-10",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-10",
+      "called": true,
+      "result": "Democratic Party  +67.3 Poliwave call Brad Lander "
+    },
+    {
+      "district": "New York 11",
+      "district_id": "NY-11",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-11",
+      "called": true,
+      "result": "Republican Party  +12.3 Poliwave call Nicole MalliotakisIncumbent "
+    },
+    {
+      "district": "New York 12",
+      "district_id": "NY-12",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-12",
+      "called": true,
+      "result": "Democratic Party  +57.2 Poliwave call Micah Lasher "
+    },
+    {
+      "district": "New York 13",
+      "district_id": "NY-13",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-13",
+      "called": true,
+      "result": "Democratic Party  +76.2 Poliwave call Darializa Avila Chevalier "
+    },
+    {
+      "district": "New York 14",
+      "district_id": "NY-14",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-14",
+      "called": true,
+      "result": "Democratic Party  +56.7 Poliwave call Alexandria Ocasio-CortezIncumbent "
+    },
+    {
+      "district": "New York 15",
+      "district_id": "NY-15",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-15",
+      "called": true,
+      "result": "Democratic Party  +66.1 Poliwave call Ritchie TorresIncumbent "
+    },
+    {
+      "district": "New York 16",
+      "district_id": "NY-16",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-16",
+      "called": true,
+      "result": "Democratic Party  +63.7 Poliwave call George LatimerIncumbent "
+    },
+    {
+      "district": "New York 17",
+      "district_id": "NY-17",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-17",
+      "called": false,
+      "result": "Democratic Party  +4.3  Cait Conley Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "New York 18",
+      "district_id": "NY-18",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-18",
+      "called": true,
+      "result": "Democratic Party  +25.8 Poliwave call Pat RyanIncumbent "
+    },
+    {
+      "district": "New York 19",
+      "district_id": "NY-19",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-19",
+      "called": true,
+      "result": "Democratic Party  +14.6 Poliwave call Josh RileyIncumbent "
+    },
+    {
+      "district": "New York 20",
+      "district_id": "NY-20",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-20",
+      "called": true,
+      "result": "Democratic Party  +26.8 Poliwave call Paul D. TonkoIncumbent "
+    },
+    {
+      "district": "New York 21",
+      "district_id": "NY-21",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-21",
+      "called": false,
+      "result": "Republican Party  +2.2  Anthony Constantino "
+    },
+    {
+      "district": "New York 22",
+      "district_id": "NY-22",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-22",
+      "called": true,
+      "result": "Democratic Party  +16.3 Poliwave call John MannionIncumbent "
+    },
+    {
+      "district": "New York 23",
+      "district_id": "NY-23",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-23",
+      "called": true,
+      "result": "Republican Party  +20.6 Poliwave call Nicholas A. LangworthyIncumbent "
+    },
+    {
+      "district": "New York 24",
+      "district_id": "NY-24",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-24",
+      "called": true,
+      "result": "Republican Party  +20.9 Poliwave call Claudia TenneyIncumbent "
+    },
+    {
+      "district": "New York 25",
+      "district_id": "NY-25",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-25",
+      "called": true,
+      "result": "Democratic Party  +26.0 Poliwave call Joseph D. MorelleIncumbent "
+    },
+    {
+      "district": "New York 26",
+      "district_id": "NY-26",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/new-york-26",
+      "called": true,
+      "result": "Democratic Party  +29.8 Poliwave call Timothy KennedyIncumbent "
+    },
+    {
+      "district": "North Carolina 1",
+      "district_id": "NC-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-01",
+      "called": true,
+      "result": "Democratic Party  +3.3 Poliwave call Don DavisIncumbent "
+    },
+    {
+      "district": "North Carolina 2",
+      "district_id": "NC-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-02",
+      "called": true,
+      "result": "Democratic Party  +54.2 Poliwave call Deborah RossIncumbent "
+    },
+    {
+      "district": "North Carolina 3",
+      "district_id": "NC-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-03",
+      "called": true,
+      "result": "Republican Party  +0.1 Poliwave call Greg MurphyIncumbent "
+    },
+    {
+      "district": "North Carolina 4",
+      "district_id": "NC-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-04",
+      "called": true,
+      "result": "Democratic Party  +60.2 Poliwave call Valerie P. FousheeIncumbent "
+    },
+    {
+      "district": "North Carolina 5",
+      "district_id": "NC-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-05",
+      "called": false,
+      "result": "Democratic Party  +0.0  Chuck Hubbard "
+    },
+    {
+      "district": "North Carolina 6",
+      "district_id": "NC-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-06",
+      "called": true,
+      "result": "Democratic Party  +2.3 Poliwave call Cyril Jefferson "
+    },
+    {
+      "district": "North Carolina 7",
+      "district_id": "NC-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-07",
+      "called": false,
+      "result": "Republican Party  +0.8  David RouzerIncumbent "
+    },
+    {
+      "district": "North Carolina 8",
+      "district_id": "NC-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-08",
+      "called": true,
+      "result": "Republican Party  +1.8 Poliwave call Mark HarrisIncumbent "
+    },
+    {
+      "district": "North Carolina 9",
+      "district_id": "NC-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-09",
+      "called": true,
+      "result": "Democratic Party  +2.2 Poliwave call Richard N. Ojeda II "
+    },
+    {
+      "district": "North Carolina 10",
+      "district_id": "NC-10",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-10",
+      "called": false,
+      "result": "Republican Party  +1.0  Pat HarriganIncumbent "
+    },
+    {
+      "district": "North Carolina 11",
+      "district_id": "NC-11",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-11",
+      "called": true,
+      "result": "Democratic Party  +15.8 Poliwave call Jamie Ager "
+    },
+    {
+      "district": "North Carolina 12",
+      "district_id": "NC-12",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-12",
+      "called": true,
+      "result": "Democratic Party  +62.4 Poliwave call Alma S. AdamsIncumbent "
+    },
+    {
+      "district": "North Carolina 13",
+      "district_id": "NC-13",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-13",
+      "called": true,
+      "result": "Democratic Party  +2.4 Poliwave call Paul Barringer "
+    },
+    {
+      "district": "North Carolina 14",
+      "district_id": "NC-14",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-14",
+      "called": true,
+      "result": "Democratic Party  +2.2 Poliwave call Lakesha Womack "
+    },
+    {
+      "district": "North Dakota at-large",
+      "district_id": "ND-AL",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/north-dakota-at-large",
+      "called": true,
+      "result": "Republican Party  +20.7 Poliwave call Julie FedorchakIncumbent "
+    },
+    {
+      "district": "Ohio 1",
+      "district_id": "OH-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/ohio-01",
+      "called": true,
+      "result": "Democratic Party  +11.4 Poliwave call Greg LandsmanIncumbent "
+    },
+    {
+      "district": "Ohio 2",
+      "district_id": "OH-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/ohio-02",
+      "called": true,
+      "result": "Republican Party  +28.5 Poliwave call David TaylorIncumbent "
+    },
+    {
+      "district": "Ohio 3",
+      "district_id": "OH-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/ohio-03",
+      "called": true,
+      "result": "Democratic Party  +54.4 Poliwave call Joyce BeattyIncumbent "
+    },
+    {
+      "district": "Ohio 4",
+      "district_id": "OH-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/ohio-04",
+      "called": true,
+      "result": "Republican Party  +33.2 Poliwave call Jim JordanIncumbent "
+    },
+    {
+      "district": "Ohio 5",
+      "district_id": "OH-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/ohio-05",
+      "called": true,
+      "result": "Republican Party  +11.7 Poliwave call Bob LattaIncumbent "
+    },
+    {
+      "district": "Ohio 6",
+      "district_id": "OH-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/ohio-06",
+      "called": true,
+      "result": "Republican Party  +20.8 Poliwave call Michael A. RulliIncumbent "
+    },
+    {
+      "district": "Ohio 7",
+      "district_id": "OH-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/ohio-07",
+      "called": true,
+      "result": "Democratic Party  +9.9 Poliwave call Brian Poindexter "
+    },
+    {
+      "district": "Ohio 8",
+      "district_id": "OH-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/ohio-08",
+      "called": true,
+      "result": "Republican Party  +4.3 Poliwave call Warren DavidsonIncumbent "
+    },
+    {
+      "district": "Ohio 9",
+      "district_id": "OH-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/ohio-09",
+      "called": true,
+      "result": "Democratic Party  +5.5 Poliwave call Marcy KapturIncumbent "
+    },
+    {
+      "district": "Ohio 10",
+      "district_id": "OH-10",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/ohio-10",
+      "called": true,
+      "result": "Democratic Party  +1.6 Poliwave call Kristina Knickerbocker "
+    },
+    {
+      "district": "Ohio 11",
+      "district_id": "OH-11",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/ohio-11",
+      "called": true,
+      "result": "Democratic Party  +67.1 Poliwave call Shontel M. BrownIncumbent "
+    },
+    {
+      "district": "Ohio 12",
+      "district_id": "OH-12",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/ohio-12",
+      "called": true,
+      "result": "Republican Party  +18.8 Poliwave call Troy BaldersonIncumbent "
+    },
+    {
+      "district": "Ohio 13",
+      "district_id": "OH-13",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/ohio-13",
+      "called": true,
+      "result": "Democratic Party  +21.6 Poliwave call Emilia SykesIncumbent "
+    },
+    {
+      "district": "Ohio 14",
+      "district_id": "OH-14",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/ohio-14",
+      "called": true,
+      "result": "Republican Party  +10.1 Poliwave call David P. JoyceIncumbent "
+    },
+    {
+      "district": "Ohio 15",
+      "district_id": "OH-15",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/ohio-15",
+      "called": true,
+      "result": "Democratic Party  +6.6 Poliwave call Don Leonard "
+    },
+    {
+      "district": "Oklahoma 1",
+      "district_id": "OK-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/oklahoma-01",
+      "called": true,
+      "result": "Republican Party  +4.6 Poliwave call Mark Tedford "
+    },
+    {
+      "district": "Oklahoma 2",
+      "district_id": "OK-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/oklahoma-02",
+      "called": true,
+      "result": "Republican Party  +39.0 Poliwave call Josh BrecheenIncumbent "
+    },
+    {
+      "district": "Oklahoma 3",
+      "district_id": "OK-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/oklahoma-03",
+      "called": true,
+      "result": "Republican Party  +27.9 Poliwave call Frank D. LucasIncumbent "
+    },
+    {
+      "district": "Oklahoma 4",
+      "district_id": "OK-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/oklahoma-04",
+      "called": true,
+      "result": "Republican Party  +18.1 Poliwave call Tom ColeIncumbent "
+    },
+    {
+      "district": "Oklahoma 5",
+      "district_id": "OK-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/oklahoma-05",
+      "called": false,
+      "result": "Republican Party  +1.3  Stephanie BiceIncumbent "
+    },
+    {
+      "district": "Oregon 1",
+      "district_id": "OR-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/oregon-01",
+      "called": true,
+      "result": "Democratic Party  +39.3 Poliwave call Suzanne BonamiciIncumbent "
+    },
+    {
+      "district": "Oregon 2",
+      "district_id": "OR-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/oregon-02",
+      "called": true,
+      "result": "Republican Party  +23.2 Poliwave call Cliff BentzIncumbent "
+    },
+    {
+      "district": "Oregon 3",
+      "district_id": "OR-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/oregon-03",
+      "called": true,
+      "result": "Democratic Party  +52.5 Poliwave call Maxine DexterIncumbent "
+    },
+    {
+      "district": "Oregon 4",
+      "district_id": "OR-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/oregon-04",
+      "called": true,
+      "result": "Democratic Party  +11.2 Poliwave call Val HoyleIncumbent "
+    },
+    {
+      "district": "Oregon 5",
+      "district_id": "OR-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/oregon-05",
+      "called": true,
+      "result": "Democratic Party  +10.3 Poliwave call Janelle S BynumIncumbent "
+    },
+    {
+      "district": "Oregon 6",
+      "district_id": "OR-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/oregon-06",
+      "called": true,
+      "result": "Democratic Party  +16.0 Poliwave call Andrea SalinasIncumbent "
+    },
+    {
+      "district": "Pennsylvania 1",
+      "district_id": "PA-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-01",
+      "called": true,
+      "result": "Democratic Party  +5.5 Poliwave call BOB HARVIE Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Pennsylvania 2",
+      "district_id": "PA-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-02",
+      "called": true,
+      "result": "Democratic Party  +61.6 Poliwave call BRENDAN F BOYLEIncumbent "
+    },
+    {
+      "district": "Pennsylvania 3",
+      "district_id": "PA-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-03",
+      "called": true,
+      "result": "Democratic Party  +87.2 Poliwave call CHRIS RABB "
+    },
+    {
+      "district": "Pennsylvania 4",
+      "district_id": "PA-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-04",
+      "called": true,
+      "result": "Democratic Party  +34.2 Poliwave call MADELEINE DEANIncumbent "
+    },
+    {
+      "district": "Pennsylvania 5",
+      "district_id": "PA-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-05",
+      "called": true,
+      "result": "Democratic Party  +44.1 Poliwave call MARY GAY SCANLONIncumbent "
+    },
+    {
+      "district": "Pennsylvania 6",
+      "district_id": "PA-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-06",
+      "called": true,
+      "result": "Democratic Party  +28.6 Poliwave call CHRISSY HOULAHANIncumbent "
+    },
+    {
+      "district": "Pennsylvania 7",
+      "district_id": "PA-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-07",
+      "called": true,
+      "result": "Democratic Party  +12.2 Poliwave call BOB BROOKS Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Pennsylvania 8",
+      "district_id": "PA-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-08",
+      "called": true,
+      "result": "Democratic Party  +8.7 Poliwave call PAIGE COGNETTI Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Pennsylvania 9",
+      "district_id": "PA-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-09",
+      "called": true,
+      "result": "Republican Party  +23.1 Poliwave call DAN MEUSERIncumbent "
+    },
+    {
+      "district": "Pennsylvania 10",
+      "district_id": "PA-10",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-10",
+      "called": true,
+      "result": "Democratic Party  +10.1 Poliwave call JANELLE STELSON Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Pennsylvania 11",
+      "district_id": "PA-11",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-11",
+      "called": true,
+      "result": "Republican Party  +11.1 Poliwave call LLOYD K SMUCKERIncumbent "
+    },
+    {
+      "district": "Pennsylvania 12",
+      "district_id": "PA-12",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-12",
+      "called": true,
+      "result": "Democratic Party  +30.8 Poliwave call SUMMER LEEIncumbent "
+    },
+    {
+      "district": "Pennsylvania 13",
+      "district_id": "PA-13",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-13",
+      "called": true,
+      "result": "Republican Party  +35.1 Poliwave call JOHN JOYCEIncumbent "
+    },
+    {
+      "district": "Pennsylvania 14",
+      "district_id": "PA-14",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-14",
+      "called": true,
+      "result": "Republican Party  +15.1 Poliwave call GUY RESCHENTHALERIncumbent "
+    },
+    {
+      "district": "Pennsylvania 15",
+      "district_id": "PA-15",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-15",
+      "called": true,
+      "result": "Republican Party  +27.8 Poliwave call GLENN GT THOMPSONIncumbent "
+    },
+    {
+      "district": "Pennsylvania 16",
+      "district_id": "PA-16",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-16",
+      "called": true,
+      "result": "Republican Party  +7.9 Poliwave call MIKE KELLYIncumbent "
+    },
+    {
+      "district": "Pennsylvania 17",
+      "district_id": "PA-17",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/pennsylvania-17",
+      "called": true,
+      "result": "Democratic Party  +25.6 Poliwave call CHRIS DELUZIOIncumbent "
+    },
+    {
+      "district": "Rhode Island 1",
+      "district_id": "RI-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/rhode-island-01",
+      "called": true,
+      "result": "Democratic Party  +40.7 Poliwave call Gabriel AmoIncumbent "
+    },
+    {
+      "district": "Rhode Island 2",
+      "district_id": "RI-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/rhode-island-02",
+      "called": true,
+      "result": "Democratic Party  +23.7 Poliwave call Seth MagazinerIncumbent "
+    },
+    {
+      "district": "South Carolina 1",
+      "district_id": "SC-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/south-carolina-01",
+      "called": true,
+      "result": "Democratic Party  +1.0 Poliwave call Nancy Lacore Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "South Carolina 2",
+      "district_id": "SC-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/south-carolina-02",
+      "called": false,
+      "result": "Republican Party  +1.4  Joe WilsonIncumbent "
+    },
+    {
+      "district": "South Carolina 3",
+      "district_id": "SC-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/south-carolina-03",
+      "called": true,
+      "result": "Republican Party  +29.3 Poliwave call Sheri BiggsIncumbent "
+    },
+    {
+      "district": "South Carolina 4",
+      "district_id": "SC-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/south-carolina-04",
+      "called": true,
+      "result": "Republican Party  +6.1 Poliwave call William TimmonsIncumbent "
+    },
+    {
+      "district": "South Carolina 5",
+      "district_id": "SC-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/south-carolina-05",
+      "called": true,
+      "result": "Republican Party  +5.7 Poliwave call Wes Climer "
+    },
+    {
+      "district": "South Carolina 6",
+      "district_id": "SC-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/south-carolina-06",
+      "called": true,
+      "result": "Democratic Party  +38.5 Poliwave call James ClyburnIncumbent "
+    },
+    {
+      "district": "South Carolina 7",
+      "district_id": "SC-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/south-carolina-07",
+      "called": true,
+      "result": "Republican Party  +13.5 Poliwave call Russell FryIncumbent "
+    },
+    {
+      "district": "South Dakota at-large",
+      "district_id": "SD-AL",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/south-dakota-at-large",
+      "called": true,
+      "result": "Republican Party  +28.0 Poliwave call Marty Jackley "
+    },
+    {
+      "district": "Tennessee 1",
+      "district_id": "TN-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/tennessee-01",
+      "called": true,
+      "result": "Republican Party  +30.8 Poliwave call Diana HarshbargerIncumbent "
+    },
+    {
+      "district": "Tennessee 2",
+      "district_id": "TN-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/tennessee-02",
+      "called": true,
+      "result": "Republican Party  +16.6 Poliwave call Tim BurchettIncumbent "
+    },
+    {
+      "district": "Tennessee 3",
+      "district_id": "TN-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/tennessee-03",
+      "called": true,
+      "result": "Republican Party  +17.4 Poliwave call Chuck FleischmannIncumbent "
+    },
+    {
+      "district": "Tennessee 4",
+      "district_id": "TN-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/tennessee-04",
+      "called": false,
+      "result": "Democratic Party  +0.1  Victoria Broderick "
+    },
+    {
+      "district": "Tennessee 5",
+      "district_id": "TN-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/tennessee-05",
+      "called": true,
+      "result": "Republican Party  +4.9 Poliwave call Charlie Hatcher "
+    },
+    {
+      "district": "Tennessee 6",
+      "district_id": "TN-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/tennessee-06",
+      "called": true,
+      "result": "Republican Party  +3.3 Poliwave call Johnny Garrett "
+    },
+    {
+      "district": "Tennessee 7",
+      "district_id": "TN-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/tennessee-07",
+      "called": false,
+      "result": "Republican Party  +2.2  Matt Van EppsIncumbent "
+    },
+    {
+      "district": "Tennessee 8",
+      "district_id": "TN-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/tennessee-08",
+      "called": true,
+      "result": "Republican Party  +5.3 Poliwave call David KustoffIncumbent "
+    },
+    {
+      "district": "Tennessee 9",
+      "district_id": "TN-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/tennessee-09",
+      "called": true,
+      "result": "Republican Party  +1.1 Poliwave call Brent Taylor "
+    },
+    {
+      "district": "Texas 1",
+      "district_id": "TX-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-01",
+      "called": true,
+      "result": "Republican Party  +38.1 Poliwave call NATHANIEL MORAN (I)Incumbent "
+    },
+    {
+      "district": "Texas 2",
+      "district_id": "TX-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-02",
+      "called": true,
+      "result": "Republican Party  +2.0 Poliwave call STEVE TOTH "
+    },
+    {
+      "district": "Texas 3",
+      "district_id": "TX-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-03",
+      "called": true,
+      "result": "Republican Party  +5.5 Poliwave call KEITH SELF (I)Incumbent "
+    },
+    {
+      "district": "Texas 4",
+      "district_id": "TX-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-04",
+      "called": true,
+      "result": "Republican Party  +12.1 Poliwave call PAT FALLON (I)Incumbent "
+    },
+    {
+      "district": "Texas 5",
+      "district_id": "TX-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-05",
+      "called": true,
+      "result": "Republican Party  +2.9 Poliwave call LANCE GOODEN (I)Incumbent "
+    },
+    {
+      "district": "Texas 6",
+      "district_id": "TX-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-06",
+      "called": true,
+      "result": "Republican Party  +3.0 Poliwave call JAKE ELLZEY (I)Incumbent "
+    },
+    {
+      "district": "Texas 7",
+      "district_id": "TX-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-07",
+      "called": true,
+      "result": "Democratic Party  +43.3 Poliwave call LIZZIE PANNILL FLETCHER (I)Incumbent "
+    },
+    {
+      "district": "Texas 8",
+      "district_id": "TX-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-08",
+      "called": true,
+      "result": "Republican Party  +6.4 Poliwave call JESSICA HART STEINMANN "
+    },
+    {
+      "district": "Texas 9",
+      "district_id": "TX-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-09",
+      "called": true,
+      "result": "Democratic Party  +15.1 Poliwave call LETICIA GUTIERREZ "
+    },
+    {
+      "district": "Texas 10",
+      "district_id": "TX-10",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-10",
+      "called": true,
+      "result": "Republican Party  +7.5 Poliwave call CHRIS GOBER "
+    },
+    {
+      "district": "Texas 11",
+      "district_id": "TX-11",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-11",
+      "called": true,
+      "result": "Republican Party  +19.0 Poliwave call AUGUST PFLUGER (I)Incumbent "
+    },
+    {
+      "district": "Texas 12",
+      "district_id": "TX-12",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-12",
+      "called": true,
+      "result": "Republican Party  +6.2 Poliwave call CRAIG GOLDMAN (I)Incumbent "
+    },
+    {
+      "district": "Texas 13",
+      "district_id": "TX-13",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-13",
+      "called": true,
+      "result": "Republican Party  +30.5 Poliwave call RONNY JACKSON (I)Incumbent "
+    },
+    {
+      "district": "Texas 14",
+      "district_id": "TX-14",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-14",
+      "called": true,
+      "result": "Republican Party  +8.0 Poliwave call RANDY WEBER (I)Incumbent "
+    },
+    {
+      "district": "Texas 15",
+      "district_id": "TX-15",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-15",
+      "called": true,
+      "result": "Democratic Party  +24.6 Poliwave call BOBBY PULIDO "
+    },
+    {
+      "district": "Texas 16",
+      "district_id": "TX-16",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-16",
+      "called": true,
+      "result": "Democratic Party  +41.5 Poliwave call VERONICA ESCOBAR (I)Incumbent "
+    },
+    {
+      "district": "Texas 17",
+      "district_id": "TX-17",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-17",
+      "called": true,
+      "result": "Republican Party  +7.1 Poliwave call Pete SessionsIncumbent "
+    },
+    {
+      "district": "Texas 18",
+      "district_id": "TX-18",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-18",
+      "called": true,
+      "result": "Democratic Party  +72.1 Poliwave call CHRISTIAN DASHAUN MENEFEEIncumbent "
+    },
+    {
+      "district": "Texas 19",
+      "district_id": "TX-19",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-19",
+      "called": true,
+      "result": "Republican Party  +39.0 Poliwave call TOM SELL "
+    },
+    {
+      "district": "Texas 20",
+      "district_id": "TX-20",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-20",
+      "called": true,
+      "result": "Democratic Party  +55.2 Poliwave call JOAQUIN CASTRO (I)Incumbent "
+    },
+    {
+      "district": "Texas 21",
+      "district_id": "TX-21",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-21",
+      "called": true,
+      "result": "Republican Party  +9.0 Poliwave call MARK TEIXEIRA "
+    },
+    {
+      "district": "Texas 22",
+      "district_id": "TX-22",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-22",
+      "called": true,
+      "result": "Republican Party  +3.6 Poliwave call TREVER NEHLSIncumbent "
+    },
+    {
+      "district": "Texas 23",
+      "district_id": "TX-23",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-23",
+      "called": true,
+      "result": "Democratic Party  +8.2 Poliwave call KATY PADILLA STOUT "
+    },
+    {
+      "district": "Texas 24",
+      "district_id": "TX-24",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-24",
+      "called": true,
+      "result": "Republican Party  +6.9 Poliwave call BETH VAN DUYNE (I)Incumbent "
+    },
+    {
+      "district": "Texas 25",
+      "district_id": "TX-25",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-25",
+      "called": true,
+      "result": "Republican Party  +7.5 Poliwave call ROGER WILLIAMS (I)Incumbent "
+    },
+    {
+      "district": "Texas 26",
+      "district_id": "TX-26",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-26",
+      "called": true,
+      "result": "Republican Party  +10.4 Poliwave call BRANDON GILL (I)Incumbent "
+    },
+    {
+      "district": "Texas 27",
+      "district_id": "TX-27",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-27",
+      "called": true,
+      "result": "Republican Party  +2.3 Poliwave call MICHAEL CLOUD (I)Incumbent "
+    },
+    {
+      "district": "Texas 28",
+      "district_id": "TX-28",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-28",
+      "called": true,
+      "result": "Democratic Party  +36.1 Poliwave call HENRY CUELLAR (I)Incumbent "
+    },
+    {
+      "district": "Texas 29",
+      "district_id": "TX-29",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-29",
+      "called": true,
+      "result": "Democratic Party  +59.9 Poliwave call SYLVIA GARCIA (I)Incumbent "
+    },
+    {
+      "district": "Texas 30",
+      "district_id": "TX-30",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-30",
+      "called": true,
+      "result": "Democratic Party  +65.3 Poliwave call FREDERICK D. HAYNES III "
+    },
+    {
+      "district": "Texas 31",
+      "district_id": "TX-31",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-31",
+      "called": true,
+      "result": "Republican Party  +8.9 Poliwave call JOHN CARTER (I)Incumbent "
+    },
+    {
+      "district": "Texas 32",
+      "district_id": "TX-32",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-32",
+      "called": true,
+      "result": "Republican Party  +2.9 Poliwave call JACE YARBROUGH "
+    },
+    {
+      "district": "Texas 33",
+      "district_id": "TX-33",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-33",
+      "called": true,
+      "result": "Democratic Party  +57.1 Poliwave call COLIN ALLRED "
+    },
+    {
+      "district": "Texas 34",
+      "district_id": "TX-34",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-34",
+      "called": true,
+      "result": "Democratic Party  +15.8 Poliwave call Vicente GonzalezIncumbent "
+    },
+    {
+      "district": "Texas 35",
+      "district_id": "TX-35",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-35",
+      "called": true,
+      "result": "Democratic Party  +10.9 Poliwave call JOHNNY C. GARCIA "
+    },
+    {
+      "district": "Texas 36",
+      "district_id": "TX-36",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-36",
+      "called": true,
+      "result": "Republican Party  +7.1 Poliwave call BRIAN BABIN (I)Incumbent "
+    },
+    {
+      "district": "Texas 37",
+      "district_id": "TX-37",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-37",
+      "called": true,
+      "result": "Democratic Party  +67.5 Poliwave call GREG CASARIncumbent "
+    },
+    {
+      "district": "Texas 38",
+      "district_id": "TX-38",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/texas-38",
+      "called": true,
+      "result": "Republican Party  +4.2 Poliwave call JON BONCK "
+    },
+    {
+      "district": "Utah 1",
+      "district_id": "UT-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/utah-01",
+      "called": true,
+      "result": "Democratic Party  +47.0 Poliwave call BEN MCADAMS "
+    },
+    {
+      "district": "Utah 2",
+      "district_id": "UT-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/utah-02",
+      "called": true,
+      "result": "Republican Party  +6.6 Poliwave call BLAKE D. MOOREIncumbent "
+    },
+    {
+      "district": "Utah 3",
+      "district_id": "UT-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/utah-03",
+      "called": true,
+      "result": "Republican Party  +22.6 Poliwave call CELESTE MALOYIncumbent "
+    },
+    {
+      "district": "Utah 4",
+      "district_id": "UT-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/utah-04",
+      "called": true,
+      "result": "Republican Party  +10.3 Poliwave call MIKE KENNEDYIncumbent "
+    },
+    {
+      "district": "Vermont at-large",
+      "district_id": "VT-AL",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/vermont-at-large",
+      "called": true,
+      "result": "Democratic Party  +34.4 Poliwave call Becca BalintIncumbent "
+    },
+    {
+      "district": "Virginia 1",
+      "district_id": "VA-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/virginia-01",
+      "called": false,
+      "result": "Democratic Party  +1.2  Shannon Taylor Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Virginia 2",
+      "district_id": "VA-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/virginia-02",
+      "called": true,
+      "result": "Democratic Party  +8.5 Poliwave call Elaine Luria Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Virginia 3",
+      "district_id": "VA-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/virginia-03",
+      "called": true,
+      "result": "Democratic Party  +48.2 Poliwave call Robert ScottIncumbent "
+    },
+    {
+      "district": "Virginia 4",
+      "district_id": "VA-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/virginia-04",
+      "called": true,
+      "result": "Democratic Party  +45.9 Poliwave call Jennifer McClellanIncumbent "
+    },
+    {
+      "district": "Virginia 5",
+      "district_id": "VA-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/virginia-05",
+      "called": false,
+      "result": "Republican Party  +1.5  John McGuireIncumbent "
+    },
+    {
+      "district": "Virginia 6",
+      "district_id": "VA-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/virginia-06",
+      "called": true,
+      "result": "Republican Party  +11.2 Poliwave call Ben ClineIncumbent "
+    },
+    {
+      "district": "Virginia 7",
+      "district_id": "VA-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/virginia-07",
+      "called": true,
+      "result": "Democratic Party  +21.9 Poliwave call Eugene VindmanIncumbent "
+    },
+    {
+      "district": "Virginia 8",
+      "district_id": "VA-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/virginia-08",
+      "called": true,
+      "result": "Democratic Party  +61.3 Poliwave call Donald BeyerIncumbent "
+    },
+    {
+      "district": "Virginia 9",
+      "district_id": "VA-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/virginia-09",
+      "called": true,
+      "result": "Republican Party  +32.1 Poliwave call H. GriffithIncumbent "
+    },
+    {
+      "district": "Virginia 10",
+      "district_id": "VA-10",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/virginia-10",
+      "called": true,
+      "result": "Democratic Party  +23.4 Poliwave call Suhas SubramanyamIncumbent "
+    },
+    {
+      "district": "Virginia 11",
+      "district_id": "VA-11",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/virginia-11",
+      "called": true,
+      "result": "Democratic Party  +48.7 Poliwave call James WalkinshawIncumbent "
+    },
+    {
+      "district": "Washington 1",
+      "district_id": "WA-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/washington-01",
+      "called": true,
+      "result": "Democratic Party  +36.2 Poliwave call Suzan DelBeneIncumbent "
+    },
+    {
+      "district": "Washington 2",
+      "district_id": "WA-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/washington-02",
+      "called": true,
+      "result": "Democratic Party  +36.2 Poliwave call Rick LarsenIncumbent "
+    },
+    {
+      "district": "Washington 3",
+      "district_id": "WA-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/washington-03",
+      "called": false,
+      "result": "Democratic Party  +10.8  Marie Gluesenkamp PerezIncumbent "
+    },
+    {
+      "district": "Washington 4",
+      "district_id": "WA-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/washington-04",
+      "called": true,
+      "result": "Republican Party  +8.4 Poliwave call Amanda McKinney "
+    },
+    {
+      "district": "Washington 5",
+      "district_id": "WA-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/washington-05",
+      "called": false,
+      "result": "Republican Party  +1.0  Michael BaumgartnerIncumbent "
+    },
+    {
+      "district": "Washington 6",
+      "district_id": "WA-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/washington-06",
+      "called": true,
+      "result": "Democratic Party  +29.5 Poliwave call Emily RandallIncumbent "
+    },
+    {
+      "district": "Washington 7",
+      "district_id": "WA-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/washington-07",
+      "called": true,
+      "result": "Democratic Party  +75.3 Poliwave call Pramila JayapalIncumbent "
+    },
+    {
+      "district": "Washington 8",
+      "district_id": "WA-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/washington-08",
+      "called": true,
+      "result": "Democratic Party  +16.5 Poliwave call Kim SchrierIncumbent "
+    },
+    {
+      "district": "Washington 9",
+      "district_id": "WA-09",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/washington-09",
+      "called": true,
+      "result": "Democratic Party  +50.9 Poliwave call Adam SmithIncumbent "
+    },
+    {
+      "district": "Washington 10",
+      "district_id": "WA-10",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/washington-10",
+      "called": true,
+      "result": "Democratic Party  +29.3 Poliwave call Marilyn StricklandIncumbent "
+    },
+    {
+      "district": "West Virginia 1",
+      "district_id": "WV-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/west-virginia-01",
+      "called": true,
+      "result": "Republican Party  +17.5 Poliwave call Carol MillerIncumbent "
+    },
+    {
+      "district": "West Virginia 2",
+      "district_id": "WV-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/west-virginia-02",
+      "called": true,
+      "result": "Republican Party  +18.8 Poliwave call Riley MooreIncumbent "
+    },
+    {
+      "district": "Wisconsin 1",
+      "district_id": "WI-01",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/wisconsin-01",
+      "called": true,
+      "result": "Democratic Party  +3.9 Poliwave call Mitchell Berman Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Wisconsin 2",
+      "district_id": "WI-02",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/wisconsin-02",
+      "called": true,
+      "result": "Democratic Party  +100.0 Poliwave call Mark PocanIncumbent "
+    },
+    {
+      "district": "Wisconsin 3",
+      "district_id": "WI-03",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/wisconsin-03",
+      "called": true,
+      "result": "Democratic Party  +6.6 Poliwave call Rebecca Cooke Democratic Party gain from Republican Party"
+    },
+    {
+      "district": "Wisconsin 4",
+      "district_id": "WI-04",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/wisconsin-04",
+      "called": true,
+      "result": "Democratic Party  +62.5 Poliwave call Gwen MooreIncumbent "
+    },
+    {
+      "district": "Wisconsin 5",
+      "district_id": "WI-05",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/wisconsin-05",
+      "called": true,
+      "result": "Republican Party  +20.0 Poliwave call Scott FitzgeraldIncumbent "
+    },
+    {
+      "district": "Wisconsin 6",
+      "district_id": "WI-06",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/wisconsin-06",
+      "called": true,
+      "result": "Republican Party  +9.4 Poliwave call Glenn GrothmanIncumbent "
+    },
+    {
+      "district": "Wisconsin 7",
+      "district_id": "WI-07",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/wisconsin-07",
+      "called": true,
+      "result": "Republican Party  +13.2 Poliwave call Michael Alfonso "
+    },
+    {
+      "district": "Wisconsin 8",
+      "district_id": "WI-08",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/wisconsin-08",
+      "called": true,
+      "result": "Republican Party  +7.8 Poliwave call Tony WiedIncumbent "
+    },
+    {
+      "district": "Wyoming at-large",
+      "district_id": "WY-AL",
+      "url": "https://www.poliwave.com/us/live/midterms-2026/house/wyoming-at-large",
+      "called": true,
+      "result": "Republican Party  +20.9 Poliwave call Chuck Gray "
+    }
+  ]
+}

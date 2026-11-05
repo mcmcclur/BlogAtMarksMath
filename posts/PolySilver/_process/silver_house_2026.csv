@@ -1,0 +1,436 @@
+district,code,winner_Dparty,winner_Rparty,name_D1,name_D2,name_D3,name_D4,name_R1,name_R2,name_R3,name_R4,winner_D1,winner_D2,winner_D3,winner_D4,winner_R1,winner_R2,winner_R3,winner_R4,rating
+Alabama 1,0101,0.0025,99.9975,Clyde Jones,,,,Jerry Carl,,,,0.0025,,,,99.997503,,,,3
+Alabama 2,0102,29.805,70.195,Shomari Figures,,,,Rhett Marques,,,,29.804999,,,,70.195001,,,,1
+Alabama 3,0103,0,100,Lee McInnis,,,,Mike Rogers,,,,0,,,,100,,,,3
+Alabama 4,0104,0,100,Amanda Pusczek,,,,Robert Aderholt,,,,0,,,,100,,,,3
+Alabama 5,0105,0.0525,99.9475,Andrew Sneed,,,,Dale Strong,,,,0.0525,,,,99.9475,,,,3
+Alabama 6,0106,0,100,Maurice Mercer,,,,Gary Palmer,,,,0,,,,100,,,,3
+Alabama 7,0107,99.985,0.015,Terri Sewell,,,,Ammie Akin,,,,99.984998,,,,0.015,,,,-3
+Alaska 1,0200,24.975,75.025,Eric Hafner,,,,Nicholas Begich,,,,0,,,,75.024998,,,,2
+Arizona 1,0401,84.2,15.8,Amish Shah,,,,Jay Feely,,,,84.200001,,,,15.800001,,,,-2
+Arizona 2,0402,29.8375,70.1625,Jonathan Nez,,,,Eli Crane,,,,29.837501,,,,70.162499,,,,1
+Arizona 3,0403,100,0,Yassamin Ansari,,,,,,,,100,,,,,,,,-3
+Arizona 4,0404,99.6075,0.3925,Greg Stanton,,,,Zuhdi Jasser,,,,99.607497,,,,0.3925,,,,-3
+Arizona 5,0405,2.87,97.13,Elizabeth Lee,,,,Mark Lamb,,,,2.87,,,,97.130001,,,,3
+Arizona 6,0406,84.0975,15.9025,JoAnna Mendoza,,,,Juan Ciscomani,,,,84.097499,,,,15.9025,,,,-2
+Arizona 7,0407,100,0,Adelita Grijalva,,,,Daniel Butierez,,,,100,,,,0,,,,-3
+Arizona 8,0408,4.3775,95.6225,Bernadette Greene-Placentia,,,,Abraham Hamadeh,,,,4.3775,,,,95.622498,,,,3
+Arizona 9,0409,0.0375,99.9625,Danielle Sterbinsky,,,,Paul Gosar,,,,0.0375,,,,99.962503,,,,3
+Arkansas 1,0501,0,100,Terri Yarbrough Green,,,,Rick Crawford,,,,0,,,,100,,,,3
+Arkansas 2,0502,13,87,Chris Jones,,,,French Hill,,,,13,,,,87,,,,2
+Arkansas 3,0503,0.0925,99.9075,Robb Ryerse,,,,Steve Womack,,,,0.0925,,,,99.9075,,,,3
+Arkansas 4,0504,0.0025,99.9975,James Russell,,,,Bruce Westerman,,,,0.0025,,,,99.997503,,,,3
+California 1,0601,99.88,0.12,Mike McGuire,,,,James Gallagher,,,,99.879998,,,,0.12,,,,-3
+California 2,0602,100,0,Jared Huffman,,,,Robin Littau,,,,100,,,,0,,,,-3
+California 3,0603,99.635,0.365,Ami Bera,,,,Robb Tucker,,,,99.634999,,,,0.365,,,,-3
+California 4,0604,100,0,Mike Thompson,Eric Jones,,,,,,,71.902502,28.097501,,,,,,,-3
+California 5,0605,1.2725,98.7275,Michael Masuda,,,,Tom McClintock,,,,1.2725,,,,98.7275,,,,3
+California 6,0606,99.63,0.37,Richard Pan,,,,,,,,99.629998,,,,,,,,-3
+California 7,0607,100,0,Doris Matsui,Mai Vang,,,,,,,44.755,55.245,,,,,,,-3
+California 8,0608,100,0,John Garamendi,,,,Rudy Recile,,,,100,,,,0,,,,-3
+California 9,0609,99.97,0.03,Josh Harder,,,,John McBride,,,,99.970001,,,,0.03,,,,-3
+California 10,0610,100,0,Mark DeSaulnier,,,,Jeffrey Frese,,,,100,,,,0,,,,-3
+California 11,0611,100,0,Scott Wiener,Connie Chan,,,,,,,81.797498,18.2025,,,,,,,-3
+California 12,0612,100,0,Lateefah Simon,Jamie Joyce,,,,,,,100,0,,,,,,,-3
+California 13,0613,98.115,1.885,Adam Gray,,,,Kevin Lincoln,,,,98.115003,,,,1.885,,,,-3
+California 14,0614,100,0,Aisha Wahab,Melissa Hernandez,,,,,,,98.707503,1.2925,,,,,,,-3
+California 15,0615,100,0,Kevin Mullin,,,,Charles Hoelter,,,,100,,,,0,,,,-3
+California 16,0616,100,0,Sam Liccardo,,,,Peter Soule,,,,100,,,,0,,,,-3
+California 17,0617,100,0,Ro Khanna,,,,Ritesh Tandon,,,,100,,,,0,,,,-3
+California 18,0618,100,0,Zoe Lofgren,,,,Shane Lewis,,,,100,,,,0,,,,-3
+California 19,0619,100,0,Jimmy Panetta,,,,Peter Verbica,,,,100,,,,0,,,,-3
+California 20,0620,0.01,99.99,Sandra Van Scotter,,,,Vince Fong,,,,0.01,,,,99.989998,,,,3
+California 21,0621,99.745,0.255,Jim Costa,,,,Kyle Kirkland,,,,99.744999,,,,0.255,,,,-3
+California 22,0622,96.56,3.44,Randy Villegas,,,,David G. Valadao,,,,96.560001,,,,3.44,,,,-3
+California 23,0623,1.6525,98.3475,Tessa Lynn Hodge,,,,Jay Obernolte,,,,1.6525,,,,98.347503,,,,3
+California 24,0624,99.9975,0.0025,Salud Carbajal,,,,Bob Smith,,,,99.997503,,,,0.0025,,,,-3
+California 25,0625,99.815,0.185,Raul Ruiz,,,,Joe Males,,,,99.814999,,,,0.185,,,,-3
+California 26,0626,99.97,0.03,Jacqui Irwin,,,,Samuel Gallucci,,,,99.970001,,,,0.03,,,,-3
+California 27,0627,99.8075,0.1925,George Whitesides,,,,Jason Gibbs,,,,99.807501,,,,0.1925,,,,-3
+California 28,0628,100,0,Judy Chu,,,,April Verlato,,,,100,,,,0,,,,-3
+California 29,0629,100,0,Luz Maria Rivas,Angélica María Dueñas,,,,,,,99.567503,0.4325,,,,,,,-3
+California 30,0630,100,0,Laura Friedman,,,,Scott Meyers,,,,100,,,,0,,,,-3
+California 31,0631,99.9225,0.0775,Gil Cisneros,,,,Eric Ching,,,,99.922502,,,,0.0775,,,,-3
+California 32,0632,100,0,Brad Sherman,,,,Larry Thompson,,,,100,,,,0,,,,-3
+California 33,0633,99.9825,0.0175,Pete Aguilar,,,,Stephanie Vargas,,,,99.9825,,,,0.0175,,,,-3
+California 34,0634,100,0,Jimmy Gomez,Angela Gonzales-Torres,,,,,,,59.895003,40.105,,,,,,,-3
+California 35,0635,99.9575,0.0425,Norma Torres,,,,Mike Cargile,,,,99.957502,,,,0.0425,,,,-3
+California 36,0636,100,0,Ted Lieu,,,,Houston Brignano,,,,100,,,,0,,,,-3
+California 37,0637,100,0,Sydney Kamlager-Dove,Samantha Mota,,,,,,,100,0,,,,,,,-3
+California 38,0638,99.9925,0.0075,Hilda Solis,,,,Pedro Casas,,,,99.992502,,,,0.0075,,,,-3
+California 39,0639,99.9675,0.0325,Mark Takano,,,,Steve Manos,,,,99.967498,,,,0.0325,,,,-3
+California 40,0640,0,100,,,,,Ken Calvert,Young Kim,,,,,,,69.795001,30.205002,,,3
+California 41,0641,99.9975,0.0025,Linda T. Sánchez,,,,Mitch Clemmons,,,,99.997503,,,,0.0025,,,,-3
+California 42,0642,99.925,0.075,Robert Garcia,,,,Brian Burley,,,,99.924999,,,,0.075,,,,-3
+California 43,0643,100,0,Maxine Waters,,,,Cristian Morales,,,,100,,,,0,,,,-3
+California 44,0644,100,0,Nanette Barragán,,,,Genevieve Angel,,,,100,,,,0,,,,-3
+California 45,0645,96.2875,3.7125,Derek Tran,,,,Chuong Vo,,,,96.287501,,,,3.7125,,,,-3
+California 46,0646,99.9975,0.0025,Lou Correa,,,,David Pan,,,,99.997503,,,,0.0025,,,,-3
+California 47,0647,99.74,0.26,Dave Min,,,,Jenny Rae Le Roux,,,,99.739999,,,,0.26,,,,-3
+California 48,0648,95.7775,4.2225,Marni von Wilpert,,,,Jim Desmond,,,,95.7775,,,,4.2225,,,,-3
+California 49,0649,99.9275,0.0725,Mike Levin,,,,Armen Kurdian,,,,99.927503,,,,0.0725,,,,-3
+California 50,0650,99.9875,0.0125,Scott Peters,,,,Steve Cohen,,,,99.987501,,,,0.0125,,,,-3
+California 51,0651,99.99,0.01,Sara Jacobs,,,,Ricardo Cabrera,,,,99.989998,,,,0.01,,,,-3
+California 52,0652,100,0,Juan C. Vargas,,,,Jeff Belle,,,,100,,,,0,,,,-3
+Colorado 1,0801,100,0,Melat Kiros,,,,Christy Peterson,,,,100,,,,0,,,,-3
+Colorado 2,0802,100,0,Joe Neguse,,,,Kelley Dennison,,,,100,,,,0,,,,-3
+Colorado 3,0803,28.15,71.85,Dwayne Romero,,,,Jeff Hurd,,,,28.150001,,,,71.850002,,,,1
+Colorado 4,0804,24.115,75.885,Eileen Laubacher,,,,Lauren Boebert,,,,24.114999,,,,75.884998,,,,2
+Colorado 5,0805,46.22,53.78,Jessica Killin,,,,Jeff Crank,,,,46.219999,,,,53.780001,,,,0
+Colorado 6,0806,99.995,0.005,Jason Crow,,,,Jason Ray Clark,,,,99.994999,,,,0.005,,,,-3
+Colorado 7,0807,99.9775,0.0225,Brittany Pettersen,,,,Timothy Bennett,,,,99.977499,,,,0.0225,,,,-3
+Colorado 8,0808,88.5275,11.4725,Manny Rutinel,,,,Gabe Evans,,,,88.527501,,,,11.4725,,,,-2
+Connecticut 1,0901,100,0,Luke Bronin,,,,Amy Chai,,,,100,,,,0,,,,-3
+Connecticut 2,0902,99.9125,0.0875,Joe Courtney,,,,George Austin,,,,99.9125,,,,0.0875,,,,-3
+Connecticut 3,0903,99.9875,0.0125,Rosa L. DeLauro,,,,Christopher Lancia,,,,99.987501,,,,0.0125,,,,-3
+Connecticut 4,0904,99.9975,0.0025,Jim Himes,,,,Michael Goldstein,,,,99.997503,,,,0.0025,,,,-3
+Connecticut 5,0905,99.4475,0.5525,Jahana Hayes,,,,Chris Shea,,,,99.447501,,,,0.5525,,,,-3
+Delaware 1,1000,99.9875,0.0125,Sarah McBride,,,,Joseph Arminio,,,,99.987501,,,,0.0125,,,,-3
+Florida 1,1201,0.0075,99.9925,Gay Valimont,,,,Jimmy Patronis,,,,0.0075,,,,99.992502,,,,3
+Florida 2,1202,6.3225,93.6775,Amanda Green,,,,Austin Rogers,,,,6.3225,,,,93.677503,,,,2
+Florida 3,1203,1.425,98.575,Seth Harp,,,,Kat Cammack,,,,1.425,,,,98.575002,,,,3
+Florida 4,1204,6.715,93.285,LaShonda L.J. Holloway,,,,Aaron Bean,,,,6.715,,,,93.285,,,,2
+Florida 5,1205,3.655,96.345,Rachel Grage,,,,John Rutherford,,,,3.655,,,,96.345001,,,,3
+Florida 6,1206,0.16,99.84,Eric Yonce,,,,Randy Fine,,,,0.16,,,,99.839997,,,,3
+Florida 7,1207,34.025,65.975,Bale Dalton,,,,Ryan Elijah,,,,34.025002,,,,65.974998,,,,1
+Florida 8,1208,6.2375,93.7625,Jennifer Jenkins,,,,Mike Haridopolos,,,,6.2375,,,,93.762499,,,,2
+Florida 9,1209,39.99,60.01,Darren Soto,,,,Dan Green,,,,39.989999,,,,60.009998,,,,1
+Florida 10,1210,100,0,Maxwell Alejandro Frost,,,,,,,,100,,,,,,,,-3
+Florida 11,1211,6.0375,93.9625,James Pericola,,,,Joe Strada,,,,6.0375,,,,93.962502,,,,2
+Florida 12,1212,6.4425,93.5575,Kimberly Overman,,,,Gus M. Bilirakis,,,,6.4425,,,,93.557501,,,,2
+Florida 13,1213,34.4375,65.5625,Leela Gray,,,,Anna Paulina Luna,,,,34.437501,,,,65.562499,,,,1
+Florida 14,1214,83.8525,16.1475,Kathy Castor,,,,Mike Beltran,,,,83.8525,,,,16.1475,,,,-2
+Florida 15,1215,3.7525,96.2475,Robert People,,,,Laurel Lee,,,,3.7525,,,,96.2475,,,,3
+Florida 16,1216,19.3925,80.6075,Kelly Kirschner,,,,Sydney Gruters,,,,19.392499,,,,80.607498,,,,2
+Florida 17,1217,1.1775,98.8225,Matthew Montavon,,,,Greg Steube,,,,1.1775,,,,98.822498,,,,3
+Florida 18,1218,2.3975,97.6025,Curtis Gibson,,,,Scott Franklin,,,,2.3975,,,,97.602499,,,,3
+Florida 19,1219,0.065,99.935,Victor Arias,,,,Jim Schwartzel,,,,0.065,,,,99.935001,,,,3
+Florida 20,1220,100,0,Debbie Wasserman Schultz,,,,Brent Andersen,,,,100,,,,0,,,,-3
+Florida 21,1221,2.2775,97.7225,James Martin,,,,Brian Mast,,,,2.2775,,,,97.722501,,,,3
+Florida 22,1222,71.095,28.905,Pia Dandiya,,,,Casey Askar,,,,71.095002,,,,28.905001,,,,-1
+Florida 23,1223,99.9825,0.0175,Lois Frankel,,,,Deborah Adeimy,,,,99.9825,,,,0.0175,,,,-3
+Florida 24,1224,100,0,Oliver Gilbert,,,,Te Brown,,,,100,,,,0,,,,-3
+Florida 25,1225,77.315,22.685,Jared Evan Moskowitz,,,,Scott Singer,,,,77.315003,,,,22.685,,,,-2
+Florida 26,1226,2.6825,97.3175,Nicole Locklin,,,,Mario Diaz-Balart,,,,2.6825,,,,97.317499,,,,3
+Florida 27,1227,26.3275,73.6725,Eliott Rodriguez,,,,Maria Elvira Salazar,,,,26.3275,,,,73.672503,,,,1
+Florida 28,1228,1.385,98.615,Phil Ehr,,,,Carlos Giménez,,,,1.385,,,,98.615003,,,,3
+Georgia 1,1301,1.98,98.02,Amanda Hollowell,,,,James Kingston,,,,1.98,,,,98.019999,,,,3
+Georgia 2,1302,99.8525,0.1475,Sanford Bishop,,,,Matt Day,,,,99.852502,,,,0.1475,,,,-3
+Georgia 3,1303,0.1075,99.8925,Maura Keller,,,,Brian Jack,,,,0.1075,,,,99.892503,,,,3
+Georgia 4,1304,100,0,Hank Johnson,,,,James Duffie,,,,100,,,,0,,,,-3
+Georgia 5,1305,100,0,Nikema Williams,,,,John Salvesen,,,,100,,,,0,,,,-3
+Georgia 6,1306,100,0,Lucy McBath,,,,Kevin Martin,,,,100,,,,0,,,,-3
+Georgia 7,1307,1.9275,98.0725,Tony Kozycki,,,,Rich McCormick,,,,1.9275,,,,98.072499,,,,3
+Georgia 8,1308,0.01,99.99,Kelly Esti,,,,Austin Scott,,,,0.01,,,,99.989998,,,,3
+Georgia 9,1309,0.005,99.995,Caitlyn Gegen,,,,Andrew Clyde,,,,0.005,,,,99.994999,,,,3
+Georgia 10,1310,0.4175,99.5825,Pamela DeLancy,,,,Houston Gaines,,,,0.4175,,,,99.582499,,,,3
+Georgia 11,1311,0.7925,99.2075,Chris Harden,,,,John Cowan,,,,0.79,,,,99.207503,,,,3
+Georgia 12,1312,3.515,96.485,Ceretta Smith,,,,Rick Allen,,,,3.515,,,,96.485001,,,,3
+Georgia 13,1313,100,0,Jasmine Clark,,,,Jonathan Chavez,,,,100,,,,0,,,,-3
+Georgia 14,1314,0.0575,99.9425,Shawn Harris,,,,Clayton Fuller,,,,0.0575,,,,99.942499,,,,3
+Hawaii 1,1501,100,0,Ed Case,,,,Adriel Lam,,,,100,,,,0,,,,-3
+Hawaii 2,1502,100,0,Jill Tokuda,,,,Brenton Awa,,,,100,,,,0,,,,-3
+Idaho 1,1601,0.0025,99.9975,Kaylee Peterson,,,,Russ Fulcher,,,,0.0025,,,,99.997503,,,,3
+Idaho 2,1602,0.0975,99.9025,Elinor Gilbreath,,,,Michael K. Simpson,,,,0.0975,,,,99.902499,,,,3
+Illinois 1,1701,100,0,Jonathan Jackson,,,,Christian Maxwell,,,,100,,,,0,,,,-3
+Illinois 2,1702,100,0,Donna Miller,,,,Mike Noack,,,,100,,,,0,,,,-3
+Illinois 3,1703,100,0,Delia Ramirez,,,,Angel Oakley,,,,100,,,,0,,,,-3
+Illinois 4,1704,99.9975,0.0025,Patty Garcia,,,,Lupe Castillo,,,,99.997503,,,,0.0025,,,,-3
+Illinois 5,1705,100,0,Mike Quigley,,,,Tom Hanson,,,,100,,,,0,,,,-3
+Illinois 6,1706,99.7975,0.2025,Sean Casten,,,,Niki Conforti,,,,99.797499,,,,0.2025,,,,-3
+Illinois 7,1707,100,0,La Shawn Ford,,,,Chad Koppie,,,,100,,,,0,,,,-3
+Illinois 8,1708,99.595,0.405,Melissa Bean,,,,Jennifer Davis,,,,99.594998,,,,0.405,,,,-3
+Illinois 9,1709,100,0,Daniel K. Biss,,,,John Elleson,,,,100,,,,0,,,,-3
+Illinois 10,1710,99.9975,0.0025,Brad Schneider,,,,Carl Lambrecht,,,,99.997503,,,,0.0025,,,,-3
+Illinois 11,1711,99.9025,0.0975,Bill Foster,,,,Jeffrey Walter,,,,99.902499,,,,0.0975,,,,-3
+Illinois 12,1712,0,100,Julie Fortier,,,,Mike Bost,,,,0,,,,100,,,,3
+Illinois 13,1713,99.9475,0.0525,Nikki Budzinski,,,,Jeff Wilson,,,,99.9475,,,,0.0525,,,,-3
+Illinois 14,1714,99.7675,0.2325,Lauren Underwood,,,,James Marter,,,,99.7675,,,,0.2325,,,,-3
+Illinois 15,1715,0,100,Jennifer Todd,,,,Mary Miller,,,,0,,,,100,,,,3
+Illinois 16,1716,0.4525,99.5475,Paul Nolley,,,,Darin LaHood,,,,0.4525,,,,99.547499,,,,3
+Illinois 17,1717,99.655,0.345,Eric Sorensen,,,,Dillan Vancil,,,,99.655002,,,,0.345,,,,-3
+Indiana 1,1801,98.325,1.675,Frank Mrvan,,,,Barb Regnitz,,,,98.325002,,,,1.675,,,,-3
+Indiana 2,1802,0.15,99.85,Jamee Decio,,,,Rudy Yakym,,,,0.15,,,,99.849999,,,,3
+Indiana 3,1803,0.0525,99.9475,Kelly Thompson,,,,Marlin A. Stutzman,,,,0.0525,,,,99.9475,,,,3
+Indiana 4,1804,0.0175,99.9825,Drew Cox,,,,Jim Baird,,,,0.0175,,,,99.9825,,,,3
+Indiana 5,1805,17.8425,82.1575,J.D. Ford,,,,Victoria Spartz,,,,17.8425,,,,82.157499,,,,2
+Indiana 6,1806,0.045,99.955,Cynthia Wirth,,,,Jefferson Shreve,,,,0.045,,,,99.954998,,,,3
+Indiana 7,1807,100,0,André Carson,,,,Patrick McAuley,,,,100,,,,0,,,,-3
+Indiana 8,1808,0.045,99.955,Mary Allen,,,,Mark Messmer,,,,0.045,,,,99.954998,,,,3
+Indiana 9,1809,0.115,99.885,Brad Meyer,,,,Erin Houchin,,,,0.115,,,,99.884999,,,,3
+Iowa 1,1901,81.1625,18.8375,Christina Bohannan,,,,Mariannette Miller-Meeks,,,,81.1625,,,,18.835001,,,,-2
+Iowa 2,1902,71.62,28.38,Lindsay James,,,,Joe Mitchell,,,,71.619999,,,,28.380001,,,,-1
+Iowa 3,1903,89.4025,10.5975,Sarah Trone Garriott,,,,Zach Nunn,,,,89.402497,,,,10.5975,,,,-2
+Iowa 4,1904,0.1525,99.8475,Dave Dawson,,,,Chris McGowan,,,,0.1525,,,,99.847502,,,,3
+Kansas 1,2001,0.0325,99.9675,Lauren Reinhold,,,,Tracey Mann,,,,0.0325,,,,99.967498,,,,3
+Kansas 2,2002,6.4725,93.5275,Don Coover,,,,Derek Schmidt,,,,6.4725,,,,93.527502,,,,2
+Kansas 3,2003,99.6925,0.3075,Sharice Davids,,,,Eric Jenkins,,,,99.6925,,,,0.3075,,,,-3
+Kansas 4,2004,1.635,98.365,Katy Tyndell,,,,Ron Estes,,,,1.635,,,,98.365003,,,,3
+Kentucky 1,2101,0,100,Drew Williams,,,,James Comer,,,,0,,,,100,,,,3
+Kentucky 2,2102,0,100,Megan Wingfield,,,,Brett Guthrie,,,,0,,,,100,,,,3
+Kentucky 3,2103,99.9975,0.0025,Morgan McGarvey,,,,Maria Teresa Rodriguez,,,,99.997503,,,,0.0025,,,,-3
+Kentucky 4,2104,0.01,99.99,Melissa Strange,,,,Ed Gallrein,,,,0.01,,,,99.989998,,,,3
+Kentucky 5,2105,0,100,Ned Pillersdorf,,,,Hal Rogers,,,,0,,,,100,,,,3
+Kentucky 6,2106,54.37,45.63,Zach Dembo,,,,Ralph Alvarado,,,,54.369998,,,,45.629999,,,,0
+Louisiana 1,2201,0.0025,99.9975,Lauren Jewett,,,,Steve Scalise,Randall Arrington,,,0.0025,,,,99.997503,0,,,3
+Louisiana 2,2202,100,0,Troy Carter,Renada Collins,,,Peter Williams,,,,100,0,,,0,,,,-3
+Louisiana 3,2203,0.0075,99.9925,John Day,Caleb Walker,Priscilla Gonzalez,,Clay Higgins,Kate Cotten,,,0.0075,0,0,,99.992502,0,,,3
+Louisiana 4,2204,0.02,99.98,Matthew Gromlich,Conrad Cable,,,Mike Johnson,Gordon Heslop,Mike Nichols,,0,0.02,,,99.980003,0,0,,3
+Louisiana 5,2205,0.04,99.96,Patricia Moore,Dan McKay,Antonio Wilson,,Michael Echols,Misti Cordell,Stewart Cathey,Gabe Firment,0.0225,0.0175,0,,55.1175,3.5,7.335,34.005001,3
+Louisiana 6,2206,0.0575,99.9425,Chauna Banks,Lindsay Garcia,Patrick Forbes,,Blake Miguez,Rick Edmonds,Larry Davis,Monique Appeaning,0.01,0.015,0.025,,94.679999,5.25,0,0,3
+Maine 1,2301,99.9975,0.0025,Chellie Pingree,,,,Ronald Russell,,,,99.997503,,,,0.0025,,,,-3
+Maine 2,2302,41.9725,58.0275,Matthew Dunlap,,,,Paul LePage,,,,41.9725,,,,58.0275,,,,0
+Maryland 1,2401,2.505,97.495,Dan Schwartz,,,,Andrew Harris,,,,2.505,,,,97.495002,,,,3
+Maryland 2,2402,100,0,John Olszewski,,,,Dave Wallace,,,,100,,,,0,,,,-3
+Maryland 3,2403,100,0,Sarah Elfreth,,,,Bernard Flowers,,,,100,,,,0,,,,-3
+Maryland 4,2404,100,0,Glenn Ivey,,,,George McDermott,,,,100,,,,0,,,,-3
+Maryland 5,2405,100,0,Adrian Boafo,,,,Chris Chaffee,,,,100,,,,0,,,,-3
+Maryland 6,2406,99.7675,0.2325,April McClain Delaney,,,,Robin Ficker,,,,99.7675,,,,0.2325,,,,-3
+Maryland 7,2407,100,0,Kweisi Mfume,,,,Scott Collier,,,,100,,,,0,,,,-3
+Maryland 8,2408,100,0,Jamie Raskin,,,,Cheryl Riley,,,,100,,,,0,,,,-3
+Massachusetts 1,2501,100,0,Richard Neal,,,,,,,,100,,,,,,,,-3
+Massachusetts 2,2502,100,0,Jim McGovern,,,,,,,,100,,,,,,,,-3
+Massachusetts 3,2503,100,0,Lori Trahan,,,,Gary Grossi,,,,100,,,,0,,,,-3
+Massachusetts 4,2504,100,0,Jake Auchincloss,,,,Thomas Stalcup,,,,100,,,,0,,,,-3
+Massachusetts 5,2505,100,0,Katherine Clark,,,,,,,,100,,,,,,,,-3
+Massachusetts 6,2506,100,0,Dan Koh,,,,Micah Jones,,,,100,,,,0,,,,-3
+Massachusetts 7,2507,100,0,Ayanna Pressley,,,,,,,,100,,,,,,,,-3
+Massachusetts 8,2508,100,0,Stephen Lynch,,,,Robert G. Burke,,,,100,,,,0,,,,-3
+Massachusetts 9,2509,99.9625,0.0375,Bill Keating,,,,Robert MacAllister,,,,99.962503,,,,0.0375,,,,-3
+Michigan 1,2601,3.895,96.105,Callie Barr,,,,Jack Bergman,,,,3.895,,,,96.104997,,,,3
+Michigan 2,2602,0.05,99.95,Ben Ambrose,,,,John Moolenaar,,,,0.05,,,,99.949998,,,,3
+Michigan 3,2603,99.7375,0.2625,Hillary Scholten,,,,Terri DeBoer,,,,99.737501,,,,0.2625,,,,-3
+Michigan 4,2604,67.89,32.11,Sean McCann,,,,Bill Huizenga,,,,67.887503,,,,32.11,,,,-1
+Michigan 5,2605,0.1725,99.8275,Christian Vukasovich,,,,Tim Walberg,,,,0.1725,,,,99.827498,,,,3
+Michigan 6,2606,100,0,Debbie Dingell,,,,Heather Smiley,,,,100,,,,0,,,,-3
+Michigan 7,2607,86.07,13.93,William Lawrence,,,,Tom Barrett,,,,86.070001,,,,13.93,,,,-2
+Michigan 8,2608,98.855,1.145,Kristen McDonald Rivet,,,,Thomas J. Smith,,,,98.855001,,,,1.145,,,,-3
+Michigan 9,2609,0.0275,99.9725,Ray Pooley,,,,Lisa McClain,,,,0.0275,,,,99.972498,,,,3
+Michigan 10,2610,68.125,31.875,Christina Hines,,,,Mike Bouchard,,,,68.124998,,,,31.874999,,,,-1
+Michigan 11,2611,99.99,0.01,Jeremy Moss,,,,Ethan Baker,,,,99.989998,,,,0.01,,,,-3
+Michigan 12,2612,100,0,Rashida Tlaib,,,,James Hooper,,,,100,,,,0,,,,-3
+Michigan 13,2613,100,0,Donavan McKinney,,,,Taras Nykoriak,,,,100,,,,0,,,,-3
+Minnesota 1,2701,41.7725,58.2275,Jake Johnson,,,,Brad Finstad,,,,41.7725,,,,58.227497,,,,0
+Minnesota 2,2702,98.96,1.04,Matt Little,,,,Eric Pratt,,,,98.96,,,,1.04,,,,-3
+Minnesota 3,2703,100,0,Kelly Morrison,,,,Tyler Bass,,,,100,,,,0,,,,-3
+Minnesota 4,2704,100,0,Betty McCollum,,,,Paul Wikstrom,,,,100,,,,0,,,,-3
+Minnesota 5,2705,99.9975,0.0025,Ilhan Omar,,,,John Nagel,,,,99.997503,,,,0,,,,-3
+Minnesota 6,2706,1.67,98.33,Doug Chapin,,,,Tom Emmer,,,,1.67,,,,98.330003,,,,3
+Minnesota 7,2707,0.0175,99.9825,Erik Osberg,,,,Michelle Fischbach,,,,0.0175,,,,99.9825,,,,3
+Minnesota 8,2708,4.35,95.65,Trina Swanson,,,,Pete Stauber,,,,4.35,,,,95.649999,,,,3
+Mississippi 1,2801,0.005,99.995,Cliff Johnson,,,,Trent Kelly,,,,0.005,,,,99.992502,,,,3
+Mississippi 2,2802,99.9975,0.0025,Bennie G. Thompson,,,,Ron Eller,,,,99.997503,,,,0.0025,,,,-3
+Mississippi 3,2803,0.0225,99.9775,Michael Chiaradio,,,,Michael Guest,,,,0.0225,,,,99.977499,,,,3
+Mississippi 4,2804,0,100,Jeffrey Hulum,,,,Mike Ezell,,,,0,,,,100,,,,3
+Missouri 1,2901,100,0,Wesley Bell,,,,Paul Berry,,,,100,,,,0,,,,-3
+Missouri 2,2902,41.0975,58.9025,Frederick Wellman,,,,Ann Wagner,,,,41.097501,,,,58.902502,,,,0
+Missouri 3,2903,2.2425,97.7575,Bethany Mann,,,,Bob Onder,,,,2.2425,,,,97.7575,,,,3
+Missouri 4,2904,0.155,99.845,Jordan Herrera,,,,Mark Alford,,,,0.155,,,,99.844998,,,,3
+Missouri 5,2905,99.7175,0.2825,Emanuel Cleaver,,,,Rick Brattin,,,,99.717498,,,,0.2825,,,,-3
+Missouri 6,2906,0.6,99.4,Josh Smead,,,,Chris Stigall,,,,0.6,,,,99.400002,,,,3
+Missouri 7,2907,0,100,Missi Hesketh,,,,Eric Burlison,,,,0,,,,100,,,,3
+Missouri 8,2908,0,100,Christopher Reichard,,,,Jason Smith,,,,0,,,,100,,,,3
+Montana 1,3001,63.4625,36.5375,Samuel Forstag,,,,Aaron Flint,,,,63.462502,,,,36.537501,,,,-1
+Montana 2,3002,0.27,99.73,Brian Miller,,,,Troy Downing,,,,0.2675,,,,99.722499,,,,3
+Nebraska 1,3101,18.3825,81.6175,Christopher Backemeyer,,,,Mike Flood,,,,18.3825,,,,81.617498,,,,2
+Nebraska 2,3102,98.8675,1.1325,Denise Powell,,,,Brinker Harding,,,,98.8675,,,,1.1325,,,,-3
+Nebraska 3,3103,0,100,Becky Lynn Stille,,,,Adrian Smith,,,,0,,,,100,,,,3
+Nevada 1,3201,94.79,5.21,Dina Titus,,,,Carrie Buck,,,,94.79,,,,5.21,,,,-2
+Nevada 2,3202,33.525,66.475,Teresa Benitez-Thompson,,,,David Flippo,,,,33.524999,,,,66.474998,,,,1
+Nevada 3,3203,97.98,2.02,Susie Lee,,,,Marty O'Donnell,,,,97.980005,,,,2.02,,,,-3
+Nevada 4,3204,97.4525,2.5475,Steven Horsford,,,,Cody Whipple,,,,97.452503,,,,2.5475,,,,-3
+New Hampshire 1,3301,96.9325,3.0675,Stefany Shaheen,,,,Anthony DiLorenzo,,,,96.932501,,,,3.0675,,,,-3
+New Hampshire 2,3302,99.7425,0.2575,Maggie Goodlander,,,,Lily Williams,,,,99.742502,,,,0.2575,,,,-3
+New Jersey 1,3401,100,0,Donald Norcross,,,,Damon Galdo,,,,100,,,,0,,,,-3
+New Jersey 2,3402,12.405,87.595,Zack Mullock,,,,Jeff Van Drew,,,,12.405,,,,87.594998,,,,2
+New Jersey 3,3403,99.9225,0.0775,Herbert C. Conaway,,,,Michael McGuire,,,,99.922502,,,,0.0775,,,,-3
+New Jersey 4,3404,0.0625,99.9375,Rachel Peace,,,,Chris Smith,,,,0.0625,,,,99.937499,,,,3
+New Jersey 5,3405,99.7625,0.2375,Josh Gottheimer,,,,Sean Kirrane,,,,99.762499,,,,0.2375,,,,-3
+New Jersey 6,3406,99.955,0.045,Frank Pallone,,,,Hillary Herzig,,,,99.954998,,,,0.045,,,,-3
+New Jersey 7,3407,88.38,11.62,Rebecca Bennett,,,,Thomas Kean,,,,88.379997,,,,11.62,,,,-2
+New Jersey 8,3408,100,0,Robert Menendez,,,,,,,,100,,,,,,,,-3
+New Jersey 9,3409,99.175,0.825,Nellie Pou,,,,Rosemary Pino,,,,99.175,,,,0.825,,,,-3
+New Jersey 10,3410,100,0,LaMonica McIver,,,,Carmen Bucco,,,,100,,,,0,,,,-3
+New Jersey 11,3411,99.86,0.14,Analilia Mejia,,,,Joe Hathaway,,,,99.860001,,,,0.14,,,,-3
+New Jersey 12,3412,100,0,Adam Hamawy,,,,Gregg Mele,,,,100,,,,0,,,,-3
+New Mexico 1,3501,99.98,0.02,Melanie Ann Stansbury,,,,Ndidiamaka Okpareke,,,,99.980003,,,,0.02,,,,-3
+New Mexico 2,3502,92.7175,7.2825,Gabriel Vasquez,,,,Greg Cunningham,,,,92.717499,,,,7.2825,,,,-2
+New Mexico 3,3503,99.8025,0.1975,Teresa Leger Fernandez,,,,Martin Ruben Zamora,,,,99.8025,,,,0.1975,,,,-3
+New York 1,3601,25.625,74.375,Christopher Gallant,,,,Nicholas J. LaLota,,,,25.624999,,,,74.374998,,,,1
+New York 2,3602,14.34,85.66,Patrick Halpin,,,,Andrew Garbarino,,,,14.34,,,,85.659999,,,,2
+New York 3,3603,97.1425,2.8575,Tom Suozzi,,,,Michael LiPetri,,,,97.1425,,,,2.8575,,,,-3
+New York 4,3604,99.46,0.54,Laura Gillen,,,,Jeanine Driscoll,,,,99.46,,,,0.54,,,,-3
+New York 5,3605,100,0,Gregory W. Meeks,,,,George Marsh,,,,100,,,,0,,,,-3
+New York 6,3606,99.985,0.015,Grace Meng,,,,Joseph Chou,,,,99.984998,,,,0.015,,,,-3
+New York 7,3607,100,0,Claire Valdez,,,,Melvin Rivera,,,,100,,,,0,,,,-3
+New York 8,3608,100,0,Hakeem Jeffries,,,,Lewis Mizrahi,,,,100,,,,0,,,,-3
+New York 9,3609,100,0,Yvette D. Clarke,,,,Joel Anabilah-Azumah,,,,100,,,,0,,,,-3
+New York 10,3610,100,0,Brad Lander,,,,Jennifer Moore,,,,100,,,,0,,,,-3
+New York 11,3611,1.095,98.905,Michael DeCillis,,,,Nicole Malliotakis,,,,1.095,,,,98.905003,,,,3
+New York 12,3612,100,0,Micah Lasher,,,,Caroline Shinkle,,,,100,,,,0,,,,-3
+New York 13,3613,100,0,Darializa Avila Chevalier,,,,Manual Williams,,,,100,,,,0,,,,-3
+New York 14,3614,100,0,Alexandria Ocasio-Cortez,,,,Diamant Hysenaj,,,,100,,,,0,,,,-3
+New York 15,3615,100,0,Ritchie Torres,,,,Stylo A. Sapaskis,,,,100,,,,0,,,,-3
+New York 16,3616,100,0,George Latimer,,,,Joseph Cinquemani,,,,100,,,,0,,,,-3
+New York 17,3617,88.85,11.15,Cait Conley,,,,Mike Lawler,,,,88.849998,,,,11.15,,,,-2
+New York 18,3618,99.8675,0.1325,Pat Ryan,,,,Jacqueline Auringer,,,,99.867499,,,,0.1325,,,,-3
+New York 19,3619,99.24,0.76,Josh Riley,,,,Peter Oberacker,,,,99.239999,,,,0.76,,,,-3
+New York 20,3620,99.99,0.01,Paul Tonko,,,,Ralph Ambrosio,,,,99.989998,,,,0.01,,,,-3
+New York 21,3621,26.3275,73.6725,Blake Gendebien,,,,Anthony Constantino,,,,26.3275,,,,73.672503,,,,1
+New York 22,3622,99.93,0.07,John Mannion,,,,Kailee Buller,,,,99.93,,,,0.07,,,,-3
+New York 23,3623,0.655,99.345,Aaron Gies,,,,Nick Langworthy,,,,0.655,,,,99.344999,,,,3
+New York 24,3624,0.9225,99.0775,Alissa Ellman,,,,Claudia Tenney,,,,0.9225,,,,99.077499,,,,3
+New York 25,3625,99.9925,0.0075,Joseph Morelle,,,,Virginia McIntyre,,,,99.992502,,,,0.0075,,,,-3
+New York 26,3626,99.9975,0.0025,Timothy M. Kennedy,,,,Dennis Hannon,,,,99.997503,,,,0.0025,,,,-3
+North Carolina 1,3701,88.8025,11.1975,Don Davis,,,,Laurie Buckhout,,,,88.802499,,,,11.1975,,,,-2
+North Carolina 2,3702,100,0,Deborah Ross,,,,Eugene Douglass,,,,100,,,,0,,,,-3
+North Carolina 3,3703,9.755,90.245,Raymond Smith,,,,Greg Murphy,,,,9.755,,,,90.244997,,,,2
+North Carolina 4,3704,100,0,Valerie Foushee,,,,Mahesh Ganorkar,,,,100,,,,0,,,,-3
+North Carolina 5,3705,5.6875,94.3125,Chuck Hubbard,,,,Virginia Foxx,,,,5.6875,,,,94.312501,,,,2
+North Carolina 6,3706,1.945,98.055,Cyril Jefferson,,,,Addison McDowell,,,,1.945,,,,98.054999,,,,3
+North Carolina 7,3707,5.4725,94.5275,Kimberly Hardy,,,,David Rouzer,,,,5.4725,,,,94.527501,,,,2
+North Carolina 8,3708,1.3275,98.6725,Colby Watson,,,,Mark Harris,,,,1.3275,,,,98.672503,,,,3
+North Carolina 9,3709,10.3175,89.6825,Richard Ojeda,,,,Richard Hudson,,,,10.3175,,,,89.682502,,,,2
+North Carolina 10,3710,1.99,98.01,Ashley Bell,,,,Pat Harrigan,,,,1.99,,,,98.010004,,,,3
+North Carolina 11,3711,86.1725,13.8275,Jamie Ager,,,,Jennifer Balkcom,,,,86.172503,,,,13.8275,,,,-2
+North Carolina 12,3712,100,0,Alma Adams,,,,Jack Codiga,,,,100,,,,0,,,,-3
+North Carolina 13,3713,7.5375,92.4625,Paul Barringer,,,,Brad Knott,,,,7.5375,,,,92.462498,,,,2
+North Carolina 14,3714,3.3,96.7,Lakesha Womack,,,,Tim Moore,,,,3.3,,,,96.700001,,,,3
+North Dakota 1,3800,0.005,99.995,Trygve Hammer,,,,Julie Fedorchak,,,,0.005,,,,99.994999,,,,3
+Ohio 1,3901,94.345,5.655,Greg Landsman,,,,Eric Conroy,,,,94.344997,,,,5.655,,,,-2
+Ohio 2,3902,0,100,Jen Mazzuckelli,,,,David Taylor,,,,0,,,,100,,,,3
+Ohio 3,3903,100,0,Joyce Beatty,,,,Cleophus Dulaney,,,,100,,,,0,,,,-3
+Ohio 4,3904,0.0025,99.9975,Joshua Kolasinski,,,,Jim Jordan,,,,0.0025,,,,99.997503,,,,3
+Ohio 5,3905,0.295,99.705,Brian Shaver,,,,Bob Latta,,,,0.295,,,,99.704999,,,,3
+Ohio 6,3906,0.01,99.99,Elizabeth Kirtley,,,,Michael Rulli,,,,0.01,,,,99.989998,,,,3
+Ohio 7,3907,81.005,18.995,Brian Poindexter,,,,Max Miller,,,,81.005001,,,,18.995,,,,-2
+Ohio 8,3908,2.1175,97.8825,Vanessa Enoch,,,,Warren Davidson,,,,2.1175,,,,97.882503,,,,3
+Ohio 9,3909,65.845,34.155,Marcy Kaptur,,,,Derek Merrin,,,,65.845001,,,,34.154999,,,,-1
+Ohio 10,3910,26.5,73.5,Kristina Knickerbocker,,,,Mike Turner,,,,26.499999,,,,73.500001,,,,1
+Ohio 11,3911,100,0,Shontel Brown,,,,Mike Kirchner,,,,100,,,,0,,,,-3
+Ohio 12,3912,0.0325,99.9675,Jerrad Christian,,,,Troy Balderson,,,,0.0325,,,,99.967498,,,,3
+Ohio 13,3913,99.365,0.635,Emilia Sykes,,,,Carey Coleman,,,,99.365002,,,,0.635,,,,-3
+Ohio 14,3914,1.065,98.935,Maria Jukic,,,,David Joyce,,,,1.065,,,,98.935002,,,,3
+Ohio 15,3915,39.32,60.68,Don Leonard,,,,Mike Carey,,,,39.320001,,,,60.680002,,,,1
+Oklahoma 1,4001,0.3825,99.6175,John Croisant,,,,Mark Tedford,,,,0.3825,,,,99.617499,,,,3
+Oklahoma 2,4002,0,100,Brandon Wade,,,,Josh Brecheen,,,,0,,,,100,,,,3
+Oklahoma 3,4003,0,100,Suzie Byrd,,,,Frank Lucas,,,,0,,,,100,,,,3
+Oklahoma 4,4004,0.015,99.985,Mitchell Jacob,,,,Tom Cole,,,,0.015,,,,99.984998,,,,3
+Oklahoma 5,4005,2.6575,97.3425,Jena Nelson,,,,Stephanie Bice,,,,2.6575,,,,97.342503,,,,3
+Oregon 1,4101,100,0,Suzanne Bonamici,,,,Barbara Kahl,,,,100,,,,0,,,,-3
+Oregon 2,4102,0.1675,99.8325,Chris Beck,,,,Cliff Bentz,,,,0.1675,,,,99.832499,,,,3
+Oregon 3,4103,100,0,Maxine Dexter,,,,Loran Ayles,,,,100,,,,0,,,,-3
+Oregon 4,4104,99.8375,0.1625,Val Hoyle,,,,Monique DeSpain,,,,99.8375,,,,0.1625,,,,-3
+Oregon 5,4105,99.7025,0.2975,Janelle Bynum,,,,Patti Adair,,,,99.702501,,,,0.2975,,,,-3
+Oregon 6,4106,99.93,0.07,Andrea Salinas,,,,David Russ,,,,99.93,,,,0.07,,,,-3
+Pennsylvania 1,4201,73.515,26.485,Bob Harvie,,,,Brian Fitzpatrick,,,,73.514998,,,,26.484999,,,,-1
+Pennsylvania 2,4202,100,0,Brendan Boyle,,,,Jessica Arriaga,,,,100,,,,0,,,,-3
+Pennsylvania 3,4203,100,0,Christopher Rabb,,,,,,,,100,,,,,,,,-3
+Pennsylvania 4,4204,99.9925,0.0075,Madeleine Dean,,,,Aurora Stuski,,,,99.992502,,,,0.0075,,,,-3
+Pennsylvania 5,4205,100,0,Mary Gay Scanlon,,,,Nick Manganaro,,,,100,,,,0,,,,-3
+Pennsylvania 6,4206,99.9575,0.0425,Chrissy Houlahan,,,,Marty Young,,,,99.957502,,,,0.0425,,,,-3
+Pennsylvania 7,4207,86.63,13.37,Bob Brooks,,,,Ryan Mackenzie,,,,86.629999,,,,13.37,,,,-2
+Pennsylvania 8,4208,85.775,14.225,Paige Cognetti,,,,Rob Bresnahan,,,,85.775,,,,14.225,,,,-2
+Pennsylvania 9,4209,0.0025,99.9975,Rachel Wallace,,,,Dan Meuser,,,,0.0025,,,,99.997503,,,,3
+Pennsylvania 10,4210,78.7875,21.2125,Janelle Stelson,,,,Scott Perry,,,,78.7875,,,,21.2125,,,,-2
+Pennsylvania 11,4211,2.115,97.885,Nancy Mannion,,,,Lloyd Smucker,,,,2.115,,,,97.885001,,,,3
+Pennsylvania 12,4212,99.9975,0.0025,Summer Lee,,,,James Hayes,,,,99.997503,,,,0.0025,,,,-3
+Pennsylvania 13,4213,0,100,Beth Farnham,,,,John Joyce,,,,0,,,,100,,,,3
+Pennsylvania 14,4214,0.02,99.98,Alan Bradstock,,,,Guy Reschenthaler,,,,0.02,,,,99.980003,,,,3
+Pennsylvania 15,4215,0.0025,99.9975,Ray Bilger,,,,Glenn Thompson,,,,0.0025,,,,99.997503,,,,3
+Pennsylvania 16,4216,1.595,98.405,Justin Wagner,,,,Mike Kelly,,,,1.595,,,,98.405004,,,,3
+Pennsylvania 17,4217,99.7825,0.2175,Chris Deluzio,,,,Tony Guy,,,,99.782503,,,,0.2175,,,,-3
+Rhode Island 1,4401,100,0,Gabe Amo,,,,Kellie Keenan,,,,100,,,,0,,,,-3
+Rhode Island 2,4402,99.955,0.045,Seth Magaziner,,,,Victor Mellor,,,,99.954998,,,,0.045,,,,-3
+South Carolina 1,4501,28.585,71.415,Nancy Lacore,,,,Jenny Costa Honeycutt,,,,28.584999,,,,71.415001,,,,1
+South Carolina 2,4502,2.1075,97.8925,Zyon Khalifa,,,,Joe Wilson,,,,2.1075,,,,97.892499,,,,3
+South Carolina 3,4503,0.0025,99.9975,Eunice Lehmacher,,,,Sheri Biggs,,,,0.0025,,,,99.997503,,,,3
+South Carolina 4,4504,0.4625,99.5375,Courtney McClain,,,,William Timmons,,,,0.4625,,,,99.537498,,,,3
+South Carolina 5,4505,0.2325,99.7675,Mallory Dittmer,,,,Wes Climer,,,,0.2325,,,,99.7675,,,,3
+South Carolina 6,4506,100,0,James Clyburn,,,,John Peterson,,,,100,,,,0,,,,-3
+South Carolina 7,4507,0.765,99.235,John Vincent,,,,Russell Fry,,,,0.765,,,,99.234998,,,,3
+South Dakota 1,4600,0.02,99.98,Nicole Gronli,,,,Marty J. Jackley,,,,0.02,,,,99.980003,,,,3
+Tennessee 1,4701,0,100,Kristi Burke,,,,Diana Harshbarger,,,,0,,,,100,,,,3
+Tennessee 2,4702,0.01,99.99,Michaela Barnett,,,,Tim Burchett,,,,0.01,,,,99.989998,,,,3
+Tennessee 3,4703,0.0075,99.9925,Anna Golladay,,,,Charles J. Fleischmann,,,,0.0075,,,,99.992502,,,,3
+Tennessee 4,4704,0.46,99.54,Victoria Broderick,,,,Scott DesJarlais,,,,0.46,,,,99.540001,,,,3
+Tennessee 5,4705,2.355,97.645,Chaz Molder,,,,Charlie Hatcher,,,,2.355,,,,97.645003,,,,3
+Tennessee 6,4706,0.1875,99.8125,Mike Croley,,,,Johnny Garrett,,,,0.1875,,,,99.812502,,,,3
+Tennessee 7,4707,1.575,98.425,Darden Copeland,,,,Matt Van Epps,,,,1.575,,,,98.425001,,,,3
+Tennessee 8,4708,0.8125,99.1875,Heidi Kuhn,,,,David Kustoff,,,,0.8125,,,,99.187499,,,,3
+Tennessee 9,4709,4.16,95.84,Justin Pearson,,,,Brent Taylor,,,,4.16,,,,95.840001,,,,3
+Texas 1,4801,0,100,Yolanda Prince,,,,Nathaniel Moran,,,,0,,,,100,,,,3
+Texas 2,4802,0.8175,99.1825,Shaun Finnie,,,,Steve Toth,,,,0.8175,,,,99.182498,,,,3
+Texas 3,4803,1.85,98.15,Evan Hunt,,,,Keith Self,,,,1.85,,,,98.150003,,,,3
+Texas 4,4804,0.3775,99.6225,Jason Pearce,,,,Pat Fallon,,,,0.3775,,,,99.6225,,,,3
+Texas 5,4805,1.76,98.24,Chelsey Hockett,,,,Lance Gooden,,,,1.76,,,,98.24,,,,3
+Texas 6,4806,0.4475,99.5525,Danny Minton,,,,Jake Ellzey,,,,0.4475,,,,99.5525,,,,3
+Texas 7,4807,100,0,Lizzie Pannill Fletcher,,,,Alexander Hale,,,,100,,,,0,,,,-3
+Texas 8,4808,0.2525,99.7475,Laura Jones,,,,Jessica Steinmann,,,,0.2525,,,,99.747503,,,,3
+Texas 9,4809,8.935,91.065,Leticia Gutierrez,,,,Alex Mealer,,,,8.935,,,,91.065001,,,,2
+Texas 10,4810,1.57,98.43,Caitlin Rourk,,,,Chris Gober,,,,1.57,,,,98.430002,,,,3
+Texas 11,4811,0.0025,99.9975,Claire Reynolds,,,,August Pfluger,,,,0.0025,,,,99.997503,,,,3
+Texas 12,4812,0.3575,99.6425,Heli Rodriguez Prilliman,,,,Craig Goldman,,,,0.3575,,,,99.642503,,,,3
+Texas 13,4813,0,100,Mark Nair,,,,Ronny L. Jackson,,,,0,,,,100,,,,3
+Texas 14,4814,0.4275,99.5725,Thurman Bill Bartie,,,,Randy Weber,,,,0.4275,,,,99.572498,,,,3
+Texas 15,4815,64.4925,35.5075,Bobby Pulido,,,,Monica De La Cruz,,,,64.4925,,,,35.5075,,,,-1
+Texas 16,4816,100,0,Veronica Escobar,,,,Adam Bauman,,,,100,,,,0,,,,-3
+Texas 17,4817,0.995,99.005,Casey Shepard,,,,Pete Sessions,,,,0.995,,,,99.005002,,,,3
+Texas 18,4818,100,0,Christian Menefee,,,,Ronald Whitfield,,,,100,,,,0,,,,-3
+Texas 19,4819,0,100,Kyle Rable,,,,Tom Sell,,,,0,,,,100,,,,3
+Texas 20,4820,100,0,Joaquin Castro,,,,Edgardo Baez,,,,100,,,,0,,,,-3
+Texas 21,4821,1.7425,98.2575,Kristin Hook,,,,Mark Teixeira,,,,1.7425,,,,98.2575,,,,3
+Texas 22,4822,1.425,98.575,Marquette Greene-Scott,,,,Trever Nehls,,,,1.425,,,,98.575002,,,,3
+Texas 23,4823,45.7725,54.2275,Katy Padilla Stout,,,,Brandon Herrera,,,,45.772499,,,,54.227501,,,,0
+Texas 24,4824,5.73,94.27,Kevin Burge,,,,Beth Van Duyne,,,,5.73,,,,94.269997,,,,2
+Texas 25,4825,0.3025,99.6975,Dione Sims,,,,Roger Williams,,,,0.3025,,,,99.6975,,,,3
+Texas 26,4826,0.51,99.49,Steven Shook,,,,Brandon Gill,,,,0.51,,,,99.489999,,,,3
+Texas 27,4827,1.7075,98.2925,Tanya Lloyd,,,,Michael Cloud,,,,1.7075,,,,98.2925,,,,3
+Texas 28,4828,92.35,7.65,Henry Cuellar,,,,Tano Tijerina,,,,92.35,,,,7.65,,,,-2
+Texas 29,4829,100,0,Sylvia Garcia,,,,Martha Fierro,,,,100,,,,0,,,,-3
+Texas 30,4830,100,0,Frederick Haynes,,,,Everett Jackson,,,,100,,,,0,,,,-3
+Texas 31,4831,2.995,97.005,Justin Early,,,,John Carter,,,,2.995,,,,97.005004,,,,3
+Texas 32,4832,4.8725,95.1275,Dan Barrios,,,,Jace Yarbrough,,,,4.8725,,,,95.127499,,,,3
+Texas 33,4833,100,0,Colin Allred,,,,Patrick Gillespie,,,,100,,,,0,,,,-3
+Texas 34,4834,82.0725,17.9275,Vicente Gonzalez,,,,Eric Flores,,,,82.072502,,,,17.927501,,,,-2
+Texas 35,4835,53.6625,46.3375,Johnny Garcia,,,,Carlos De La Cruz,,,,53.662503,,,,46.3375,,,,0
+Texas 36,4836,0.335,99.665,Rhonda Hart,,,,Brian Babin,,,,0.335,,,,99.664998,,,,3
+Texas 37,4837,100,0,Greg Casar,,,,Lauren Peña,,,,100,,,,0,,,,-3
+Texas 38,4838,1.275,98.725,Melissa McDonough,,,,Jon Bonck,,,,1.275,,,,98.725003,,,,3
+Utah 1,4901,99.9925,0.0075,Ben McAdams,,,,Riley Owen,,,,99.992502,,,,0.0075,,,,-3
+Utah 2,4902,0.5175,99.4825,Peter Crosby,,,,Blake Moore,,,,0.5175,,,,99.482501,,,,3
+Utah 3,4903,0.0225,99.9775,Kent Udell,,,,Celeste Maloy,,,,0.0225,,,,99.977499,,,,3
+Utah 4,4904,0.2075,99.7925,Jonny Larsen,,,,Mike Kennedy,,,,0.2075,,,,99.792498,,,,3
+Vermont 1,5000,100,0,Becca Balint,,,,Gerald Malloy,,,,100,,,,0,,,,-3
+Virginia 1,5101,60.64,39.36,Shannon Taylor,,,,Robert J. Wittman,,,,60.640001,,,,39.359999,,,,-1
+Virginia 2,5102,87.1275,12.8725,Elaine Luria,,,,Jen A. Kiggans,,,,87.127501,,,,12.872501,,,,-2
+Virginia 3,5103,100,0,Robert C. Scott,,,,Edwin Rivera,,,,100,,,,0,,,,-3
+Virginia 4,5104,100,0,Jennifer McClellan,,,,Robert Murray,,,,100,,,,0,,,,-3
+Virginia 5,5105,16.0625,83.9375,Tom Perriello,,,,John McGuire,,,,16.0625,,,,83.937502,,,,2
+Virginia 6,5106,0.5075,99.4925,Beth Macy,,,,Benjamin Lee Cline,,,,0.5075,,,,99.492502,,,,3
+Virginia 7,5107,99.715,0.285,Eugene Vindman,,,,Douglas Ollivant,,,,99.715,,,,0.285,,,,-3
+Virginia 8,5108,100,0,Don Beyer,,,,Tony Sabio,,,,100,,,,0,,,,-3
+Virginia 9,5109,0,100,Joy Powers,,,,H. Morgan Griffith,,,,0,,,,100,,,,3
+Virginia 10,5110,99.91,0.09,Suhas Subramanyam,,,,Dave T. Beckwith,,,,99.910003,,,,0.09,,,,-3
+Virginia 11,5111,100,0,James Walkinshaw,,,,Arthur Purves,,,,100,,,,0,,,,-3
+Washington 1,5301,99.9975,0.0025,Suzan DelBene,,,,Mary Silva,,,,99.997503,,,,0.0025,,,,-3
+Washington 2,5302,99.9975,0.0025,Rick Larsen,,,,Edwin H. Feller,,,,99.997503,,,,0.0025,,,,-3
+Washington 3,5303,79.9,20.1,Marie Gluesenkamp Pérez,,,,John Braun,,,,79.900002,,,,20.100001,,,,-2
+Washington 4,5304,2.25,97.75,John Duresky,,,,Amanda McKinney,,,,2.25,,,,97.750002,,,,3
+Washington 5,5305,11.6475,88.3525,Carmela Conroy,,,,Michael Baumgartner,,,,11.6475,,,,88.352501,,,,2
+Washington 6,5306,99.9875,0.0125,Emily Randall,,,,Teresa Fox,,,,99.987501,,,,0.0125,,,,-3
+Washington 7,5307,100,0,Pramila Jayapal,,,,Nirav Sheth,,,,100,,,,0,,,,-3
+Washington 8,5308,99.8125,0.1875,Kim Schrier,,,,Spencer Meline,,,,99.812502,,,,0.1875,,,,-3
+Washington 9,5309,100,0,D. Adam Smith,,,,Doug Basler,,,,100,,,,0,,,,-3
+Washington 10,5310,99.9975,0.0025,Marilyn Strickland,,,,Chris Chung,,,,99.997503,,,,0.0025,,,,-3
+West Virginia 1,5401,0,100,Vince George,,,,Carol Miller,,,,0,,,,100,,,,3
+West Virginia 2,5402,0.01,99.99,Ace Parsi,,,,Riley Moore,,,,0.01,,,,99.989998,,,,3
+Wisconsin 1,5501,49.5725,50.4275,Mitchell Berman,,,,Bryan Steil,,,,49.572501,,,,50.427502,,,,0
+Wisconsin 2,5502,100,0,Mark Pocan,,,,,,,,100,,,,,,,,-3
+Wisconsin 3,5503,78.6125,21.3875,Rebecca Cooke,,,,Derrick Van Orden,,,,78.6125,,,,21.3875,,,,-2
+Wisconsin 4,5504,100,0,Gwen Moore,,,,Tim Rogers,,,,100,,,,0,,,,-3
+Wisconsin 5,5505,0.2725,99.7275,Andrew Beck,,,,Scott Fitzgerald,,,,0.2725,,,,99.727499,,,,3
+Wisconsin 6,5506,1.74,98.26,Brad Smith,,,,Glenn Grothman,,,,1.74,,,,98.260003,,,,3
+Wisconsin 7,5507,1.9775,98.0225,Fred Clark,,,,Michael Alfonso,,,,1.9775,,,,98.022503,,,,3
+Wisconsin 8,5508,4.11,95.89,Rick Crosson,,,,Tony Wied,,,,4.11,,,,95.889997,,,,3
+Wyoming 1,5600,0,100,Lisa Kinney,,,,Chuck Gray,,,,0,,,,100,,,,3
