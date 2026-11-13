@@ -63,7 +63,9 @@ def main():
     archive.mkdir(parents=True)
     for path in [PROCESS / 'poliwave_house_2026_snapshot.json',
                  PROCESS / 'poliwave_house_2026_table_capture.json',
-                 *(PROCESS.parent / 'data').glob('*.csv')]:
+                 *(PROCESS.parent / 'data').glob('*.csv'),
+                 *PROCESS.glob('house_2026_*.csv'),
+                 *PROCESS.glob('house_districts_2026.topojson*')]:
         if path.exists():
             shutil.copy2(path, archive / path.name)
     (PROCESS / 'poliwave_house_2026_table_capture.json').write_text(json.dumps(raw, indent=2) + '\n')

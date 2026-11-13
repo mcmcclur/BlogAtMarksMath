@@ -13,23 +13,23 @@ from pathlib import Path
 from decimal import Decimal
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / 'data'
+PROCESS = ROOT / '_process'
 # Postal abbreviations in ascending state FIPS order (DC excluded).
 FIPS = dict(zip(
     '01 02 04 05 06 08 09 10 12 13 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 44 45 46 47 48 49 50 51 53 54 55 56'.split(),
     'AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split()))
 
 
-def write_csv(name, rows):
-    with (DATA / name).open('w', newline='') as stream:
+def write_csv(path, rows):
+    with path.open('w', newline='') as stream:
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)
 
 
 def main():
-    snapshot = json.loads((DATA / 'polymarket_house_2026.json').read_text())
-    with (DATA / 'silver_house_2026.csv').open(newline='') as stream:
+    snapshot = json.loads((PROCESS / 'polymarket_house_2026.json').read_text())
+    with (PROCESS / 'silver_house_2026.csv').open(newline='') as stream:
         silver = list(csv.DictReader(stream))
     compact, comparison = [], []
     for row in silver:
@@ -78,8 +78,8 @@ def main():
     unmatched = set(snapshot['markets']) - {r['district_id'] for r in comparison}
     if unmatched:
         raise ValueError(f'Unmatched Polymarket districts: {unmatched}')
-    write_csv('polymarket_house_2026.csv', compact)
-    write_csv('house_2026_comparison.csv', comparison)
+    write_csv(PROCESS / 'polymarket_house_2026.csv', compact)
+    write_csv(PROCESS / 'house_2026_comparison.csv', comparison)
     print(f'Wrote {len(comparison)} districts; {sum(r["polymarket_status"] == "available" for r in comparison)} with Polymarket prices.')
 
 

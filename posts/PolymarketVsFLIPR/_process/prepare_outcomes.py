@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 snapshot = json.loads((ROOT / '_process/poliwave_house_2026_snapshot.json').read_text())
-with (ROOT / 'data/house_2026_comparison.csv').open() as f:
+with (ROOT / '_process/house_2026_comparison.csv').open() as f:
     comparison = list(csv.DictReader(f))
 source = {r['district_id']: r for r in snapshot['rows']}
 assert len(source) == 435
@@ -34,8 +34,9 @@ for district in comparison:
                  'outcome_R': int(party == 'R') if called else '',
                  'source_url': result['url'], 'retrieved_at': snapshot['retrieved_at']})
 assert sum(r['called'] for r in rows) == sum(r['outcome_D'] == 1 or r['outcome_R'] == 1 for r in rows)
-for name, selected in [('house_2026_outcomes.csv', rows), ('house_2026_called_outcomes.csv', [r for r in rows if r['called']])]:
-    with (ROOT / 'data' / name).open('w', newline='') as f:
+for path, selected in [(ROOT / 'data/house_2026_outcomes.csv', rows),
+                       (ROOT / '_process/house_2026_called_outcomes.csv', [r for r in rows if r['called']])]:
+    with path.open('w', newline='') as f:
         writer = csv.DictWriter(f, fieldnames=fields)
         writer.writeheader()
         writer.writerows(selected)

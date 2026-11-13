@@ -4,7 +4,7 @@ import math
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-with (ROOT / 'data/house_2026_comparison.csv').open() as f:
+with (ROOT / '_process/house_2026_comparison.csv').open() as f:
     forecasts = list(csv.DictReader(f))
 # Preserve raw prices and normalize the two party prices for every available race.
 for forecast in forecasts:
@@ -22,7 +22,7 @@ with (ROOT / 'data/house_2026_comparison_normalized.csv').open('w', newline='') 
     writer.writeheader()
     writer.writerows(forecasts)
 MODELS = ('silver', 'polymarket', 'polymarket_normalized')
-with (ROOT / 'data/house_2026_called_outcomes.csv').open() as f:
+with (ROOT / '_process/house_2026_called_outcomes.csv').open() as f:
     outcomes = {r['district_id']: r for r in csv.DictReader(f)}
 scored, excluded = [], []
 for r in forecasts:
@@ -55,8 +55,10 @@ log_summary = []
 for model in MODELS:
     losses = {party: sum(row[f'{model}_{party}_log_loss'] for row in scored) / len(scored) for party in ('D', 'R')}
     log_summary.append(dict(model=model, races=len(scored), log_loss_D=losses['D'], log_loss_R=losses['R'], mean_party_log_loss=(losses['D']+losses['R'])/2, infinite_D_losses=sum(math.isinf(row[f'{model}_D_log_loss']) for row in scored)))
-for name, rows in [('house_2026_logloss_summary.csv', log_summary), ('house_2026_brier_by_district.csv', scored), ('house_2026_brier_summary.csv', summary)]:
-    with (ROOT / 'data' / name).open('w', newline='') as f:
+for path, rows in [(ROOT / '_process/house_2026_logloss_summary.csv', log_summary),
+                   (ROOT / 'data/house_2026_brier_by_district.csv', scored),
+                   (ROOT / '_process/house_2026_brier_summary.csv', summary)]:
+    with path.open('w', newline='') as f:
         writer = csv.DictWriter(f, fieldnames=list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)

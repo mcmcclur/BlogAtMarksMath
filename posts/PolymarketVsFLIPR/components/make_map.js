@@ -8,11 +8,11 @@ const key = row => String(row.code).padStart(4, "0");
 const percent = value => Number.isFinite(value) ? d3.format(".1%")(value) : "Unavailable";
 
 /**
- * Build a standalone map; callers load data and supply the radio selection.
+ * Build a standalone map.
  * forecasts: rows of house_2026_comparison_normalized.csv (keep code as text).
  * outcomes: rows of house_2026_outcomes.csv, including uncalled races.
  * Residuals use Democratic win probability minus the binary Democratic outcome.
- * comparison = Silver mean-party squared error minus Polymarket's: positive
+ * comparison = FLIPR mean-party squared error minus Polymarket's: positive
  * favors Polymarket. Normalized Polymarket prices match the score comparison.
  * Pass polymarketModel: "polymarket" to use raw party prices instead.
  */
@@ -77,15 +77,26 @@ export function make_map({topology, forecasts, outcomes, mode = "winner",
       legend.append("span").text(text);
     }
   } else if (mode === "comparison") {
-    legend.append("div").attr("class", "polysilver-scale-caption")
-      .text("Brown: Silver closer · Green: Polymarket closer");
-    const ranges = ["≤−0.050", "−0.050 to −0.010", "−0.010 to −0.001",
-      "Difference below 0.001", "0.001 to 0.010", "0.010 to 0.050", "≥0.050"];
-    ranges.forEach((label, i) => {
-      const swatch = legend.append("span").attr("class", "polysilver-key");
-      swatch.append("i").style("background", comparisonColors[i]);
-      swatch.append("span").text(label);
-    });
+    const table = legend.append("div").attr("class", "polysilver-legend-table-wrap")
+      .append("table").attr("class", "polysilver-legend-table")
+      .attr("aria-label", "Forecast error difference legend").append("tbody");
+    const legendRows = [
+      ["FLIPR closer", [["≤−0.050", 0], ["−0.050 to −0.010", 1], ["−0.010 to −0.001", 2]]],
+      ["Polymarket closer", [["0.001 to 0.010", 4], ["0.010 to 0.050", 5], ["≥0.050", 6]]],
+      ["Prediction tossup", [["Within 0.001", 3], ["Undeclared", null], ["", null]]]
+    ];
+    for (const [heading, cells] of legendRows) {
+      const row = table.append("tr");
+      row.append("th").attr("scope", "row").text(heading);
+      for (const [label, index] of cells) {
+        const cell = row.append("td");
+        if (!label) continue;
+        const swatch = cell.append("span").attr("class", "polysilver-key");
+        swatch.append("i").attr("aria-hidden", "true")
+          .style("background", index === null ? noData : comparisonColors[index]);
+        swatch.append("span").text(label);
+      }
+    }
   } else {
     const scale = legend.append("div").attr("class", "polysilver-scale");
     scale.append("div").attr("class", "polysilver-gradient")
@@ -95,12 +106,17 @@ export function make_map({topology, forecasts, outcomes, mode = "winner",
     legend.append("div").attr("class", "polysilver-scale-caption")
       .text("Red: Republican lean relative to outcome · Blue: Democratic lean relative to outcome");
   }
-  const missing = legend.append("div").attr("class", "polysilver-missing");
-  missing.append("i").style("background", noData);
-  missing.append("span").text(mode === "winner" ? "Not called" : "Not called or forecast unavailable");
+  if (mode !== "comparison") {
+    const missing = legend.append("div").attr("class", "polysilver-missing");
+    missing.append("i").style("background", noData);
+    missing.append("span").text(mode === "winner" ? "Not called" : "Not called or forecast unavailable");
+  }
 
   const projection = d3.geoAlbersUsa().fitExtent([[12, 12], [width - 12, height - 12]], districts);
   const path = d3.geoPath(projection);
+  const stateBorders = topojson.mesh(topology, topology.objects.districts,
+    (a, b) => a !== b && key(a.properties).slice(0, 2) !== key(b.properties).slice(0, 2));
+  const nationBorder = topojson.mesh(topology, topology.objects.districts, (a, b) => a === b);
   const viewport = d3.select(container).append("div").attr("class", "polysilver-viewport");
   const svg = viewport.append("svg").attr("viewBox", [0, 0, width, height])
     .attr("role", "group").attr("aria-label", "2026 US House districts. Focus or hover over a district for details.");
@@ -129,16 +145,16 @@ export function make_map({topology, forecasts, outcomes, mode = "winner",
     const row = rows.get(key(feature.properties));
     const title = row.forecast?.district_id || feature.properties.district_id;
     const lines = [title, row.called ? `Winner: ${row.y === 1 ? "Democratic" : "Republican"}` : "Not yet called",
-      `Silver Democratic win probability: ${percent(row.silver[0])}`,
+      `FLIPR Democratic win probability: ${percent(row.silver[0])}`,
       `Polymarket Democratic win probability: ${percent(row.poly[0])}`];
     if (row.called) {
       if (mode === "silver" || mode === "polymarket") {
         lines.push(`Forecast − outcome: ${Number.isFinite(value(row)) ? d3.format("+.1f")(100 * value(row)) + " percentage points" : "Unavailable"}`);
       }
       if (mode === "comparison" && Number.isFinite(row.difference)) {
-        lines.push(`Silver squared error: ${d3.format(".4f")(row.silverError)}`,
+        lines.push(`FLIPR squared error: ${d3.format(".4f")(row.silverError)}`,
           `Polymarket squared error: ${d3.format(".4f")(row.polyError)}`,
-          `Silver − Polymarket error: ${d3.format("+.4f")(row.difference)}`);
+          `FLIPR − Polymarket error: ${d3.format("+.4f")(row.difference)}`);
       }
     }
     return lines;
@@ -176,19 +192,13 @@ export function make_map({topology, forecasts, outcomes, mode = "winner",
     tooltip.attr("data-placement", placement);
     tooltipArrow.style("left", `${middlewareData.arrow.x}px`);
   }
-  districtLayer.selectAll(".polysilver-district").data(districts.features).join("path")
+  const districtPaths = districtLayer.selectAll(".polysilver-district").data(districts.features).join("path")
     .attr("class", "polysilver-district")
     .attr("d", path).attr("fill", fill).attr("stroke", "#000").attr("stroke-width", 0.4)
     .attr("vector-effect", "non-scaling-stroke").attr("tabindex", 0)
     .attr("aria-label", feature => describe(feature).join(". "))
     .on("pointerenter", show).on("pointermove", rememberPointer).on("pointerdown", show).on("pointerleave", hide).on("focus", show).on("blur", hide)
     .on("click", show).on("keydown", event => { if (event.key === "Escape") hide(); });
-  // Shared topology arcs keep boundary layers aligned with the district fills.
-  // State FIPS is the first two characters of each four-character district code.
-  const districtObject = topology.objects.districts;
-  const stateBorders = topojson.mesh(topology, districtObject,
-    (a, b) => a !== b && key(a.properties).slice(0, 2) !== key(b.properties).slice(0, 2));
-  const nationBorder = topojson.mesh(topology, districtObject, (a, b) => a === b);
   for (const [name, geometry, strokeWidth] of [
     ["state", stateBorders, 1],
     ["nation", nationBorder, 2]

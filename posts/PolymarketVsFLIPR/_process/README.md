@@ -2,10 +2,10 @@
 
 Run `python posts/PolySilver/_process/prepare_comparison.py` from the repository root. Uses Python's standard library and the two saved source files; no downloads.
 
-Outputs in `../data/`:
+Outputs:
 
-- `polymarket_house_2026.csv`: compact party probabilities, with column names comparable to Silver's CSV.
-- `house_2026_comparison.csv`: Silver and Polymarket D/R win probabilities and their differences for all 435 districts.
+- `_process/polymarket_house_2026.csv`: compact party probabilities, with column names comparable to Silver's CSV.
+- `_process/house_2026_comparison.csv`: Silver and Polymarket D/R win probabilities and their differences for all 435 districts.
 
 All probabilities are percentages (0–100). Differences are percentage points, Polymarket minus Silver. Positive D differences mean Polymarket gives Democrats a higher chance than Silver does. These are win probabilities, not vote shares.
 
@@ -35,6 +35,6 @@ The refreshed snapshot has 395 called races (241 D, 154 R), leaving 40 uncalled.
 
 ## District map
 
-`GeoProcess.ipynb` now clips TIGER districts to the `GEOID == "US"` feature in the locally supplied Census `cb_2025_us_nation_5m.zip` (1:5,000,000), replacing the Natural Earth mask. Clipped pieces are reunited by district code. It preserves exterior boundaries during simplification and checks all 435 district identifiers, valid geometry, and containment after the TopoJSON round trip. Outputs are `data/house_districts_2026.topojson` and `.topojson.gz`; the older `.json` file is unchanged.
+`GeoProcess.ipynb` now clips TIGER districts to the `GEOID == "US"` feature in the locally supplied Census `cb_2025_us_nation_5m.zip` (1:5,000,000), replacing the Natural Earth mask. Clipped pieces are reunited by district code. It preserves exterior boundaries during simplification and checks all 435 district identifiers, valid geometry, and containment after the TopoJSON round trip. Outputs are `_process/house_districts_2026.topojson` and `.topojson.gz`; the browser-facing `.json` file in `data/` is unchanged.
 
 On this machine, use the `hf` Python environment and its PROJ database (`PROJ_DATA=/Users/mcmcclur/miniforge3/envs/hf/share/proj`). The inherited setting points at the base environment's incompatible database. Remote PROJ grid downloads are disabled in the notebook because they caused coordinate-transform failures.
