@@ -4,6 +4,7 @@ date: 2026-12-31
 order: 20261231
 description: Data providers for my web and AI services
 page-layout: full
+toc: false
 css: styles.css
 filters: [components/mapbox-token.lua]
 include-in-header:
@@ -11,15 +12,30 @@ include-in-header:
     <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6.23.1/dist/maplibre-gl.css">
 ---
 
+With the growth of data centers and my own AI use on the rise, I found myself wondering where my tokens are flowing from. As a heavy user of open source tools and models to both develop software and serve AI to students, my AI usage profile is a bit unusual.
+
+- OpenAI 
+
+### DigitalOcean
+
 Select a data center to see who hosts it, its size and capacity, and when DigitalOcean started using it.
 
-::: {#map role="region" aria-label="DigitalOcean data centers"}
+::: {#map .dc-map role="region" aria-label="DigitalOcean data centers"}
+:::
+
+### AI data centers
+
+These are the large AI training sites in the [Epoch AI data center directory](https://epoch.ai/data/ai-data-centers). Click a tag to see who runs the site and how much power it draws. Data: Epoch AI, AI data centers, CC BY 4.0.
+
+::: {#ai-map .dc-map role="region" aria-label="AI data centers"}
 :::
 
 ```{ojs}
 //| output: false
-import {make_map} from "./components/make_map.js"
+import {make_map, make_ai_map} from "./components/make_map.js"
 
-centers = FileAttachment("./MyDataCenters.csv").csv({typed: true})
+centers = FileAttachment("./data/MyDataCenters.csv").csv({typed: true})
+ai_centers = FileAttachment("./data/openai-us-data-centers.csv").csv({typed: true})
 map = make_map("map", centers, invalidation)
+ai_map = make_ai_map("ai-map", ai_centers, invalidation)
 ```
