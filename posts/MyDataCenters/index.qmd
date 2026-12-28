@@ -1,34 +1,158 @@
 ---
 title: My Data Centers
-date: 2026-12-31
-order: 20261231
-description: Data providers for my web and AI services
+date: 2026-12-28
+order: 20261228
+description: Data centers for my web and AI services
 page-layout: full
 toc: false
 css: styles.css
 filters: [components/mapbox-token.lua]
+image: social_image.png
+freeze: true
 include-in-header:
   text: |
     <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6.23.1/dist/maplibre-gl.css">
+bluesky-comments:
+  profile: did:plc:da35a6l2asjpf5y4fmyc662t
 ---
 
-With the growth of data centers and my own AI use on the rise, I found myself wondering where my tokens are flowing from. As a heavy user of open source tools and models to both develop software and serve AI to students, my AI usage profile is a bit unusual.
+With the growth of data centers and my own AI use on the rise, I found myself wondering where my tokens are flowing from. As a heavy user of open source tools and models to both develop software and serve AI to students, my AI usage profile is a bit unusual. As such I've got some chance of narrowing things down a bit more than most. I feel that's particularly important since students use some of the tools that I build.
 
-- OpenAI 
+## How my use of LLMs has evolved
+
+This past summer, I received [an NCInnovation grant](https://www.ncinnovation.org/ncinnovation-awards-inaugural-pipeline-grants-to-four-unc-asheville-faculty-projects#e2c6c13e6dc0c7dc44f7469a5511ff907){target=_blank} to fund the development of AI tools to aid in the teaching of technical writing at the university level. Those funds allowed me to experiment with a lot of options for using AI, and it turns out that you can access LLMs quite affordably, once you know how. Recently, I've been relying less on OpenAI and more on
+
+- [DigitalOcean](https://www.digitalocean.com/products/model-library){target=_blank} for LLM access,
+- [OpenCode](https://opencode.ai/){target=_blank} for coding agents, and
+- [LibreChat](https://www.librechat.ai/){target=_blank} for my own chat experience.
+
+Not only do I consume LLM tokens for my own use but I also serve tokens to my students via DigitalOcean as a result of my NCInnovation work.
+
+
+### OpenAI data centers
+
+If you use a major AI provider, like OpenAI, the reality is that your tokens could be coming from anywhere in the country - or broader. Due to secretive policies enforced by non-disclosure agreements, we don't know for sure where their data centers are or even how many they have. Due [to public pressure](https://www.nytimes.com/2026/11/05/technology/openai-data-centers-midterms.html){target=_blank}, OpenAI has agreed to relax those policies. We'll see, of course, but the fact that those policies existed in the first place is troubling.
+
+There are ways to get some information. [Epoch AI](https://epoch.ai/data/ai-data-centers){target=_blank} is a nonprofit that studies trends in artificial intelligence, including computational resources, capabilities, economics, and infrastructure. They publish information on ownership, locations, and capacity, and they assess the involvement of various companies.
+
+The map below shows 19 large data centers in that dataset where OpenAI's involvement is at least plausible. You can zoom in and click the tags that appear to see who runs the sites and their power capacity. The area of each circle is proportional to the power capacity of the corresponding data center. A red stroke around the circle and tag indicates a data center under development. The shading of each circle indicates the likelihood of OpenAI's involvement.
+
+::: {#ai-map .dc-map .bottom-space role="region" aria-label="AI data centers"}
+:::
+
+This key illustrates how to interpret the circles:
+
+::: {#fig-legend fig-alt="Illustration of how to interpret the circles" fig-cap-location=bottom style="text-align: center;"}
+
+```{=html}
+<style>
+  .legend {
+    display: inline-flex;
+    gap: 48px;
+    padding: 20px 28px;
+    border: 2px solid var(--bs-body-color);
+    border-radius: 12px;
+    background: var(--bs-body-bg);
+    color: var(--bs-body-color);
+    font: 14px/1.3 system-ui, sans-serif;
+    margin: 5px 15px 15px 15px;
+  }
+  .legend-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    max-width: 120px;
+  }
+  .legend-dot {
+    box-sizing: border-box;
+    border-radius: 50%;
+    border: 2px solid var(--stroke);
+    background: var(--fill);
+  }
+  .legend-dots-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+  }
+</style>
+<div style="margin-top: 20px">
+  Circle interpretation
+</div>
+<div class="legend">
+  <div class="legend-item">
+    <div class="legend-dots-row"><span class="legend-dot" style="width:40px;height:40px;--fill:#7299C6;--stroke:#d98282"></span></div>
+    <div>Planned, huge data center with confirmed OpenAI involvement</div>
+  </div>
+  <div class="legend-item">
+    <div class="legend-dots-row"><span class="legend-dot" style="width:30px;height:30px;--fill:#79b49d;--stroke:white"></span></div>
+    <div>Current, large data center with likely OpenAI involvement</div>
+  </div>
+  <div class="legend-item">
+    <div class="legend-dots-row"><span class="legend-dot" style="width:20px;height:20px;--fill:#e9c46a;--stroke:white"></span></div>
+    <div>Current, big data center with suggested OpenAI involvement</div>
+  </div>
+</div>
+```
+:::
+
+Again, we're a bit in the dark on exactly what and where OpenAI owns or rents data centers. The map here is just a hint at some of their storage and compute capacity.
 
 ### DigitalOcean
 
-Select a data center to see who hosts it, its size and capacity, and when DigitalOcean started using it.
+I get most of my inference through DigitalOcean these days, which *I think* takes place at one of the 7 locations shown on the map below.
 
-::: {#map .dc-map role="region" aria-label="DigitalOcean data centers"}
+::: {#map .dc-map .bottom-space role="region" aria-label="DigitalOcean data centers"}
 :::
 
-### AI data centers
+The two things that stand out to me when comparing these maps are the *sparseness* and the *size* of the dots representing the data centers. More importantly, I feel pretty confident that my tokens are flowing through one of these relatively small data centers during any given inference request. More often than not, my traffic is probably in the east. The whole network is load balanced, though, and geography is only part of that. It's likely, then, that my tokens have traversed the whole network at some point.
 
-These are the large AI training sites in the [Epoch AI data center directory](https://epoch.ai/data/ai-data-centers). Click a tag to see who runs the site and how much power it draws. Data: Epoch AI, AI data centers, CC BY 4.0.
+#### How could we know all this information on DigitalOcean?
 
-::: {#ai-map .dc-map role="region" aria-label="AI data centers"}
-:::
+DigitalOcean is *relatively* transparent in the locations of their data centers. They advertise it [right here](https://www.datacenters.com/providers/digitalocean/data-center-locations){target=_blank} on a page that displays their data centers in a list or on a map.
+
+Much better information is provided via their [regional availability service](https://docs.digitalocean.com/platform/regional-availability/){target=_blank}. That allows you to see the general locations of all their data centers *and* the capabilities that are offered at those centers. In particular, you can see which centers have the GPU capability to offer inference. The ones in North America are exactly the 7 that are shown on the map above.
+
+DigitalOcean's data center information is *city level* and does not point to specific data centers within a city. Once we've got a city, though, we can narrow it down much further using [PeeringDB's information on DigitalOcean](https://www.peeringdb.com/net/6494){target=_blank}. 
+
+[PeeringDB](https://en.wikipedia.org/wiki/PeeringDB){target=_blank} is a freely available database of networks, and interconnection data that can be used to figure out where the bulk of a company's data flows. For a company like DigitalOcean, once you have a city, you can determine where their data flow is concentrated and thereby narrow down more specifically where their data centers are. Oftentimes, this kind of information can be connected to media releases and/or blog posts, like the ones in our [Data sources section](#data-sources), to confirm what we suspect.
+
+After all that, I feel pretty confident about the locations on the map above. The one exception is MEM1 - the data center in Memphis. I'm less confident in that location because no Memphis site appears in PeeringDB's assessment of DigitalOcean, probably because it's quite new and the traffic hasn't yet been fully analyzed. They definitely have a data center in Memphis and I chose that one because it is new and has capabilities similar to those advertised for MEM1.
+
+---
+
+To be fair, I can't exactly call DigitalOcean progressive simply because they're more transparent about the location and capabilities of their data centers. Their business model is quite different from OpenAI's. DigitalOcean is in the business of providing the infrastructure that AI engineers need to build AI tools. As such, they really need to advertise what they have and where they have it. That's why this information is there.
+
+
+## Data sources
+
+- [Epoch AI](https://epoch.ai/data/ai-data-centers):  
+  A nonprofit that studies trends in artificial intelligence, including computational resources, capabilities, economics and infrastructure.  
+  Used here to gather information on ownership, locations, capacity, and to assess the likelihood of OpenAI involvement.
+- [PeeringDB](https://www.peeringdb.com/net/6494):  
+  A freely available database of networks, and interconnection data.  
+  Used here to identify DigitalOcean hosting through network traffic.
+- Various blog posts and media announcements, including
+  - [DigitalOcean announces RIC1 AI DataCenter](https://www.digitalocean.com/blog/building-ai-factory-for-agentic-era-nvidia-gtc)
+  - [DigitalOcean announces ATL1 AI DataCenter](https://www.digitalocean.com/blog/introducing-new-atlanta-data-center)
+  - [DigitalOcean announces NYC2 expansion as AI DataCenter](https://www.digitalocean.com/blog/digitalocean-new-york-data-center-reopens-after-upgrade)
+  - [Flexential announces support for DigitalOcean at ATL1](https://www.flexential.com/resources/press-release/flexential-support-digitaloceans-gpu-infrastructure-expansion-high-density)
+  - [OpenAI bows to public pressure on data center policies](https://www.nytimes.com/2026/11/05/technology/openai-data-centers-midterms.html)
+
+
+
+## Comments
+
+<p class="bc-reply-prompt">
+  Anyone with a BlueSky account can leave comments on this site. Just hit the 
+  <a href="https://bsky.app/profile/did:plc:da35a6l2asjpf5y4fmyc662t/post/3n5qd63fyc224" target="_blank">Reply on Bluesky</a> button and post on that BlueSky discussion.
+</p>
+
+{{< bluesky-comments 3n5qd63fyc224 >}}
+
+
 
 ```{ojs}
 //| output: false

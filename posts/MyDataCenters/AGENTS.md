@@ -140,7 +140,12 @@ line break before appending a row because the CSV may lack a final newline.
   syncs the dropdown; clicking the tag opens its popup.
 - **Change the popup** in the `title` and `lines` entries of the specs at the
   top of `make_map.js`. Use DOM nodes and `textContent` for CSV values. Style
-  both `.mapboxgl-*` and `.maplibregl-*` popup classes.
+  both `.mapboxgl-*` and `.maplibregl-*` popup classes. A spec's optional
+  `note` returns extra Markdown for one site — NYC1 uses it — and
+  `render_note` handles the subset: `---` becomes a rule and each blank-line
+  separated block becomes a paragraph. Popups pass
+  `maxWidth: "min(20rem, 78vw)"` to the provider constructor; that inline style
+  is what overrides the 240px default, so a CSS `max-width` will not.
 - **Change navigation** in `make_center_select`. The dropdown sits below the
   Map/Satellite switch. Its first option displays `---` and has value `""`.
   Its text comes from the spec's `option` entry. A facility flies to the spec's

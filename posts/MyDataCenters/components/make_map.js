@@ -58,7 +58,11 @@ const digitalocean = {
     center.host,
     `${center.square_feet.toLocaleString("en-US")} sq ft · ${center.capacity_mw} MW`,
     `DigitalOcean since ${center.digitalocean_launch_year}`
-  ]
+  ],
+  // Markdown blocks rendered below the rows; only NYC1 carries one.
+  note: center => center.slug === "NYC1"
+    ? "---\n\nNot AI data center. It does house WebHosting and happens to be the home of MarksMath.org."
+    : null
 };
 
 const ai = {
@@ -209,7 +213,7 @@ function draw_map(gl, container, centers, view, spec, token) {
       fly_to(center);
     });
 
-    const popup = new gl.Popup({offset: 20})
+    const popup = new gl.Popup({offset: 20, maxWidth: "min(20rem, 78vw)"})
       .setDOMContent(make_details(center, spec));
 
     new gl.Marker({element: button, anchor: west ? "right" : "left"})
@@ -317,5 +321,25 @@ function make_details(center, spec) {
     row.textContent = line;
     details.append(row);
   }
+
+  const note = spec.note?.(center);
+  if (note) details.append(...render_note(note));
   return details;
+}
+
+// Renders the small Markdown subset the specs use: `---` rules and paragraphs.
+function render_note(markdown) {
+  const nodes = [];
+  for (const block of markdown.split(/\n\s*\n/)) {
+    const text = block.trim();
+    if (!text) continue;
+    if (/^-{3,}$/.test(text)) {
+      nodes.push(document.createElement("hr"));
+    } else {
+      const paragraph = document.createElement("p");
+      paragraph.textContent = text.replace(/\s*\n\s*/g, " ");
+      nodes.push(paragraph);
+    }
+  }
+  return nodes;
 }

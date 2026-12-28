@@ -1,3 +1,10 @@
+figcaption {
+  display: none
+}
+.bottom-space {
+  margin-bottom: 15px;
+}
+
 .dc-map {
   height: clamp(410px, 65vh, 620px);
   border-radius: 0.375rem;
@@ -80,6 +87,15 @@
   padding: 0.8rem 1.4rem 0.8rem 0.9rem;
   color: #203444;
   font: 14px/1.5 system-ui, sans-serif;
+}
+
+.dc-map :is(.maplibregl-popup-content, .mapboxgl-popup-content) :is(hr, p) {
+  margin: 0.6rem 0 0;
+}
+
+.dc-map :is(.maplibregl-popup-content, .mapboxgl-popup-content) hr {
+  border: 0;
+  border-top: 1px solid #c9d2da;
 }
 
 .dc-map :is(.maplibregl-popup-close-button, .mapboxgl-popup-close-button) {
