@@ -47,19 +47,19 @@ This is effectively the mean square error of the predictions. A lower Brier scor
 
 Not quite all of the results have been finalized, as of this writing. Additionally, there are four districts that Polymarket has no predictions for, namely CA-22, CA-27, CA-40, and ME-02. 
 
-The Brier scores based on the 415 results that we have so far are
+As of November 23, the comparison includes 427 called races with forecasts from both sources. The Brier scores are
 
 ::: {.score-summary}
 | Predictor | FLIPR | Polymarket |
 |:---|:---:|:---:|
-| Brier score | 0.028516 | 0.024896 |
+| Brier score | 0.032820 | 0.029078 |
 :::
 
 Of course, this is just one set of contests and the difference between the Brier scores is 
-$$0.028516 - 0.024896 = 0.00362.$$
+$$0.032820 - 0.029078 = 0.003742.$$
 We can get a handle on the significance of this difference using a standard technique called the [paired nonparametric bootstrap](https://en.wikipedia.org/wiki/Bootstrapping_(statistics)). This allows us to estimate the standard error associated with this process. 
 
-Based on 100,000 redraws with replacements from our sample, I estimated a standard error of $0.00237$. Thus, the difference of $0.00362$ is about $1.5$ standard errors from the mean. I'd say that suggests that Polymarket has the advantage in this particular set of circumstances. The advantage is not decisive, however. 
+Based on 100,000 redraws with replacement from our sample, I estimated a standard error of $0.00242$. The observed difference of $0.003742$ is about $1.5$ standard errors from zero. I'd say that suggests that Polymarket has the advantage in this particular set of circumstances. The advantage is not decisive, however.
 
 ## The predictions
 
@@ -93,9 +93,9 @@ make_map({
 })
 ```
 
-Most of the map is white, since most of the predictions are close to one another. In 289 out of the 415 districts where we've got data, the difference in Brier score is less than 0.001.
+Most of the map is white, since most of the predictions are close to one another. In 289 out of the 427 scored districts, the absolute difference in Brier score is less than 0.001.
 
-It looks like there are some clusters of significant differences, including in my own state of North Carolina. In fact, the top three Brier differences are in North Carolina and one more is in the top 10. Depending on the outcome of NC-5, one top NC Brier difference might join the top 10.
+It looks like there are some clusters of large differences, including in my own state of North Carolina. The three largest Brier score differences by magnitude are all in North Carolina, and two more North Carolina districts, NC-05 and NC-06, are in the top 10.
 
 
 
@@ -152,7 +152,7 @@ Again, Polymarket outperformed FLIPR noticeably, if not decisively.
 
 Polymarket, however, did not provide predictions for four districts. Three of those districts in California were easy predictions; ME-02, though, not so much. While these four districts probably didn't affect the results here significantly, this should still be viewed as a weakness in the comparisons. One shouldn't choose districts to avoid.
 
-Generally, Polymarket was more bullish on Democrats' chances. Among the 415 available districts, FLIPR’s predictions implied 236 Democratic wins, while Polymarket prices yielded about 241. There were, in fact, Democratic 252 wins in those districts so both sets of predictions were a little short.
+Generally, Polymarket was more bullish on Democrats' chances. Among the 427 scored districts, FLIPR’s predictions implied about 238 Democratic wins, while normalized Polymarket prices implied about 244. Democrats won 255 of those races, so both sets of predictions came up short.
 
 Of course, the election was strong for Democrats overall. Since these trends are often correlated, this might explain Polymarket's strong performance in this particular election.
 

@@ -1,0 +1,25 @@
+---
+title: My Data Centers
+date: 2026-12-31
+order: 20261231
+description: Data providers for my web and AI services
+page-layout: full
+css: styles.css
+filters: [components/mapbox-token.lua]
+include-in-header:
+  text: |
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6.23.1/dist/maplibre-gl.css">
+---
+
+Select a data center to see who hosts it, its size and capacity, and when DigitalOcean started using it.
+
+::: {#map role="region" aria-label="DigitalOcean data centers"}
+:::
+
+```{ojs}
+//| output: false
+import {make_map} from "./components/make_map.js"
+
+centers = FileAttachment("./MyDataCenters.csv").csv({typed: true})
+map = make_map("map", centers, invalidation)
+```

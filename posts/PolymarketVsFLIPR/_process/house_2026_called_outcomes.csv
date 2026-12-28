@@ -6,7 +6,9 @@ Alabama 4,0104,AL-04,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/hous
 Alabama 5,0105,AL-05,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/alabama-05,2026-11-07T14:39:28.696Z
 Alabama 6,0106,AL-06,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/alabama-06,2026-11-07T14:39:28.696Z
 Alabama 7,0107,AL-07,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/alabama-07,2026-11-07T14:39:28.696Z
+Alaska 1,0200,AK-AL,1,R,0,1,,
 Arizona 1,0401,AZ-01,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/arizona-01,2026-11-07T14:39:28.696Z
+Arizona 2,0402,AZ-02,1,R,0,1,,
 Arizona 3,0403,AZ-03,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/arizona-03,2026-11-07T14:39:28.696Z
 Arizona 4,0404,AZ-04,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/arizona-04,2026-11-07T14:39:28.696Z
 Arizona 5,0405,AZ-05,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/arizona-05,2026-11-07T14:39:28.696Z
@@ -73,6 +75,7 @@ California 52,0652,CA-52,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/
 Colorado 1,0801,CO-01,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/colorado-01,2026-11-07T14:39:28.696Z
 Colorado 2,0802,CO-02,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/colorado-02,2026-11-07T14:39:28.696Z
 Colorado 3,0803,CO-03,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/colorado-03,2026-11-07T14:39:28.696Z
+Colorado 4,0804,CO-04,1,D,1,0,,
 Colorado 5,0805,CO-05,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/colorado-05,2026-11-07T14:39:28.696Z
 Colorado 6,0806,CO-06,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/colorado-06,2026-11-07T14:39:28.696Z
 Colorado 7,0807,CO-07,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/colorado-07,2026-11-07T14:39:28.696Z
@@ -89,7 +92,9 @@ Florida 3,1203,FL-03,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/hous
 Florida 4,1204,FL-04,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/florida-04,2026-11-07T14:39:28.696Z
 Florida 5,1205,FL-05,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/florida-05,2026-11-07T14:39:28.696Z
 Florida 6,1206,FL-06,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/florida-06,2026-11-07T14:39:28.696Z
+Florida 7,1207,FL-07,1,R,0,1,,
 Florida 8,1208,FL-08,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/florida-08,2026-11-07T14:39:28.696Z
+Florida 9,1209,FL-09,1,D,1,0,,
 Florida 10,1210,FL-10,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/florida-10,2026-11-07T14:39:28.696Z
 Florida 11,1211,FL-11,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/florida-11,2026-11-07T14:39:28.696Z
 Florida 12,1212,FL-12,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/florida-12,2026-11-07T14:39:28.696Z
@@ -106,6 +111,8 @@ Florida 22,1222,FL-22,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/hou
 Florida 23,1223,FL-23,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/florida-23,2026-11-07T14:39:28.696Z
 Florida 24,1224,FL-24,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/florida-24,2026-11-07T14:39:28.696Z
 Florida 25,1225,FL-25,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/florida-25,2026-11-07T14:39:28.696Z
+Florida 26,1226,FL-26,1,R,0,1,,
+Florida 27,1227,FL-27,1,R,0,1,,
 Florida 28,1228,FL-28,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/florida-28,2026-11-07T14:39:28.696Z
 Georgia 1,1301,GA-01,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/georgia-01,2026-11-07T14:39:28.696Z
 Georgia 2,1302,GA-02,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/georgia-02,2026-11-07T14:39:28.696Z
@@ -275,9 +282,12 @@ North Carolina 1,3701,NC-01,1,D,1,0,https://www.poliwave.com/us/live/midterms-20
 North Carolina 2,3702,NC-02,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-02,2026-11-07T14:39:28.696Z
 North Carolina 3,3703,NC-03,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-03,2026-11-07T14:39:28.696Z
 North Carolina 4,3704,NC-04,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-04,2026-11-07T14:39:28.696Z
+North Carolina 5,3705,NC-05,1,D,1,0,,
 North Carolina 6,3706,NC-06,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-06,2026-11-07T14:39:28.696Z
+North Carolina 7,3707,NC-07,1,R,0,1,,
 North Carolina 8,3708,NC-08,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-08,2026-11-07T14:39:28.696Z
 North Carolina 9,3709,NC-09,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-09,2026-11-07T14:39:28.696Z
+North Carolina 10,3710,NC-10,1,R,0,1,,
 North Carolina 11,3711,NC-11,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-11,2026-11-07T14:39:28.696Z
 North Carolina 12,3712,NC-12,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-12,2026-11-07T14:39:28.696Z
 North Carolina 13,3713,NC-13,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/north-carolina-13,2026-11-07T14:39:28.696Z
@@ -329,6 +339,7 @@ Pennsylvania 17,4217,PA-17,1,D,1,0,https://www.poliwave.com/us/live/midterms-202
 Rhode Island 1,4401,RI-01,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/rhode-island-01,2026-11-07T14:39:28.696Z
 Rhode Island 2,4402,RI-02,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/rhode-island-02,2026-11-07T14:39:28.696Z
 South Carolina 1,4501,SC-01,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/south-carolina-01,2026-11-07T14:39:28.696Z
+South Carolina 2,4502,SC-02,1,R,0,1,,
 South Carolina 3,4503,SC-03,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/south-carolina-03,2026-11-07T14:39:28.696Z
 South Carolina 4,4504,SC-04,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/south-carolina-04,2026-11-07T14:39:28.696Z
 South Carolina 5,4505,SC-05,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/south-carolina-05,2026-11-07T14:39:28.696Z
@@ -401,6 +412,7 @@ Washington 1,5301,WA-01,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/h
 Washington 2,5302,WA-02,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/washington-02,2026-11-07T14:39:28.696Z
 Washington 3,5303,WA-03,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/washington-03,2026-11-07T14:39:28.696Z
 Washington 4,5304,WA-04,1,R,0,1,https://www.poliwave.com/us/live/midterms-2026/house/washington-04,2026-11-07T14:39:28.696Z
+Washington 5,5305,WA-05,1,R,0,1,,
 Washington 6,5306,WA-06,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/washington-06,2026-11-07T14:39:28.696Z
 Washington 7,5307,WA-07,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/washington-07,2026-11-07T14:39:28.696Z
 Washington 8,5308,WA-08,1,D,1,0,https://www.poliwave.com/us/live/midterms-2026/house/washington-08,2026-11-07T14:39:28.696Z

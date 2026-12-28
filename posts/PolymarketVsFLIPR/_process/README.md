@@ -33,6 +33,10 @@ Direct HTTP downloads returned an access error on November 4. That update used t
 
 The refreshed snapshot has 395 called races (241 D, 154 R), leaving 40 uncalled. Scores use 392 races with both forecasts. The original 336-call snapshot and previous CSVs are retained in `history/20261104T225845754759Z/`.
 
+## November 23 results update
+
+`house_2026_reported_calls.json` records 12 winners supplied by the author on November 23, 2026. Run `python posts/PolymarketVsFLIPR/_process/prepare_outcomes.py` and then `python posts/PolymarketVsFLIPR/_process/score_forecasts.py` to combine these calls with the saved November 7 Poliwave snapshot and rebuild the scores. The author supplied calls fill districts that are uncalled in the snapshot. Their CSV rows have blank source URLs and retrieval timestamps because they were supplied directly. The previous outcomes and scores are in `history/20261123-author-calls/`.
+
 ## District map
 
 `GeoProcess.ipynb` now clips TIGER districts to the `GEOID == "US"` feature in the locally supplied Census `cb_2025_us_nation_5m.zip` (1:5,000,000), replacing the Natural Earth mask. Clipped pieces are reunited by district code. It preserves exterior boundaries during simplification and checks all 435 district identifiers, valid geometry, and containment after the TopoJSON round trip. Outputs are `_process/house_districts_2026.topojson` and `.topojson.gz`; the browser-facing `.json` file in `data/` is unchanged.
